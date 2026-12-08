@@ -7,7 +7,7 @@ import { SubBack, SubHero } from "../Sub";
 import { services } from "../content";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Booking Proyek — N⁻¹ Labs (N-1 Labs)",
+  title: "Booking Proyek | N⁻¹ Labs (N-1 Labs)",
   description:
     "Booking pembuatan sistem keuangan, order, gudang, kasir, e-commerce, dan website di N⁻¹ Labs (N-1 Labs).",
   path: "/booking",

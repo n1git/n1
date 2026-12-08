@@ -8,7 +8,7 @@ import { withBasePath } from "../base-path";
 import { projects } from "../content";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Portofolio — N⁻¹ Labs (N-1 Labs)",
+  title: "Portofolio | N⁻¹ Labs (N-1 Labs)",
   description: "Enam proyek N⁻¹ Labs (N-1 Labs): masalah, solusi, fungsi, dampak, dan hal yang dipelajari.",
   path: "/portofolio",
 });

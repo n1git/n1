@@ -22,7 +22,7 @@ const techDomainsSummary = techDomains
   .map((domain) => `${domain.name}: ${domain.items.join(", ")}`)
   .join("\n");
 
-const projectsSummary = projects.map((project) => `${project.num}. ${project.title} — ${project.position}`).join("\n");
+const projectsSummary = projects.map((project) => `${project.num}. ${project.title}: ${project.position}`).join("\n");
 
 const valuesSummary = values.map((value) => `${value.title}: ${value.body}`).join("\n");
 
@@ -831,7 +831,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apakah ini chat AI?",
     answer:
-      "Chat ini adalah asisten FAQ otomatis dan tidak menggunakan AI — jawabannya selalu berasal dari daftar FAQ tetap. Untuk pertanyaan di luar FAQ, Anda bisa terhubung dengan tim kami secara langsung.",
+      "Chat ini adalah asisten FAQ otomatis dan tidak menggunakan AI. Jawabannya selalu berasal dari daftar FAQ tetap. Untuk pertanyaan di luar FAQ, Anda bisa terhubung dengan tim kami secara langsung.",
     quickReplies: [{ label: "Bicara dengan manusia", targetId: ESCALATION_ENTRY_ID }],
   },
   {

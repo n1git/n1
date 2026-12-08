@@ -20,14 +20,14 @@ import {
 } from "../content";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Filosofi, Visi, dan Roadmap — N⁻¹ Labs (N-1 Labs)",
+  title: "Filosofi, Visi, dan Roadmap | N⁻¹ Labs (N-1 Labs)",
   description:
     "Filosofi N⁻¹, visi, misi, fokus teknologi, dan roadmap N⁻¹ Labs (N-1 Labs): dari sistem bisnis dan AI Agent menuju teknologi AI Indonesia yang mandiri.",
   path: "/visi",
 });
 
 const ROADMAP_SUMMARY = roadmapPhases
-  .map((phase) => `${phase.phase.replace(/^Phase \d+ — /, "")} (${phase.year})`)
+  .map((phase) => `${phase.phase.replace(/^Phase \d+: /, "")} (${phase.year})`)
   .join(" → ");
 
 const SECTIONS = [
@@ -75,9 +75,9 @@ export default function VisiPage() {
               tersebut.
             </p>
             <p>
-              Dalam jangka panjang, N⁻¹ Labs bertujuan menjadi <b>AI technology company</b> yang mampu
-              membangun teknologi AI-nya sendiri, termasuk kontribusi terhadap kemampuan Indonesia
-              mengembangkan Large Language Model (LLM) secara mandiri.
+              Dalam jangka panjang, N⁻¹ Labs ingin menjadi <b>AI technology company</b> yang membangun
+              teknologi AI-nya sendiri, termasuk ikut membantu Indonesia mengembangkan Large Language
+              Model (LLM) secara mandiri.
             </p>
             <dl className="sub-dl">
               {identity.map((row) => (
@@ -343,9 +343,8 @@ export default function VisiPage() {
 
           <SubSec id="values" label="Prinsip kerja" title="Nilai perusahaan">
             <p className="sub-lead">
-              Ketujuh prinsip ini adalah cara kami menjaga filosofi N⁻¹ tetap hidup dalam setiap
-              keputusan, termasuk keputusan untuk tidak pernah menyebut sebuah sistem sebagai
-              &ldquo;selesai&rdquo;.
+              Tujuh prinsip yang menjaga filosofi N⁻¹ dalam setiap keputusan, termasuk keputusan untuk
+              tidak pernah menyebut sebuah sistem &ldquo;selesai&rdquo;.
             </p>
             <ol className="sub-rows">
               {values.map((value, index) => (
@@ -381,8 +380,8 @@ export default function VisiPage() {
               ))}
             </div>
             <p className="sub-note">
-              Fase terakhir berhenti di &ldquo;2030+&rdquo;, bukan tanggal: sebuah horizon yang terus
-              bergerak seiring kami terus membangun.
+              Fase terakhir berhenti di &ldquo;2030+&rdquo;, horizon yang bergeser selama kami terus
+              membangun.
             </p>
           </SubSec>
 
@@ -392,8 +391,7 @@ export default function VisiPage() {
               Industry, and the Future of National Technology.&rdquo;
             </p>
             <p>
-              Positioning inti ini konsisten di seluruh konteks komunikasi, dengan penekanan yang
-              disesuaikan menurut audiens:
+              Positioning intinya sama untuk semua audiens; penekanannya berbeda:
             </p>
             <div className="sub-cols">
               {positioningCards.map((card, index) => (

@@ -102,31 +102,31 @@ export const stats = [
 export const missionPillars = [
   {
     title: "1. Develop",
-    body: "Mengembangkan Artificial Intelligence dan AI Agent yang dapat digunakan secara nyata untuk menyelesaikan kebutuhan bisnis dan operasional.",
+    body: "Mengembangkan AI dan AI Agent yang dipakai langsung untuk kebutuhan bisnis dan operasional.",
   },
   {
     title: "2. Integrate",
-    body: "Mengintegrasikan sistem AI ke dalam sistem bisnis, mulai dari komunikasi pelanggan hingga proses operasional internal.",
+    body: "Menghubungkan sistem AI ke sistem bisnis, dari komunikasi pelanggan sampai proses operasional internal.",
   },
   {
     title: "3. Automate",
-    body: "Membangun automation untuk proses bisnis, layanan pelanggan, dan pengolahan data secara efisien dan konsisten.",
+    body: "Mengotomatiskan proses bisnis, layanan pelanggan, dan pengolahan data.",
   },
   {
     title: "4. Research",
-    body: "Melakukan riset dan pengembangan berkelanjutan terhadap teknologi AI, sebagai fondasi menuju kapabilitas yang lebih dalam.",
+    body: "Meneliti dan mengembangkan teknologi AI secara berkelanjutan.",
   },
   {
     title: "5. Build",
-    body: "Membangun software dan infrastructure secara mandiri, dari sistem bisnis hingga fondasi AI infrastructure.",
+    body: "Membangun software dan infrastructure sendiri, dari sistem bisnis sampai AI infrastructure.",
   },
   {
     title: "6. Scale",
-    body: "Mengembangkan kemampuan engineering dan computing agar siap digunakan pada skala industri dan nasional.",
+    body: "Mengembangkan kemampuan engineering dan computing sampai siap untuk skala industri dan nasional.",
   },
   {
     title: "7. Protect",
-    body: "Membangun fondasi menuju LLM Indonesia, dan dalam jangka panjang mendukung teknologi strategis nasional yang menjaga kepentingan dan kedaulatan bangsa.",
+    body: "Menuju LLM Indonesia, dan dalam jangka panjang mendukung teknologi strategis nasional untuk kepentingan dan kedaulatan bangsa.",
     wide: true,
   },
 ];
@@ -385,20 +385,20 @@ export const projects: Project[] = [
 ];
 
 export const journey = [
-  { title: "Software Engineering", body: "Fondasi teknis: web, backend, API, dan database sebagai dasar seluruh sistem." },
+  { title: "Software Engineering", body: "Web, backend, API, dan database sebagai dasar seluruh sistem." },
   { title: "Business Systems", body: "Sistem bisnis seperti ERP dan e-commerce yang menjawab kebutuhan operasional nyata." },
   { title: "Automation", body: "Otomatisasi proses bisnis dan layanan pelanggan untuk efisiensi operasional." },
   { title: "AI Agent", body: "Lapisan kecerdasan yang memahami konteks dan menjadi digital workforce." },
   { title: "AI Infrastructure", body: "Orkestrasi model, integrasi, dan infrastruktur data untuk sistem AI berskala.", vision: true },
-  { title: "AI Research", body: "Riset model dan computing sebagai fondasi menuju pengembangan model sendiri.", vision: true },
+  { title: "AI Research", body: "Riset model dan computing menuju pengembangan model sendiri.", vision: true },
   { title: "LLM Development", body: "Kontribusi terhadap kemampuan Indonesia membangun LLM secara mandiri.", vision: true },
   { title: "Indonesian AI Technology", body: "Teknologi AI Indonesia yang mandiri, berdaulat, dan berskala nasional.", vision: true },
 ];
 
 export const visionPoints = [
   "Pengembangan teknologi AI Indonesia yang dibangun dan dikuasai secara mandiri.",
-  "Pengembangan kemampuan Large Language Model (LLM) sebagai fondasi teknologi masa depan.",
-  "Membuka jalan bagi Indonesia untuk memiliki kemampuan membangun dan mengembangkan LLM sendiri.",
+  "Pengembangan kemampuan Large Language Model (LLM).",
+  "Membantu Indonesia memiliki kemampuan membangun dan mengembangkan LLM sendiri.",
   "Pengembangan AI infrastructure dan AI engineering capability yang solid.",
   "Pengembangan teknologi yang relevan untuk kebutuhan industri maupun pemerintahan.",
   "Dalam jangka panjang, berkontribusi terhadap keamanan nasional melalui teknologi.",
@@ -417,7 +417,7 @@ export const llmStages = [
 export const llmReasons = [
   "Kemandirian teknologi AI mengurangi ketergantungan terhadap model dan infrastruktur asing.",
   "LLM yang dibangun secara lokal dapat lebih memahami konteks bahasa, budaya, dan kebutuhan Indonesia.",
-  "Kapabilitas ini menjadi fondasi bagi pengembangan teknologi strategis nasional di masa depan.",
+  "Kemampuan ini juga dibutuhkan untuk teknologi strategis nasional.",
 ];
 
 export const securityAreas = [
@@ -434,31 +434,31 @@ export const securityAreas = [
 export const values = [
   { title: "Build", body: "Kami membangun. Setiap ide diarahkan menjadi sistem yang nyata dan bisa dipakai." },
   { title: "Research", body: 'Riset adalah bagian dari proses kerja kami, sesuai semangat "Labs" dalam nama kami.' },
-  { title: "Precision", body: "Kami mengutamakan ketelitian dalam merancang sistem, karena kesalahan kecil dapat berdampak besar pada skala produksi." },
-  { title: "Ownership", body: "Kami mengembangkan teknologi secara mandiri agar kapabilitas yang dibangun benar-benar menjadi milik dan kendali sendiri." },
-  { title: "Innovation", body: "Kami terus mengeksplorasi pendekatan baru dalam merancang AI Agent, sistem, maupun produk digital." },
+  { title: "Precision", body: "Kami teliti merancang sistem, karena kesalahan kecil bisa berdampak besar di skala produksi." },
+  { title: "Ownership", body: "Kami mengembangkan teknologi sendiri agar kemampuannya menjadi milik dan kendali kami." },
+  { title: "Innovation", body: "Kami mencoba pendekatan baru dalam merancang AI Agent, sistem, dan produk digital." },
   { title: "Integrity", body: "Kami menyampaikan kemampuan apa adanya dan membedakan yang sudah ada dari yang masih menjadi visi." },
-  { title: "Impact", body: "Kami mengukur keberhasilan dari dampak nyata yang dihasilkan bagi pengguna, industri, dan pada akhirnya, bangsa." },
+  { title: "Impact", body: "Kami mengukur keberhasilan dari dampak bagi pengguna, industri, dan bangsa." },
 ];
 
 export const roadmapPhases = [
   {
-    phase: "Phase 1 — Foundation",
+    phase: "Phase 1: Foundation",
     year: "2026",
     items: ["Software systems", "AI Agent", "Automation", "Business systems", "Digital products"],
   },
   {
-    phase: "Phase 2 — AI Infrastructure",
+    phase: "Phase 2: AI Infrastructure",
     year: "2027 – 2028",
     items: ["AI infrastructure", "Agent orchestration", "Data systems", "AI platform", "Advanced AI products"],
   },
   {
-    phase: "Phase 3 — AI Research",
+    phase: "Phase 3: AI Research",
     year: "2028 – 2030",
     items: ["Model research", "AI infrastructure", "Computing", "Dataset engineering", "LLM research"],
   },
   {
-    phase: "Phase 4 — Indonesian AI Technology",
+    phase: "Phase 4: Indonesian AI Technology",
     year: "2030+",
     items: ["Indonesian LLM", "AI infrastructure", "Strategic technology", "Government collaboration", "National security technology"],
   },
@@ -467,7 +467,7 @@ export const roadmapPhases = [
 export const positioningCards = [
   { title: "Corporate", body: "N⁻¹ Labs adalah mitra teknologi yang membangun sistem AI, automation, dan software untuk mendukung pertumbuhan bisnis secara berkelanjutan." },
   { title: "Investor", body: "N⁻¹ Labs membangun kapabilitas secara bertahap, dari software engineering menuju AI infrastructure, dengan arah jangka panjang pada teknologi AI strategis Indonesia." },
-  { title: "Government", body: "N⁻¹ Labs adalah perusahaan teknologi Indonesia dengan visi mendukung kemandirian teknologi AI nasional, termasuk potensi kontribusi terhadap kebutuhan strategis pemerintahan." },
-  { title: "Technology", body: "N⁻¹ Labs merancang AI Agent, sistem orkestrasi, dan infrastruktur data sebagai fondasi menuju kapabilitas AI yang lebih dalam, termasuk riset model." },
+  { title: "Government", body: "N⁻¹ Labs adalah perusahaan teknologi Indonesia yang ingin mendukung kemandirian teknologi AI nasional, termasuk kebutuhan strategis pemerintah." },
+  { title: "Technology", body: "N⁻¹ Labs merancang AI Agent, sistem orkestrasi, dan infrastruktur data untuk membangun kapabilitas AI yang lebih dalam, termasuk riset model." },
   { title: "International", body: "N⁻¹ Labs is an Indonesian AI technology company building intelligent systems today, with a long-term ambition to contribute to Indonesia's sovereign AI capability." },
 ];
