@@ -133,7 +133,7 @@ export const LANDING_HTML = `
 </article>
 <article class="card card--row card--open span-4 m-nolift">
 <h3>Sistem website membuat profil usaha</h3>
-<p>Profil usaha yang nyaman dibuka di ponsel maupun komputer.</p>
+<p>Halaman profil dan layanan usaha Anda, dibuat agar terbaca di ponsel.</p>
 <div class="panel"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ay:40px"><div class="ui ui-panel ui-checks" data-ui="checklist"><div class="ui-checks__head"><div class="ui-title">Website profil usaha</div><span class="ui-spacer"></span><div class="ui-meta" data-checks-count>3 dari 5</div></div><div class="ui-checks__bar"><i data-checks-bar style="--k:0.6"></i></div><ul class="ui-checks__list"><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Halaman profil dan layanan</span></li><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Tampilan ponsel diperiksa</span></li><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Tombol WhatsApp terpasang</span></li><li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Halaman kontak</span></li><li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Terbit di domain usaha</span></li></ul></div></div></div></div>
 </article>
 </div>
@@ -179,7 +179,7 @@ export const LANDING_HTML = `
 <div class="grid grid--top fill">
 <div class="span-5">
 <h2 id="produk-h">Dua sistem kami sudah berjalan</h2>
-<p class="t-lead" style="margin-top: var(--s-5)">N⁻¹ Labs berdiri tahun 2026. Yang bisa Anda periksa hari ini: Getruzz, produk buatan kami sendiri, dan Systemma, sistem custom yang kami bangun khusus untuk satu usaha.</p>
+<p class="t-lead" style="margin-top: var(--s-5)">Getruzz adalah produk buatan kami sendiri. Systemma adalah sistem custom yang kami bangun untuk satu usaha. Keduanya sudah berjalan.</p>
 <ul class="rows" style="margin-top: var(--s-6)">
 <li><span class="rows__name">Systemma</span><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman. Berjalan di produksi.</p></li>
 <li><span class="rows__name">Getruzz</span><p>Platform klub olahraga, sudah live.</p></li>
