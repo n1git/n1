@@ -221,7 +221,7 @@ export const productCategories: ProductCategory[] = [
 export const buildAreas = [
   {
     title: "Intelligent Systems",
-    body: "AI Agent yang bertindak sebagai lapisan cerdas antara pelanggan dan sistem bisnis — memahami konteks, bukan sekadar merespons kata kunci.",
+    body: "AI Agent yang bertindak sebagai lapisan cerdas antara pelanggan dan sistem bisnis. Ia memahami konteks percakapan, tidak hanya mencocokkan kata kunci.",
   },
   {
     title: "Business Infrastructure",
@@ -233,7 +233,7 @@ export const buildAreas = [
   },
   {
     title: "Digital Products",
-    body: "Produk digital lintas kategori — dari platform bisnis hingga game — sebagai eksplorasi kemampuan engineering dan desain sistem.",
+    body: "Produk digital lintas kategori, dari platform bisnis sampai game, untuk menguji kemampuan engineering dan desain sistem.",
   },
 ];
 
@@ -253,7 +253,7 @@ export const projects: Project[] = [
   {
     num: "01",
     title: "AI Agent Customer Service",
-    position: "AI Agent sebagai digital workforce, bukan sekadar chatbot.",
+    position: "AI Agent sebagai digital workforce.",
     problem:
       "Layanan pelanggan konvensional terbatas oleh jam operasional dan kapasitas human agent, sehingga respons terhadap pertanyaan berulang sering lambat dan tidak konsisten.",
     solution:
@@ -270,7 +270,7 @@ export const projects: Project[] = [
       "Layanan tersedia tanpa henti, kapan pun dibutuhkan",
     ],
     learned:
-      "Proyek ini menjadi fondasi awal kemampuan N⁻¹ Labs dalam merancang AI Agent yang memahami konteks percakapan dan terintegrasi dengan sistem knowledge — kapabilitas yang menjadi dasar pengembangan AI Agent pada proyek-proyek berikutnya.",
+      "Dari proyek ini N⁻¹ Labs belajar merancang AI Agent yang memahami konteks percakapan dan terhubung ke sistem knowledge. Pengalaman itu dipakai di proyek AI Agent berikutnya.",
   },
   {
     num: "02",
@@ -279,7 +279,7 @@ export const projects: Project[] = [
     problem:
       "Pengelolaan voucher secara manual rentan terhadap duplikasi klaim, sulit dilacak, dan menyulitkan proses validasi saat digunakan dalam kampanye berskala besar.",
     solution:
-      "N⁻¹ Labs membangun sistem voucher digital yang menangani seluruh siklus hidup voucher secara terintegrasi — mulai dari pembuatan, distribusi, klaim oleh pengguna, validasi, hingga redemption dan pelacakan transaksi.",
+      "N⁻¹ Labs membangun sistem voucher digital yang menangani seluruh siklus voucher: pembuatan, distribusi, klaim oleh pengguna, validasi, redemption, dan pelacakan transaksi.",
     function: [
       "Mendukung campaign dan promotion",
       "Mendukung customer acquisition",
@@ -292,12 +292,12 @@ export const projects: Project[] = [
       "Data transaksi tercatat dan terlacak dengan jelas",
     ],
     learned:
-      "Proyek ini memperkuat kemampuan N⁻¹ Labs dalam merancang sistem transaksional yang andal dan aman — dasar penting bagi sistem bisnis berskala yang dikembangkan pada proyek-proyek berikutnya.",
+      "Dari proyek ini N⁻¹ Labs belajar merancang sistem transaksional yang andal dan aman, yang dipakai lagi di sistem bisnis berikutnya.",
   },
   {
     num: "03",
     title: "WhatsApp Environment for AI Customer Service",
-    position: "WhatsApp bukan sekadar channel, melainkan bagian dari AI Customer Service infrastructure.",
+    position: "WhatsApp sebagai bagian dari AI Customer Service infrastructure.",
     problem:
       "Layanan pelanggan berbasis WhatsApp umumnya dikelola secara manual, sehingga sulit diintegrasikan dengan AI Agent, riwayat percakapan, dan sistem bisnis secara konsisten.",
     solution:
@@ -316,16 +316,16 @@ export const projects: Project[] = [
       "Percakapan pelanggan tercatat secara konsisten",
     ],
     learned:
-      "Proyek ini memperkuat kemampuan N⁻¹ Labs dalam membangun AI communication infrastructure — menjadikan WhatsApp bagian dari sistem AI Customer Service yang utuh, bukan sekadar saluran pesan.",
+      "Dari proyek ini N⁻¹ Labs belajar membangun AI communication infrastructure, dengan WhatsApp sebagai bagian dari sistem AI Customer Service.",
   },
   {
     num: "04",
     title: "E-Commerce",
-    position: "End-to-end commerce system — dari frontend hingga backend.",
+    position: "End-to-end commerce system, dari frontend sampai backend.",
     problem:
       "Bisnis yang ingin berjualan secara digital membutuhkan sistem commerce yang menyatukan katalog produk, transaksi, pembayaran, dan pengelolaan operasional dalam satu platform yang andal.",
     solution:
-      "N⁻¹ Labs membangun sistem e-commerce end-to-end yang mencakup seluruh alur belanja — dari katalog produk hingga pengelolaan admin dan analitik bisnis.",
+      "N⁻¹ Labs membangun sistem e-commerce end-to-end yang mencakup seluruh alur belanja, dari katalog produk sampai pengelolaan admin dan analitik bisnis.",
     function: [
       "Product catalog dan customer management",
       "Cart dan checkout",
@@ -338,7 +338,7 @@ export const projects: Project[] = [
       "Operasional toko dapat dikelola secara terpusat",
     ],
     learned:
-      "Proyek ini menegaskan kemampuan N⁻¹ Labs dalam membangun sistem commerce secara utuh — dari frontend, backend, hingga integrasi pembayaran — sebagai bagian dari kapabilitas software engineering inti perusahaan.",
+      "Proyek ini mencakup sistem commerce secara utuh: frontend, backend, dan integrasi pembayaran. Ini bagian dari kemampuan software engineering inti N⁻¹ Labs.",
   },
   {
     num: "05",
@@ -359,16 +359,16 @@ export const projects: Project[] = [
       "Menguji real-time interaction dan system design pada skala berbeda",
     ],
     learned:
-      "Meski berbeda kategori dari proyek bisnis lainnya, proyek ini tetap relevan dengan kapabilitas inti N⁻¹ Labs: system design, backend engineering, real-time interaction, dan digital product development — kemampuan yang juga dibutuhkan dalam membangun sistem AI yang responsif dan interaktif.",
+      "Meski berbeda kategori dari proyek bisnis lainnya, proyek ini tetap memakai kemampuan inti N⁻¹ Labs: system design, backend engineering, real-time interaction, dan digital product development. Kemampuan yang sama dibutuhkan untuk sistem AI yang responsif dan interaktif.",
   },
   {
     num: "06",
     title: "ERP Management System for Swimming Club",
     position: "Membangun centralized management system untuk mengintegrasikan aktivitas operasional swimming club.",
     problem:
-      "Operasional swimming club yang melibatkan banyak entitas — anggota, pelatih, kelas, dan jadwal — sulit dikelola tanpa satu sistem data yang terpusat.",
+      "Operasional swimming club yang melibatkan banyak entitas (anggota, pelatih, kelas, dan jadwal) sulit dikelola tanpa satu sistem data yang terpusat.",
     solution:
-      "N⁻¹ Labs mengembangkan sistem ERP yang mencakup member management, student database, coach management, class management, penjadwalan, absensi, administrasi, manajemen operasional, hingga pelaporan — seluruhnya dalam satu sistem data yang terpusat.",
+      "N⁻¹ Labs mengembangkan sistem ERP yang mencakup member management, student database, coach management, class management, penjadwalan, absensi, administrasi, manajemen operasional, dan pelaporan, semuanya dalam satu sistem data terpusat.",
     function: [
       "Member dan student database management",
       "Coach dan class management",
@@ -380,7 +380,7 @@ export const projects: Project[] = [
       "Struktur data relasional yang matang untuk skala enterprise",
     ],
     learned:
-      "Proyek ini memperkuat kemampuan N⁻¹ Labs dalam merancang sistem manajemen operasional multi-entitas yang membutuhkan struktur data relasional yang matang — kapabilitas penting bagi sistem enterprise ke depannya.",
+      "Dari proyek ini N⁻¹ Labs belajar merancang sistem operasional multi-entitas dengan struktur data relasional yang rapi, yang juga dibutuhkan sistem enterprise.",
   },
 ];
 
@@ -432,12 +432,12 @@ export const securityAreas = [
 ];
 
 export const values = [
-  { title: "Build", body: "Kami membangun, bukan sekadar merencanakan — setiap ide diarahkan menjadi sistem yang nyata dan dapat digunakan." },
-  { title: "Research", body: 'Kami menempatkan riset sebagai bagian dari proses kerja, bukan langkah tambahan — sesuai semangat "Labs" dalam nama kami.' },
+  { title: "Build", body: "Kami membangun. Setiap ide diarahkan menjadi sistem yang nyata dan bisa dipakai." },
+  { title: "Research", body: 'Riset adalah bagian dari proses kerja kami, sesuai semangat "Labs" dalam nama kami.' },
   { title: "Precision", body: "Kami mengutamakan ketelitian dalam merancang sistem, karena kesalahan kecil dapat berdampak besar pada skala produksi." },
   { title: "Ownership", body: "Kami mengembangkan teknologi secara mandiri agar kapabilitas yang dibangun benar-benar menjadi milik dan kendali sendiri." },
   { title: "Innovation", body: "Kami terus mengeksplorasi pendekatan baru dalam merancang AI Agent, sistem, maupun produk digital." },
-  { title: "Integrity", body: "Kami menjaga kejujuran dalam mengkomunikasikan kapabilitas — membedakan dengan jelas antara yang sudah ada dan yang masih menjadi visi." },
+  { title: "Integrity", body: "Kami menyampaikan kemampuan apa adanya dan membedakan yang sudah ada dari yang masih menjadi visi." },
   { title: "Impact", body: "Kami mengukur keberhasilan dari dampak nyata yang dihasilkan bagi pengguna, industri, dan pada akhirnya, bangsa." },
 ];
 
@@ -466,7 +466,7 @@ export const roadmapPhases = [
 
 export const positioningCards = [
   { title: "Corporate", body: "N⁻¹ Labs adalah mitra teknologi yang membangun sistem AI, automation, dan software untuk mendukung pertumbuhan bisnis secara berkelanjutan." },
-  { title: "Investor", body: "N⁻¹ Labs membangun kapabilitas secara bertahap — dari software engineering menuju AI infrastructure — dengan arah jangka panjang pada teknologi AI strategis Indonesia." },
+  { title: "Investor", body: "N⁻¹ Labs membangun kapabilitas secara bertahap, dari software engineering menuju AI infrastructure, dengan arah jangka panjang pada teknologi AI strategis Indonesia." },
   { title: "Government", body: "N⁻¹ Labs adalah perusahaan teknologi Indonesia dengan visi mendukung kemandirian teknologi AI nasional, termasuk potensi kontribusi terhadap kebutuhan strategis pemerintahan." },
   { title: "Technology", body: "N⁻¹ Labs merancang AI Agent, sistem orkestrasi, dan infrastruktur data sebagai fondasi menuju kapabilitas AI yang lebih dalam, termasuk riset model." },
   { title: "International", body: "N⁻¹ Labs is an Indonesian AI technology company building intelligent systems today, with a long-term ambition to contribute to Indonesia's sovereign AI capability." },

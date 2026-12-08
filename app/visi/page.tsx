@@ -69,8 +69,7 @@ export default function VisiPage() {
 
           <SubSec id="about" label="Tentang" title="Perusahaan yang membangun bertahap">
             <p>
-              Didirikan pada 2 September 2026, N⁻¹ Labs hadir bukan sebagai software house biasa, melainkan
-              sebagai perusahaan yang membangun kapabilitasnya secara bertahap: dimulai dari software
+              Didirikan pada 2 September 2026, N⁻¹ Labs hadir sebagai perusahaan yang membangun kapabilitasnya secara bertahap, bukan software house biasa: dimulai dari software
               engineering, menuju sistem bisnis dan automation, hingga akhirnya pada pengembangan AI Agent
               dan AI Infrastructure. Setiap proyek dirancang untuk memperkuat fondasi teknis menuju arah
               tersebut.
@@ -109,7 +108,7 @@ export default function VisiPage() {
 
           <SubSec id="philosophy" label="Filosofi" title="N⁻¹: selalu satu langkah sebelum selesai">
             <p className="sub-lead">
-              Nama kami bukan kebetulan. Dalam matematika, N melambangkan bilangan penuh: hasil akhir,
+              Dalam matematika, N melambangkan bilangan penuh: hasil akhir,
               versi sempurna, titik selesai. Kami menamai diri <b>N⁻¹</b> karena percaya titik itu tidak
               pernah benar-benar sampai. Selalu ada satu hal yang kurang, satu hal yang bisa dibangun,
               diperbaiki, atau dikembangkan lagi.
@@ -130,19 +129,19 @@ export default function VisiPage() {
               </div>
             </div>
             <p>
-              Bagi kami, kedua penanda itu bukan sekadar label kategori. Itu adalah N dan N⁻¹: apa yang
+              Kedua penanda itu mewakili N dan N⁻¹: apa yang
               telah tercapai, dan satu hal yang sengaja kami biarkan belum selesai, karena di situlah kerja
               berikutnya dimulai.
             </p>
-            <h3 className="sub-h3">Bukti, bukan sekadar klaim</h3>
+            <h3 className="sub-h3">Buktinya</h3>
             <ul className="sub-rows">
               <li>
                 <span className="n">01</span>
                 <div>
                   <h3>Journey yang berhenti di &ldquo;Vision&rdquo;</h3>
                   <p>
-                    Technology Journey sengaja berakhir di tahap yang masih berlabel Vision, bukan karena
-                    belum selesai ditulis, tapi karena memang belum tercapai.{" "}
+                    Technology Journey sengaja berakhir di tahap yang masih berlabel Vision, karena tahap itu
+                    memang belum tercapai.{" "}
                     <a href="#journey">Lihat perjalanan teknologi</a>
                   </p>
                 </div>
@@ -150,10 +149,9 @@ export default function VisiPage() {
               <li>
                 <span className="n">02</span>
                 <div>
-                  <h3>Roadmap menuju horizon, bukan garis akhir</h3>
+                  <h3>Roadmap berakhir di horizon terbuka</h3>
                   <p>
-                    Development Roadmap berakhir di &ldquo;2030+&rdquo;, sebuah horizon terbuka, bukan
-                    tenggat yang bisa dicoret selesai. <a href="#roadmap">Lihat roadmap</a>
+                    Development Roadmap berakhir di &ldquo;2030+&rdquo;, horizon terbuka yang tidak bisa dicoret selesai. <a href="#roadmap">Lihat roadmap</a>
                   </p>
                 </div>
               </li>
@@ -162,14 +160,14 @@ export default function VisiPage() {
                 <div>
                   <h3>Enam proyek, enam fondasi</h3>
                   <p>
-                    Setiap proyek yang telah dibangun bukan tujuan akhir, melainkan satu lapisan fondasi
+                    Setiap proyek yang telah dibangun menjadi satu lapisan fondasi
                     menuju kapabilitas berikutnya. <a href={withBasePath("/portofolio")}>Lihat portofolio</a>
                   </p>
                 </div>
               </li>
             </ul>
             <p className="sub-note">
-              Begitulah cara kami bekerja: N⁻¹ hari ini, mendekati N esok, tanpa pernah benar-benar sampai.
+              Cara kerjanya: N⁻¹ hari ini, mendekati N esok, tanpa pernah benar-benar sampai.
             </p>
           </SubSec>
 
@@ -216,8 +214,7 @@ export default function VisiPage() {
 
           <SubSec id="journey" label="Perjalanan kapabilitas" title="Perjalanan teknologi">
             <p className="sub-lead">
-              Proyek-proyek yang telah dikerjakan N⁻¹ Labs bukan kumpulan proyek yang berdiri sendiri,
-              melainkan tahapan yang membangun kapabilitas perusahaan menuju teknologi AI berskala
+              Proyek-proyek N⁻¹ Labs adalah tahapan yang membangun kapabilitas perusahaan menuju teknologi AI berskala
               nasional.
             </p>
             <ol className="sub-rows">
@@ -234,7 +231,7 @@ export default function VisiPage() {
               ))}
             </ol>
             <p className="sub-note">
-              Delapan tahap ini sengaja berhenti di sebuah Vision, bukan garis akhir, karena bagi N⁻¹ tidak
+              Delapan tahap ini sengaja berhenti di sebuah Vision, karena bagi N⁻¹ tidak
               ada garis akhir.
             </p>
           </SubSec>
@@ -266,9 +263,8 @@ export default function VisiPage() {
               ))}
             </div>
             <p className="sub-note">
-              N⁻¹ Labs tidak memposisikan dirinya sebagai penyedia chatbot maupun software development
-              semata, melainkan sebagai perusahaan yang membangun jenjang kapabilitas menuju teknologi AI
-              berskala nasional.
+              N⁻¹ Labs memposisikan dirinya sebagai perusahaan yang membangun jenjang kapabilitas menuju teknologi AI
+              berskala nasional, tidak hanya sebagai penyedia chatbot atau software development.
             </p>
             <h3 className="sub-h3">Visi jangka panjang</h3>
             <Tag kind="vision" />
