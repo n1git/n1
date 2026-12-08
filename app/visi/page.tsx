@@ -238,9 +238,8 @@ export default function VisiPage() {
 
           <SubSec id="vision" label="Arah perusahaan" title="Visi">
             <p className="sub-quote">
-              &ldquo;Membangun teknologi Artificial Intelligence Indonesia yang mandiri, berdaulat, dan
-              mampu digunakan untuk kebutuhan masyarakat, industri, serta kepentingan strategis
-              nasional.&rdquo;
+              &ldquo;Membangun teknologi Artificial Intelligence Indonesia yang mandiri dan berdaulat, untuk
+              kebutuhan masyarakat, industri, dan kepentingan strategis nasional.&rdquo;
             </p>
             <p>
               Visi ini menjadi arah jangka panjang N⁻¹ Labs, yang secara bertahap dijabarkan ke dalam
@@ -331,8 +330,8 @@ export default function VisiPage() {
               ))}
             </ul>
             <p className="sub-quote">
-              &ldquo;Mengembangkan teknologi AI yang dapat menjadi bagian dari technological capability
-              Indonesia dalam menjaga keamanan dan kedaulatan negara.&rdquo;
+              &ldquo;Mengembangkan teknologi AI untuk memperkuat technological capability Indonesia dalam
+              menjaga keamanan dan kedaulatan negara.&rdquo;
             </p>
             <p className="sub-callout">
               <b>Catatan penting:</b> N⁻¹ Labs bukan perusahaan militer, dan saat ini belum memiliki kerja

@@ -80,7 +80,7 @@ export default function PrivacyPage() {
             <h2 id="penyimpanan">Penyimpanan</h2>
             <p>
               Data chat dan booking disimpan di Google Sheets milik N⁻¹ Labs melalui Google Apps Script, dan
-              tim kami menerima pemberitahuan lewat email. Google bertindak sebagai penyedia layanan
+              tim kami menerima pemberitahuan lewat email. Google menyediakan layanan
               penyimpanan dan email tersebut. Setelah booking, Anda juga mengirim detail dan bukti
               transfer sendiri lewat WhatsApp, yang berjalan di layanan WhatsApp.
             </p>
