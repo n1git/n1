@@ -34,7 +34,7 @@ export const LANDING_HTML = `
 <section class="section" id="order" aria-labelledby="order-h">
 <div class="wrap">
 <div class="grid grid--top">
-<h2 class="span-5" id="order-h">Sistem order semua pesanan dalam satu jendela</h2>
+<h2 class="span-5" id="order-h">Sistem order menampung semua pesanan dalam satu jendela</h2>
 <p class="span-6 start-7">Pesanan dari WhatsApp, pelanggan, atau agen masuk ke satu daftar. Buka satu pesanan untuk melihat percakapan, stok, dan statusnya, dari masuk sampai selesai. <a class="link" href="#mulai">Lihat cara memulai</a></p>
 </div>
 <div class="ui app fill" role="img" aria-label="Jendela sistem order: daftar pesanan di kiri, percakapan pesanan nomor 1042 di kanan" data-ui-pause-host>
@@ -81,7 +81,7 @@ export const LANDING_HTML = `
 <section class="section g2" id="layanan" aria-labelledby="layanan-h">
 <div class="wrap">
 <div class="group">
-<div class="section-head"><h2 id="layanan-h">Lima sistem lain bisa menyusul. <span class="muted">Ditambah satu per satu setelah sistem order berjalan.</span></h2></div>
+<div class="section-head"><h2 id="layanan-h">Lima sistem lain <span class="muted">ditambahkan satu per satu setelah sistem order berjalan.</span></h2></div>
 <div class="grid">
 <article class="card card--row card--open span-6 m-nolift">
 <h3>Sistem gudang memantau stok</h3>
