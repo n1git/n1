@@ -259,6 +259,8 @@
 .booking-form .field__hint { font: 400 var(--t-small)/1.4 var(--font-text); color: var(--p-muted); }
 .booking-form .check { display: flex; gap: var(--s-3); align-items: flex-start; font-size: var(--t-small); line-height: 1.5; color: var(--soft); }
 .booking-form .check input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--p-accent); }
+.booking-form .booking-submit { min-height: 48px; padding-inline: var(--s-6); }
+@media (max-width: 639px) { .booking-form .booking-submit { width: 100%; justify-content: center; } }
 .booking-form .booking-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
 .booking-form .field__error { font: 500 var(--t-small)/1.4 var(--font-text); color: var(--error); }
 .booking-form .field__error::before { content: "!"; display: inline-grid; place-items: center; width: 16px; height: 16px; margin-right: var(--s-2); border-radius: 50%; background: var(--error); color: var(--p-bg); font-size: 12px; line-height: 1; vertical-align: -2px; }

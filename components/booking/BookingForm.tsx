@@ -211,10 +211,10 @@ export default function BookingForm() {
 
       <div className="full">
         <button type="submit" className="btn btn--primary booking-submit">
-          Kirim booking
+          Ajukan konsultasi
         </button>
         <p className="field__hint" role="status" style={{ marginTop: "var(--s-3)" }}>
-          {count ? `${count} isian perlu diperbaiki sebelum booking dikirim.` : ""}
+          {count ? `${count} isian perlu diperbaiki sebelum dikirim.` : ""}
         </p>
       </div>
     </form>
