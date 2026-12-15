@@ -467,3 +467,14 @@
   #layanan .grid > .card { grid-column: 1 / -1; }
   main > :is(section, .section).g2 > .wrap { grid-template-rows: auto auto; row-gap: var(--s-6); }
 }
+
+.testi { list-style: none; margin: var(--s-7) 0 0; padding: 0; display: grid; gap: var(--s-5); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 900px) { .testi { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.testi__item { display: flex; flex-direction: column; gap: var(--s-5); padding: var(--s-6); background: var(--p-surface); border: 1px solid var(--line); border-radius: 16px; }
+.testi__quote { margin: 0; flex: 1; font: 500 clamp(18px, 1.5vw, 22px)/1.4 var(--font-display); letter-spacing: -0.01em; color: var(--p-ink); }
+.testi__quote::before { content: ""; display: block; width: 32px; height: 3px; margin-bottom: var(--s-4); background: var(--p-accent); }
+.testi__who { display: flex; align-items: center; gap: var(--s-3); }
+.testi__av { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--p-accent); color: var(--p-accent-ink); font: 600 16px/1 var(--font-text); flex: none; }
+.testi__who b { display: block; font: 600 var(--t-small)/1.3 var(--font-text); color: var(--p-ink); }
+.testi__who span:not(.testi__av) { display: block; font: 400 var(--t-small)/1.3 var(--font-text); color: var(--p-muted); }
+.testi__sys { align-self: flex-start; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font: 500 12px/1.4 var(--font-text); color: var(--p-muted); }

@@ -1,3 +1,32 @@
+import { testimonials } from "./content";
+
+const escapeHtml = (value: string) =>
+  value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const TESTIMONIALS_HTML = testimonials.length
+  ? `
+<section class="section" id="testimoni" aria-labelledby="testimoni-h">
+<div class="wrap">
+<div class="grid grid--top">
+<h2 class="span-5" id="testimoni-h">Kata klien</h2>
+<p class="span-6 start-7 t-lead">Dari klien yang sistemnya sudah berjalan.</p>
+</div>
+<ul class="testi">
+${testimonials
+  .map(
+    (item) => `<li class="testi__item">
+<blockquote class="testi__quote">${escapeHtml(item.quote)}</blockquote>
+<div class="testi__who"><span class="testi__av" aria-hidden="true">${escapeHtml(item.name.charAt(0))}</span><div><b>${escapeHtml(item.name)}</b><span>${escapeHtml(item.role)}</span></div></div>
+<span class="testi__sys">${escapeHtml(item.system)}</span>
+</li>`,
+  )
+  .join("\n")}
+</ul>
+</div>
+</section>
+`
+  : "";
+
 export const LANDING_HTML = `
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
 <div class="wrap"><div class="hero-text grid hero__grid">
@@ -191,4 +220,4 @@ export const LANDING_HTML = `
 </div>
 </div>
 </section>
-`;
+` + TESTIMONIALS_HTML;

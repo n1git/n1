@@ -13,6 +13,15 @@ export const contact: Contact = {
   email: "contact@n-1labs.com",
 };
 
+export type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  system: string;
+};
+
+export const testimonials: Testimonial[] = [];
+
 export type Service = { name: string; description: string };
 
 export const services: Service[] = [
