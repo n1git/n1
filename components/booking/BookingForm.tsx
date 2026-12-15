@@ -117,8 +117,8 @@ export default function BookingForm() {
           <li>Kami menghubungi Anda lewat WhatsApp dalam satu hari kerja untuk konsultasi awal gratis.</li>
           <li>Anda menerima penawaran tertulis dengan harga tetap per tahap.</li>
           <li>
-            DP dibayar setelah Anda menyetujui penawaran, dan dikembalikan penuh jika hasil tahap awal
-            tidak Anda terima.
+            DP dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap
+            berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.
           </li>
         </ol>
         <a className="btn btn--primary" href={buildWhatsAppUrl(submitted)} target="_blank" rel="noopener noreferrer">
@@ -198,8 +198,8 @@ export default function BookingForm() {
         <label className="check">
           <input {...field("agreed")} type="checkbox" checked={agreed} onChange={(e) => setAgreed(e.target.checked)} />
           <span>
-            Saya memahami DP dibayar setelah saya menyetujui penawaran tertulis, dan dikembalikan penuh jika
-            hasil tahap awal tidak saya terima.
+            Saya memahami DP dibayar setelah saya menyetujui penawaran tertulis dan menjadi bagian dari
+            tahap pertama, dan tahap berikutnya dibayar setelah tahap sebelumnya saya periksa dan sepakati.
           </span>
         </label>
         {error("agreed")}

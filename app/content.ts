@@ -71,7 +71,7 @@ export const startSteps = [
   },
   {
     title: "DP setelah setuju",
-    body: "DP dibayar setelah Anda menyetujui penawaran, dan dikembalikan penuh jika hasil tahap awal tidak Anda terima.",
+    body: "DP dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
   },
   {
     title: "Develop & Integrate",

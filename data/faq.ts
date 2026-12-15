@@ -384,7 +384,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Berapa harga dan bagaimana DP-nya?",
     answer:
-      "Booking dan konsultasi awal gratis. Setelah itu Anda menerima penawaran tertulis dengan harga tetap per tahap, jadi nominalnya bergantung pada sistem dan kebutuhan Anda.\n\nDP baru dibayar setelah Anda menyetujui penawaran, dan dikembalikan penuh jika hasil tahap awal tidak Anda terima.",
+      "Booking dan konsultasi awal gratis. Setelah itu Anda menerima penawaran tertulis dengan harga tetap per tahap, jadi nominalnya bergantung pada sistem dan kebutuhan Anda.\n\nDP baru dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
     quickReplies: [
       { label: "Apakah aman?", targetId: "safety" },
       { label: "Konsultasi gratis", targetId: "consultation" },
@@ -431,7 +431,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apakah aman membayar DP?",
     answer:
-      "Anda tidak membayar apa pun saat booking. DP dibayar setelah Anda menyetujui penawaran tertulis, dan dikembalikan penuh jika hasil tahap awal tidak Anda terima.\n\nSistem dikembangkan per tahap, dan tahap berikutnya baru dimulai setelah tahap sebelumnya Anda periksa dan setujui.",
+      "Anda tidak membayar apa pun saat booking. DP dibayar setelah Anda menyetujui penawaran tertulis dan menjadi bagian dari tahap pertama.\n\nSistem dikembangkan per tahap. Tahap berikutnya baru dimulai dan dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
     quickReplies: [
       { label: "Produk yang sudah berjalan", targetId: "products" },
       { label: "Harga dan DP", targetId: "pricing" },

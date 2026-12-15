@@ -56,7 +56,7 @@ export default function BookingPage() {
                 <li>
                   <span>
                     <b>DP setelah setuju</b>
-                    Dikembalikan penuh jika hasil tahap awal tidak Anda terima.
+                    DP menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.
                   </span>
                 </li>
               </ol>

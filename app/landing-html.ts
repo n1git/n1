@@ -148,17 +148,17 @@ export const LANDING_HTML = `
 <ol class="rows" style="margin-top: var(--s-7)">
 <li><span class="rows__name">1. Booking</span><p>Isi form. Belum ada pembayaran.</p></li>
 <li><span class="rows__name">2. Konsultasi gratis</span><p>Anda menerima penawaran tertulis dengan harga tetap per tahap.</p></li>
-<li><span class="rows__name">3. DP setelah setuju</span><p>Dikembalikan penuh jika hasil tahap awal tidak Anda terima.</p></li>
+<li><span class="rows__name">3. DP setelah setuju</span><p>DP menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.</p></li>
 <li><span class="rows__name">4. Develop dan integrate</span><p>Sistem dibangun per tahap dan dihubungkan ke proses yang berjalan.</p></li>
 <li><span class="rows__name">5. Automate</span><p>Proses rutin diotomatisasi.</p></li>
 </ol>
 </div>
-<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Penawaran tertulis tahap 1 dengan harga tetap per tahap dan DP yang dikembalikan penuh">
+<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Penawaran tertulis tahap 1 dengan harga tetap per tahap, dan DP sebagai bagian dari tahap pertama">
 <div class="stage stage--fade-b"><div class="at-corner to-edge" style="--ax:40px;--ay:40px" aria-hidden="true"><div class="ui ui-doc" data-ui="doc"><article class="ui-doc__page">
 <div class="ui-doc__label">Penawaran tertulis, tahap 1</div>
 <div class="ui-doc__title">Sistem order untuk usaha Anda</div>
 <div class="ui-doc__text">Tahap 1 mencakup pencatatan pesanan dari WhatsApp, pelanggan, dan agen dalam satu alur, dengan <mark class="ui-doc__mark is-on">harga tetap per tahap</mark>.</div>
-<div class="ui-doc__text">DP dibayar setelah penawaran ini Anda setujui. <mark class="ui-doc__mark" data-kind="Jaminan" data-msg="Dikembalikan penuh jika hasil tahap awal tidak Anda terima." data-where="Penawaran tertulis, bagian DP">DP dikembalikan penuh</mark> jika hasil tahap awal tidak Anda terima.</div>
+<div class="ui-doc__text">DP dibayar setelah penawaran ini Anda setujui. <mark class="ui-doc__mark" data-kind="Pembayaran" data-msg="Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati." data-where="Penawaran tertulis, bagian DP">DP menjadi bagian dari tahap pertama</mark>, dan tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.</div>
 <div class="ui-doc__text">Tahap berikutnya dimulai setelah tahap ini Anda periksa dan setujui.</div>
 <div class="ui-doc__text">Sistem lain seperti keuangan, gudang, atau kasir bisa ditambah kemudian sebagai tahap tersendiri.</div>
 </article><aside class="ui-doc__note ui-panel is-on" aria-live="polite"><div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Harga</span></div><div class="ui-doc__msg" data-doc-msg>Tetap per tahap, tertulis sebelum Anda membayar.</div><div class="ui-doc__where" data-doc-where>Penawaran tertulis, bagian harga</div></aside></div></div></div>
