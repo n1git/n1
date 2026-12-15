@@ -1,13 +1,14 @@
 import type { ReactNode } from "react";
 import { withBasePath } from "./base-path";
+import { localePath, tr, type Lang } from "./i18n";
 
-export function SubBack({ href = "/", label = "Beranda" }: { href?: string; label?: string }) {
+export function SubBack({ href = "/", label = "Beranda", lang = "id" }: { href?: string; label?: string; lang?: Lang }) {
   return (
-    <a className="sub-back" href={withBasePath(href)}>
+    <a className="sub-back" href={withBasePath(localePath(lang, href))}>
       <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
         <path d="M12 7H2m4-4L2 7l4 4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
-      {label}
+      {tr(lang, label)}
     </a>
   );
 }

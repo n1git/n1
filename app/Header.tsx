@@ -1,6 +1,7 @@
 import NavLink from "./NavLink";
 import Image from "next/image";
 import { withBasePath } from "./base-path";
+import { OTHER_LANG, hasEnglish, localePath, tr, type Lang } from "./i18n";
 
 const CHEVRON = (
   <svg className="chev" viewBox="0 0 12 12" aria-hidden="true">
@@ -8,73 +9,87 @@ const CHEVRON = (
   </svg>
 );
 
-export default function Header() {
+export default function Header({ lang = "id", path }: { lang?: Lang; path?: string }) {
+  const t = (text: string) => tr(lang, text);
+  const l = (target: string) => withBasePath(localePath(lang, target));
+  const other = OTHER_LANG[lang];
   return (
     <header className="nav nav--centre">
       <div className="wrap nav__bar">
         <a className="skip-link" href="#top">
-          Lewati ke isi
+          {t("Lewati ke isi")}
         </a>
-        <a className="nav__logo" href={withBasePath("/")}>
+        <a className="nav__logo" href={l("/")}>
           <Image className="nav__logo-img" src={withBasePath("/logo-full.svg")} alt="N⁻¹ Labs" width={211} height={28} priority />
         </a>
-        <nav className="nav__links" aria-label="Utama">
+        <nav className="nav__links" aria-label={t("Utama")}>
           <div className="nav__item">
-            <a className="nav__link" href={withBasePath("/#order")}>
+            <a className="nav__link" href={l("/#order")}>
               Order
             </a>
           </div>
           <div className="nav__item">
-            <a className="nav__link" href={withBasePath("/#layanan")}>
-              Layanan {CHEVRON}
+            <a className="nav__link" href={l("/#layanan")}>
+              {t("Layanan")} {CHEVRON}
             </a>
             <div className="nav__menu">
               <div className="wrap grid">
                 <div className="menu-col span-3">
-                  <p className="t-label">Operasional</p>
-                  <a href={withBasePath("/#order")}>
-                    Sistem Order<span>Pesanan dalam satu alur</span>
+                  <p className="t-label">{t("Operasional")}</p>
+                  <a href={l("/#order")}>
+                    {t("Sistem Order")}<span>{t("Pesanan dalam satu alur")}</span>
                   </a>
-                  <a href={withBasePath("/#layanan")}>
-                    Sistem Gudang<span>Stok masuk dan keluar</span>
+                  <a href={l("/#layanan")}>
+                    {t("Sistem Gudang")}<span>{t("Stok masuk dan keluar")}</span>
                   </a>
-                  <a href={withBasePath("/#layanan")}>
-                    Sistem Kasir<span>Transaksi di toko</span>
+                  <a href={l("/#layanan")}>
+                    {t("Sistem Kasir")}<span>{t("Transaksi di toko")}</span>
                   </a>
                 </div>
                 <div className="menu-col span-3">
-                  <p className="t-label">Keuangan dan toko</p>
-                  <a href={withBasePath("/#layanan")}>
-                    Sistem Keuangan<span>Arus kas dan laporan</span>
+                  <p className="t-label">{t("Keuangan dan toko")}</p>
+                  <a href={l("/#layanan")}>
+                    {t("Sistem Keuangan")}<span>{t("Arus kas dan laporan")}</span>
                   </a>
-                  <a href={withBasePath("/#layanan")}>
-                    E-commerce<span>Katalog, keranjang, pesanan</span>
+                  <a href={l("/#layanan")}>
+                    E-commerce<span>{t("Katalog, keranjang, pesanan")}</span>
                   </a>
-                  <a href={withBasePath("/#layanan")}>
-                    Website<span>Profil usaha di ponsel</span>
+                  <a href={l("/#layanan")}>
+                    Website<span>{t("Profil usaha di ponsel")}</span>
                   </a>
                 </div>
               </div>
             </div>
           </div>
           <div className="nav__item">
-            <a className="nav__link" href={withBasePath("/#mulai")}>
-              Mulai
+            <a className="nav__link" href={l("/#mulai")}>
+              {t("Mulai")}
             </a>
           </div>
           <div className="nav__item">
-            <NavLink href="/produk">Produk</NavLink>
+            <NavLink href="/produk" lang={lang}>{t("Produk")}</NavLink>
           </div>
           <div className="nav__item">
-            <NavLink href="/portofolio">Portofolio</NavLink>
+            <NavLink href="/portofolio" lang={lang}>{t("Portofolio")}</NavLink>
           </div>
           <div className="nav__item">
-            <NavLink href="/visi">Visi</NavLink>
+            <NavLink href="/visi" lang={lang}>{t("Visi")}</NavLink>
           </div>
         </nav>
         <div className="nav__actions">
-          <a className="btn btn--primary" href={withBasePath("/session")}>
-            Konsultasi
+          {path && hasEnglish(path) && (
+            <a
+              className="btn btn--secondary nav__lang"
+              href={withBasePath(localePath(other, path))}
+              hrefLang={other}
+              lang={other}
+              aria-label={other === "en" ? "Switch to English" : "Ganti ke Bahasa Indonesia"}
+            >
+              {other.toUpperCase()}
+            </a>
+          )}
+          <a className="btn btn--primary" href={l("/session")}>
+            {t("Konsultasi")}
           </a>
         </div>
         <button className="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">

@@ -18,7 +18,7 @@ import "../public/kit/diagrams/diagram.css";
 import "../public/kit/moments/word-highlight/moment.css";
 import "./site.css";
 import "./sub.css";
-import { withBasePath } from "./base-path";
+import { BASE_PATH, withBasePath } from "./base-path";
 import { SITE_URL, pageMetadata } from "./seo";
 
 const TITLE = "N⁻¹ Labs (N-1 Labs) — Building Indonesia's Own AI Technology Capability";
@@ -38,6 +38,8 @@ export const metadata: Metadata = {
 };
 
 const HEAD_INIT = `document.documentElement.classList.add('m-enter');setTimeout(function(){document.documentElement.classList.add('m-enter-done')},700);document.documentElement.classList.add('mo-js');setTimeout(function(){document.documentElement.classList.add('mo-safe')},2500);document.addEventListener('touchstart',function(){},{passive:true});`;
+
+const LANG_INIT = `if(location.pathname.indexOf(${JSON.stringify(BASE_PATH + "/en")})===0)document.documentElement.lang="en";`;
 
 const KIT_SCRIPTS = ["/kit/system.js", "/kit/motion/motion.js", "/kit/layout/layout.js", "/kit/diagrams/mount.js"];
 
@@ -59,7 +61,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&display=swap"
           rel="stylesheet"
         />
-        <script dangerouslySetInnerHTML={{ __html: HEAD_INIT }} />
+        <script dangerouslySetInnerHTML={{ __html: HEAD_INIT + LANG_INIT }} />
         <script src={withBasePath("/kit/backgrounds/backgrounds.js")} />
       </head>
       <body>

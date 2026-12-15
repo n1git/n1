@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withBasePath } from "./base-path";
 import { contact } from "./content";
+import { hasEnglish, localePath, type Lang } from "./i18n";
 
 export const SITE_URL = "https://n-1labs.com";
 export const SITE_NAME = "N⁻¹ Labs";
@@ -17,21 +18,33 @@ type PageSeo = {
   title: string;
   description: string;
   path: string;
+  lang?: Lang;
 };
 
-export function pageMetadata({ title, description, path }: PageSeo): Metadata {
-  const url = withBasePath(path);
+export function pageMetadata({ title, description, path, lang = "id" }: PageSeo): Metadata {
+  const url = withBasePath(localePath(lang, path));
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      ...(hasEnglish(path)
+        ? {
+            languages: {
+              id: withBasePath(path),
+              en: withBasePath(localePath("en", path)),
+              "x-default": withBasePath(path),
+            },
+          }
+        : {}),
+    },
     openGraph: {
       title,
       description,
       url,
       siteName: SITE_NAME,
       images: [OG_IMAGE],
-      locale: "id_ID",
+      locale: lang === "en" ? "en_US" : "id_ID",
       type: "website",
     },
     twitter: { card: "summary", title, description, images: [OG_IMAGE.url] },

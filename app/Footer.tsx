@@ -2,6 +2,7 @@ import Image from "next/image";
 import ChatWidget from "@/components/support-chat/ChatWidget";
 import { withBasePath } from "./base-path";
 import { contact } from "./content";
+import { localePath, tr, type Lang } from "./i18n";
 
 const WHATSAPP_URL = `https://wa.me/${contact.whatsapp}`;
 const MAILTO_URL = `mailto:${contact.email}`;
@@ -14,7 +15,9 @@ function WhatsAppIcon({ size = 20 }: { size?: number }) {
   );
 }
 
-export default function Footer() {
+export default function Footer({ lang = "id" }: { lang?: Lang }) {
+  const t = (text: string) => tr(lang, text);
+  const l = (target: string) => withBasePath(localePath(lang, target));
   return (
     <>
       <footer className="footer closing footer--statement" id="contact" aria-labelledby="close-h">
@@ -22,11 +25,11 @@ export default function Footer() {
           <div className="closing__cta close--word">
             <div className="section-head--split">
               <div>
-                <h2 id="close-h">Konsultasi sistem gratis</h2>
-                <p className="t-lead">Konsultasi tidak dipungut biaya. Kami membalas lewat WhatsApp.</p>
+                <h2 id="close-h">{t("Konsultasi sistem gratis")}</h2>
+                <p className="t-lead">{t("Konsultasi tidak dipungut biaya. Kami membalas lewat WhatsApp.")}</p>
               </div>
-              <a className="btn btn--primary" href={withBasePath("/session")}>
-                Konsultasi
+              <a className="btn btn--primary" href={l("/session")}>
+                {t("Konsultasi")}
                 <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
                   <path className="m-arrow__stem" d="M1 6h8" />
                   <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
@@ -40,26 +43,26 @@ export default function Footer() {
           <div className="closing__links">
             <div className="grid">
               <div className="span-4 stack-4">
-                <p className="footer__lede">Studio sistem bisnis custom dari Semarang, Jawa Tengah.</p>
+                <p className="footer__lede">{t("Studio sistem bisnis custom dari Semarang, Jawa Tengah.")}</p>
               </div>
               <div className="span-2 start-7 footer__col">
-                <h3>Sistem</h3>
+                <h3>{t("Sistem")}</h3>
                 <ul>
-                  <li><a href={withBasePath("/#order")}>Sistem order</a></li>
-                  <li><a href={withBasePath("/#layanan")}>Sistem lain</a></li>
-                  <li><a href={withBasePath("/session")}>Konsultasi</a></li>
+                  <li><a href={l("/#order")}>{t("Sistem order")}</a></li>
+                  <li><a href={l("/#layanan")}>{t("Sistem lain")}</a></li>
+                  <li><a href={l("/session")}>{t("Konsultasi")}</a></li>
                 </ul>
               </div>
               <div className="span-2 footer__col">
                 <h3>Studio</h3>
                 <ul>
-                  <li><a href={withBasePath("/visi")}>Visi</a></li>
-                  <li><a href={withBasePath("/produk")}>Produk</a></li>
-                  <li><a href={withBasePath("/portofolio")}>Portofolio</a></li>
+                  <li><a href={l("/visi")}>{t("Visi")}</a></li>
+                  <li><a href={l("/produk")}>{t("Produk")}</a></li>
+                  <li><a href={l("/portofolio")}>{t("Portofolio")}</a></li>
                 </ul>
               </div>
               <div className="span-2 footer__col">
-                <h3>Kontak</h3>
+                <h3>{t("Kontak")}</h3>
                 <ul>
                   <li><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
                   <li><a href={MAILTO_URL}>Email</a></li>
@@ -68,7 +71,7 @@ export default function Footer() {
             </div>
             <div className="footer__legal">
               <span>&copy; 2026 N⁻¹ Labs</span>
-              <a href={withBasePath("/privacy")}>Kebijakan privasi</a>
+              <a href={l("/privacy")}>{t("Kebijakan privasi")}</a>
               <div className="socials"></div>
             </div>
           </div>
@@ -80,7 +83,7 @@ export default function Footer() {
         href={WHATSAPP_URL}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Chat via WhatsApp ke ${contact.whatsappDisplay}`}
+        aria-label={`${t("Chat via WhatsApp ke")} ${contact.whatsappDisplay}`}
       >
         <WhatsAppIcon size={28} />
       </a>
