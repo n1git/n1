@@ -30,7 +30,7 @@ export const LANDING_HTML = `
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
 <div class="wrap"><div class="hero-text grid hero__grid">
 <div class="hero__text span-5">
-<h1 id="hero-h">Bring Us Your Vision, and We Engineered the System to Power It.</h1>
+<h1 id="hero-h">Bring Us Your Vision, and We Engineer the System to Power It.</h1>
 <p class="hero__lead">We build custom digital systems adapted to your workflow. Start small with a single module, transparent fixed pricing per stage, and a free initial consultation.</p>
 <div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Konsultasi<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#layanan">Lihat layanan</a></div>
 <p class="hero__proof">Berdiri 2 September 2026 di Semarang, Jawa Tengah.</p>
