@@ -481,10 +481,8 @@
 .testi__who span:not(.testi__av) { display: block; font: 400 var(--t-small)/1.3 var(--font-text); color: var(--p-muted); }
 .testi__sys { align-self: flex-start; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font: 500 12px/1.4 var(--font-text); color: var(--p-muted); }
 img.testi__av { object-fit: cover; background: none; width: 56px; height: 56px; }
-@media (min-width: 900px) {
-  .testi--one { grid-template-columns: minmax(0, 1fr); }
-  .testi--one .testi__item { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); grid-template-rows: auto 1fr; column-gap: var(--s-8, 64px); row-gap: var(--s-4); padding: var(--s-7); }
-  .testi--one .testi__quote { grid-column: 2; grid-row: 1 / 3; }
-  .testi--one .testi__who { grid-column: 1; grid-row: 1; align-self: start; }
-  .testi--one .testi__sys { grid-column: 1; grid-row: 2; align-self: start; justify-self: start; }
-}
+.testi--one .testi__item { padding: var(--s-7); gap: var(--s-6); }
+.testi--one .testi__quote { flex: none; max-width: 960px; }
+.testi--one .testi__quote p { font: 500 clamp(22px, 2.6vw, 34px)/1.3 var(--font-display); letter-spacing: -0.015em; color: var(--p-ink); }
+.testi--one { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 639px) { .testi--one .testi__item { padding: var(--s-5); } .testi--one .testi__quote p { font-size: 20px; } }

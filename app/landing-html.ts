@@ -8,8 +8,7 @@ const TESTIMONIALS_HTML = testimonials.length
 <section class="section" id="testimoni" aria-labelledby="testimoni-h">
 <div class="wrap">
 <div class="grid grid--top">
-<h2 class="span-5" id="testimoni-h">Kata klien</h2>
-<p class="span-6 start-7 t-lead">Dari klien yang sistemnya sudah berjalan.</p>
+<h2 class="span-5" id="testimoni-h">Testimoni</h2>
 </div>
 <ul class="${testimonials.length === 1 ? "testi testi--one" : "testi"}">
 ${testimonials
