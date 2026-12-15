@@ -11,12 +11,12 @@ const TESTIMONIALS_HTML = testimonials.length
 <h2 class="span-5" id="testimoni-h">Kata klien</h2>
 <p class="span-6 start-7 t-lead">Dari klien yang sistemnya sudah berjalan.</p>
 </div>
-<ul class="testi">
+<ul class="${testimonials.length === 1 ? "testi testi--one" : "testi"}">
 ${testimonials
   .map(
     (item) => `<li class="testi__item">
-<blockquote class="testi__quote">${escapeHtml(item.quote)}</blockquote>
-<div class="testi__who"><span class="testi__av" aria-hidden="true">${escapeHtml(item.name.charAt(0))}</span><div><b>${escapeHtml(item.name)}</b><span>${escapeHtml(item.role)}</span></div></div>
+<blockquote class="testi__quote">${item.quote.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}</blockquote>
+<div class="testi__who">${item.logo ? `<img class="testi__av" src="__BASE__${item.logo.src}" alt="${escapeHtml(item.logo.alt)}" width="56" height="56">` : `<span class="testi__av" aria-hidden="true">${escapeHtml(item.name.charAt(0))}</span>`}<div><b>${escapeHtml(item.name)}</b><span>${escapeHtml(item.role)}</span></div></div>
 <span class="testi__sys">${escapeHtml(item.system)}</span>
 </li>`,
   )
