@@ -488,3 +488,23 @@ img.testi__av { object-fit: cover; background: none; width: 56px; height: 56px; 
 @media (max-width: 639px) { .testi--one .testi__item { padding: var(--s-5); } .testi--one .testi__quote p { font-size: 20px; } }
 .hero #hero-h { font-size: clamp(30px, 2.8vw + 16px, 56px); line-height: 1.12; letter-spacing: -0.02em; }
 .nav__lang { min-width: 44px; padding-inline: var(--s-3, 12px); justify-content: center; letter-spacing: 0.04em; font-weight: 600; }
+@media (max-width: 1023px) {
+  .nav:not(.is-open) .nav__actions > .nav__lang { display: inline-flex; min-width: 0; padding-inline: var(--s-3); }
+}
+.nav__lang::after { display: none; }
+@media (max-width: 480px) {
+  .nav:not(.is-open) .nav__actions .btn--primary::after { display: none; }
+}
+@media (max-width: 420px) {
+  .nav__bar { gap: 4px; }
+  .nav:not(.is-open) .nav__actions { gap: 4px; }
+  .nav__logo .nav__logo-img { height: 17px; }
+  .nav:not(.is-open) .nav__actions .btn { padding-inline: 10px; }
+  .nav:not(.is-open) .nav__actions > .nav__lang { min-width: 36px; padding-inline: 8px; }
+}
+@media (max-width: 340px) {
+  .nav:not(.is-open) .nav__actions .btn--primary { display: none; }
+}
+@media (max-width: 375px) {
+  .nav__logo .nav__logo-img { height: 14px; }
+}
