@@ -4,7 +4,7 @@ export const LANDING_HTML = `
 <div class="hero__text span-5">
 <h1 id="hero-h">Studio sistem bisnis custom dari Semarang</h1>
 <p class="hero__lead">N⁻¹ Labs membangun sistem order, keuangan, dan stok sesuai cara kerja usaha Anda. Mulai dari satu sistem, dengan konsultasi awal gratis dan harga tetap per tahap.</p>
-<div class="btn-row"><a class="btn btn--primary" href="__BASE__/booking">Booking proyek<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#layanan">Lihat layanan</a></div>
+<div class="btn-row"><a class="btn btn--primary" href="__BASE__/booking">Konsultasi<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#layanan">Lihat layanan</a></div>
 <p class="hero__proof">Berdiri 2 September 2026 di Semarang, Jawa Tengah.</p>
 </div>
 <div class="hero__art span-6 start-7" role="img" aria-label="Daftar pesanan dari WhatsApp, pelanggan, dan agen dalam satu jendela, dengan pesanan nomor 1042 yang sedang diproses">

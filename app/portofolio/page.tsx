@@ -46,7 +46,7 @@ export default function PortofolioPage() {
               Lihat produk yang sudah berjalan
             </a>
             <a className="sub-link" href={withBasePath("/booking")}>
-              Booking proyek
+              Konsultasi
             </a>
           </div>
         </div>

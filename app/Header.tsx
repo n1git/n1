@@ -74,7 +74,7 @@ export default function Header() {
         </nav>
         <div className="nav__actions">
           <a className="btn btn--primary" href={withBasePath("/booking")}>
-            Booking proyek
+            Konsultasi
           </a>
         </div>
         <button className="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">

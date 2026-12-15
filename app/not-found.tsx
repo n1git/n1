@@ -22,7 +22,7 @@ export default function NotFound() {
               Portofolio
             </a>
             <a className="sub-link" href={withBasePath("/booking")}>
-              Booking proyek
+              Konsultasi
             </a>
           </div>
         </div>
