@@ -24,7 +24,7 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote: [
-      "Bersama N-1 Labs sebagai partner strategis, kami berhasil membangun ekosistem digital terstruktur, mulai dari website utama, sistem manajemen agen, hingga online store yang dirancang sesuai alur bisnis Aurora untuk mengakomodasi kebutuhan agen, reseller, dan pelanggan retail secara optimal.",
+      "Bersama N-1 Labs sebagai partner strategis, kami berhasil membangun ekosistem digital terstruktur, mulai dari website utama, sistem manajemen agen, hingga online store yang dirancang sesuai alur bisnis Aurora. Bukan sekadar website dengan tampilan yang bagus.",
     ],
     name: "Yoan",
     role: "Owner · Aurora Hijab",
