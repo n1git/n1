@@ -7,10 +7,10 @@ import { SubBack, SubHero } from "../Sub";
 import { services } from "../content";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Booking Proyek | N⁻¹ Labs (N-1 Labs)",
+  title: "Konsultasi | N⁻¹ Labs (N-1 Labs)",
   description:
     "Booking pembuatan sistem keuangan, order, gudang, kasir, e-commerce, dan website di N⁻¹ Labs (N-1 Labs).",
-  path: "/booking",
+  path: "/session",
 });
 
 export default function BookingPage() {
@@ -22,7 +22,7 @@ export default function BookingPage() {
         <div className="wrap">
           <SubBack />
           <SubHero
-            label="Booking proyek"
+            label="Konsultasi"
             title="Ceritakan sistem yang Anda butuhkan"
             lead="Konsultasi awal gratis. DP baru dibayar setelah Anda menyetujui penawaran tertulis."
           />

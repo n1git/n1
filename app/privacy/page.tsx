@@ -66,7 +66,7 @@ export default function PrivacyPage() {
                 hanya tersimpan di peramban Anda.
               </li>
               <li>
-                <b>Booking proyek</b>: nama, nama usaha, email, nomor WhatsApp, layanan yang dipilih,
+                <b>Konsultasi</b>: nama, nama usaha, email, nomor WhatsApp, layanan yang dipilih,
                 skala proyek, target mulai, dan uraian kebutuhan.
               </li>
             </ul>

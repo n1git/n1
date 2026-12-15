@@ -73,7 +73,7 @@ export default function Header() {
           </div>
         </nav>
         <div className="nav__actions">
-          <a className="btn btn--primary" href={withBasePath("/booking")}>
+          <a className="btn btn--primary" href={withBasePath("/session")}>
             Konsultasi
           </a>
         </div>

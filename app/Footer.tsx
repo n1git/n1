@@ -23,9 +23,9 @@ export default function Footer() {
             <div className="section-head--split">
               <div>
                 <h2 id="close-h">Konsultasi sistem gratis</h2>
-                <p className="t-lead">Booking tidak dipungut biaya. Kami membalas lewat WhatsApp.</p>
+                <p className="t-lead">Konsultasi tidak dipungut biaya. Kami membalas lewat WhatsApp.</p>
               </div>
-              <a className="btn btn--primary" href={withBasePath("/booking")}>
+              <a className="btn btn--primary" href={withBasePath("/session")}>
                 Konsultasi
                 <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
                   <path className="m-arrow__stem" d="M1 6h8" />
@@ -47,7 +47,7 @@ export default function Footer() {
                 <ul>
                   <li><a href={withBasePath("/#order")}>Sistem order</a></li>
                   <li><a href={withBasePath("/#layanan")}>Sistem lain</a></li>
-                  <li><a href={withBasePath("/booking")}>Konsultasi</a></li>
+                  <li><a href={withBasePath("/session")}>Konsultasi</a></li>
                 </ul>
               </div>
               <div className="span-2 footer__col">

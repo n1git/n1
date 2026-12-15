@@ -263,7 +263,7 @@ export const faqEntries: FaqEntry[] = [
       "automate",
     ],
     question: "Bagaimana cara memulai proyek?",
-    answer: `Lima langkah dari booking sampai berjalan:\n\n${stepsSummary}\n\nBooking lewat halaman Booking Proyek di situs ini.`,
+    answer: `Lima langkah dari booking sampai berjalan:\n\n${stepsSummary}\n\nBooking lewat halaman Konsultasi di situs ini.`,
     quickReplies: [
       { label: "Cara booking", targetId: "booking-how" },
       { label: "Harga dan DP", targetId: "pricing" },
@@ -302,7 +302,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Bagaimana cara booking?",
     answer:
-      "Buka halaman Booking Proyek di situs ini, lalu isi nama, kontak, layanan, skala proyek, target mulai, dan kebutuhan Anda (minimal 30 karakter). Anda mendapat kode booking dan bisa melanjutkan lewat WhatsApp.\n\nBelum ada pembayaran saat booking.",
+      "Buka halaman Konsultasi di situs ini, lalu isi nama, kontak, layanan, skala proyek, target mulai, dan kebutuhan Anda (minimal 30 karakter). Anda mendapat kode booking dan bisa melanjutkan lewat WhatsApp.\n\nBelum ada pembayaran saat booking.",
     quickReplies: [
       { label: "Harga dan DP", targetId: "pricing" },
       { label: "Konsultasi gratis", targetId: "consultation" },

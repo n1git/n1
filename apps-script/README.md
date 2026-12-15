@@ -33,7 +33,7 @@ WhatsApp and email. When set, the form shows a privacy notice linking to
 
 ## Booking
 
-The same `/exec` URL also receives project bookings from `/booking`
+The same `/exec` URL also receives project bookings from `/session`
 (`action: "create_booking"`). Each booking is appended to a `BOOKINGS` sheet
 with status `menunggu_dp`, and the team is emailed. New chat tickets email
 the team the same way.

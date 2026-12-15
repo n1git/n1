@@ -21,7 +21,7 @@ export default function NotFound() {
             <a className="sub-link" href={withBasePath("/portofolio")}>
               Portofolio
             </a>
-            <a className="sub-link" href={withBasePath("/booking")}>
+            <a className="sub-link" href={withBasePath("/session")}>
               Konsultasi
             </a>
           </div>
