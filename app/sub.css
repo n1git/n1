@@ -253,6 +253,7 @@
 .book-form .full { grid-column: 1 / -1; }
 @media (max-width: 639px) { .book-form form, .book-form .booking-form { grid-template-columns: minmax(0, 1fr); } }
 .booking-form .field > span.l { color: var(--p-ink); }
+.booking-form .field ::placeholder { color: var(--p-muted); opacity: 1; }
 .booking-form .field :is(input, select, textarea) { background: var(--p-surface); transition: border-color 0.2s ease; }
 .booking-form .field :is(input, select, textarea):focus-visible { outline: 2px solid var(--p-accent); outline-offset: 2px; }
 .booking-form .field :is(input, select, textarea)[aria-invalid="true"] { border: 2px solid var(--error); }

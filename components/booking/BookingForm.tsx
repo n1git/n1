@@ -16,12 +16,11 @@ import {
 } from "@/lib/booking/booking";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const MIN_DESCRIPTION = 30;
 const WHATSAPP_URL = `https://wa.me/${contact.whatsapp}`;
 
 function buildWhatsAppUrl(data: BookingPayload): string {
   const lines = [
-    "Halo N⁻¹ Labs, saya sudah mengisi booking.",
+    "Halo N⁻¹ Labs, saya sudah mengisi form konsultasi.",
     `Kode: ${data.bookingId}`,
     `Nama: ${data.name}`,
     `Layanan: ${data.service}`,
@@ -73,9 +72,7 @@ export default function BookingForm() {
     if (!data.service) next.service = "Pilih layanan yang Anda butuhkan.";
     if (!data.scale) next.scale = "Pilih skala proyek.";
     if (!data.start) next.start = "Pilih target mulai.";
-    if (data.description.length < MIN_DESCRIPTION) {
-      next.description = `Ceritakan kebutuhan Anda minimal ${MIN_DESCRIPTION} karakter (sekarang ${data.description.length}).`;
-    }
+    if (!data.description) next.description = "Jelaskan kebutuhan Anda.";
     if (!agreed) next.agreed = "Centang persetujuan untuk melanjutkan.";
 
     setErrors(next);
@@ -110,7 +107,7 @@ export default function BookingForm() {
   if (submitted) {
     return (
       <div className="book-done" role="status">
-        <h2>Booking diterima</h2>
+        <h2>Konsultasi diterima</h2>
         <p className="book-code">{submitted.bookingId}</p>
         <p>Belum ada pembayaran yang perlu Anda lakukan sekarang. Langkah berikutnya:</p>
         <ol>
@@ -186,9 +183,8 @@ export default function BookingForm() {
         {error("start")}
       </label>
       <label className="field full">
-        <span className="l">Kebutuhan Anda *</span>
-        <textarea {...field("description")} value={description} onChange={(e) => setDescription(e.target.value)} maxLength={1000} rows={5} />
-        <span className="field__hint">Minimal {MIN_DESCRIPTION} karakter. Ceritakan proses bisnis yang ingin dibantu sistem.</span>
+        <span className="l">Jelaskan kebutuhan Anda *</span>
+        <textarea {...field("description")} value={description} onChange={(e) => setDescription(e.target.value)} maxLength={1000} rows={5} placeholder="Jelaskan kebutuhan Anda, tantangan yang dihadapi, dan gambaran operasional bisnis Anda." />
         {error("description")}
       </label>
 
@@ -206,7 +202,7 @@ export default function BookingForm() {
       </div>
 
       <p className="field__hint full">
-        Data dipakai hanya untuk menindaklanjuti booking ini. <a href={withBasePath("/privacy")}>Kebijakan privasi</a>
+        Data dipakai hanya untuk menindaklanjuti konsultasi ini. <a href={withBasePath("/privacy")}>Kebijakan privasi</a>
       </p>
 
       <div className="full">

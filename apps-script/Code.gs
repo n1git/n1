@@ -4,7 +4,6 @@ const BOOKINGS_SHEET_NAME = "BOOKINGS";
 const RATE_LIMIT_PER_MINUTE = 20;
 const RATE_LIMIT_GLOBAL_PER_MINUTE = 120;
 const RATE_LIMIT_BOOKING_PER_MINUTE = 10;
-const MIN_BOOKING_DESCRIPTION = 30;
 const MAX_TEXT_LENGTH = 2000;
 const MAX_NAME_LENGTH = 100;
 const MAX_EMAIL_LENGTH = 200;
@@ -160,7 +159,7 @@ function createBooking(body) {
     !service ||
     !scale ||
     !start ||
-    description.length < MIN_BOOKING_DESCRIPTION
+    !description
   ) {
     return { ok: false, error: "invalid_payload" };
   }

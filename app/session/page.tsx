@@ -9,7 +9,7 @@ import { services } from "../content";
 export const metadata: Metadata = pageMetadata({
   title: "Konsultasi | N⁻¹ Labs (N-1 Labs)",
   description:
-    "Booking pembuatan sistem keuangan, order, gudang, kasir, e-commerce, dan website di N⁻¹ Labs (N-1 Labs).",
+    "Konsultasi pembuatan sistem keuangan, order, gudang, kasir, e-commerce, dan website di N⁻¹ Labs (N-1 Labs).",
   path: "/session",
 });
 
@@ -32,12 +32,12 @@ export default function BookingPage() {
               <BookingForm />
             </div>
 
-            <aside className="book-side" aria-label="Alur setelah booking">
+            <aside className="book-side" aria-label="Alur setelah konsultasi">
               <h2>Setelah Anda mengirim form</h2>
               <ol>
                 <li>
                   <span>
-                    <b>Kode booking</b>
+                    <b>Kode konsultasi</b>
                     Anda langsung mendapat kode. Belum ada pembayaran.
                   </span>
                 </li>
