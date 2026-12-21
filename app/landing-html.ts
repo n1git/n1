@@ -181,27 +181,27 @@ export const LANDING_HTML = `
 <li><img class="steps__ic" src="__BASE__/steps/step5.png" alt="" width="76" height="72" loading="lazy"><div><span class="steps__no">05</span><span class="steps__name">Implementasi &amp; Maintenance</span><p>Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan layanan dan biaya yang disepakati bersama untuk menjaga sistem tetap optimal.</p></div></li>
 </ol>
 </div>
-<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Contoh project brief sistem order terintegrasi: ruang lingkup, pendekatan per tahap, hasil akhir, dan maintenance">
+<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Contoh ringkasan proyek sistem order terintegrasi: ruang lingkup, pendekatan per tahap, hasil akhir, dan maintenance">
 <div class="stage "><div class="at-corner to-edge" style="--ax:40px;--ay:40px" aria-hidden="true"><div class="ui ui-doc" data-ui="doc"><article class="ui-doc__page">
-<div class="ui-doc__label">Project Brief</div>
-<div class="ui-doc__title">Integrated Order Management System</div>
-<div class="ui-doc__text steps__meta"><b>Client Industry</b> Distribution &amp; Retail</div>
-<div class="ui-doc__label steps__h">Project Overview</div>
-<div class="ui-doc__text">A centralized order management system designed to streamline order recording, improve operational visibility, and reduce manual administrative work.</div>
-<div class="ui-doc__label steps__h">Business Challenges</div>
-<ul class="steps__ul"><li>Orders received through multiple channels are difficult to manage.</li><li>Manual recording increases the risk of errors and duplicated orders.</li><li>Order status and customer information are not centrally organized.</li></ul>
-<div class="ui-doc__label steps__h">Proposed Solution</div>
-<div class="ui-doc__text">A unified digital system that consolidates incoming orders from WhatsApp, customers, and sales agents into a single workflow.</div>
-<div class="ui-doc__label steps__h">Project Scope</div>
-<ul class="steps__ul"><li>Centralized order recording and management.</li><li>Customer and sales agent order tracking.</li><li>Order status monitoring and management dashboard.</li><li>Structured order data for easier operational reporting.</li></ul>
-<div class="ui-doc__label steps__h">Project Approach</div>
-<div class="ui-doc__text"><mark class="ui-doc__mark is-on">Structured development through agreed project milestones</mark>, with evaluation and approval at each stage.</div>
-<div class="ui-doc__label steps__h">Deliverables</div>
-<div class="ui-doc__text">A customized order management system tailored to the client's operational workflow, ready for implementation upon project completion.</div>
-<div class="ui-doc__label steps__h">Maintenance &amp; Support</div>
-<div class="ui-doc__text"><mark class="ui-doc__mark" data-kind="Maintenance" data-msg="Maintenance dan dukungan teknis dikerjakan lewat perjanjian layanan terpisah." data-where="Project brief, Maintenance &amp; Support">Post-implementation maintenance and technical support are available under a separate service agreement.</mark> Additional features and system expansions are scoped and quoted separately.</div>
-<div class="ui-doc__text steps__fine"><mark class="ui-doc__mark" data-kind="Harga" data-msg="Tetap per tahap, tertulis sebelum Anda membayar." data-where="Project brief, catatan akhir">Illustrative project brief.</mark> Final scope, pricing, and timeline are determined following consultation.</div>
-</article><aside class="ui-doc__note ui-panel is-on" aria-live="polite"><div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Tahap</span></div><div class="ui-doc__msg" data-doc-msg>Dikerjakan per tahap, dievaluasi dan disetujui di tiap tahap.</div><div class="ui-doc__where" data-doc-where>Project brief, Project Approach</div></aside></div></div></div>
+<div class="ui-doc__label">Ringkasan Proyek</div>
+<div class="ui-doc__title">Sistem Manajemen Pesanan Terintegrasi</div>
+<div class="ui-doc__text steps__meta"><b>Industri Klien</b> Distribusi &amp; Retail</div>
+<div class="ui-doc__label steps__h">Gambaran Proyek</div>
+<div class="ui-doc__text">Sistem manajemen pesanan terpusat yang dirancang untuk merapikan pencatatan pesanan, meningkatkan visibilitas operasional, dan mengurangi pekerjaan administrasi manual.</div>
+<div class="ui-doc__label steps__h">Tantangan Bisnis</div>
+<ul class="steps__ul"><li>Pesanan yang masuk dari banyak saluran sulit dikelola.</li><li>Pencatatan manual meningkatkan risiko kesalahan dan pesanan ganda.</li><li>Status pesanan dan data pelanggan belum tertata di satu tempat.</li></ul>
+<div class="ui-doc__label steps__h">Solusi yang Diusulkan</div>
+<div class="ui-doc__text">Satu sistem digital terpadu yang menggabungkan pesanan dari WhatsApp, pelanggan, dan agen penjualan ke dalam satu alur kerja.</div>
+<div class="ui-doc__label steps__h">Ruang Lingkup Proyek</div>
+<ul class="steps__ul"><li>Pencatatan dan pengelolaan pesanan terpusat.</li><li>Pelacakan pesanan dari pelanggan dan agen penjualan.</li><li>Pemantauan status pesanan dan dasbor pengelolaan.</li><li>Data pesanan yang terstruktur untuk mempermudah pelaporan operasional.</li></ul>
+<div class="ui-doc__label steps__h">Pendekatan Proyek</div>
+<div class="ui-doc__text"><mark class="ui-doc__mark is-on">Pengembangan terstruktur melalui tahapan proyek yang disepakati</mark>, dengan evaluasi dan persetujuan di setiap tahap.</div>
+<div class="ui-doc__label steps__h">Hasil Akhir</div>
+<div class="ui-doc__text">Sistem manajemen pesanan yang disesuaikan dengan alur kerja operasional klien, siap diimplementasikan setelah proyek selesai.</div>
+<div class="ui-doc__label steps__h">Maintenance &amp; Dukungan</div>
+<div class="ui-doc__text"><mark class="ui-doc__mark" data-kind="Maintenance" data-msg="Maintenance dan dukungan teknis dikerjakan lewat perjanjian layanan terpisah." data-where="Ringkasan proyek, Maintenance &amp; Dukungan">Maintenance dan dukungan teknis setelah implementasi tersedia melalui perjanjian layanan terpisah.</mark> Fitur tambahan dan pengembangan sistem dihitung dan ditawarkan terpisah.</div>
+<div class="ui-doc__text steps__fine"><mark class="ui-doc__mark" data-kind="Harga" data-msg="Tetap per tahap, tertulis sebelum Anda membayar." data-where="Ringkasan proyek, catatan akhir">Ringkasan proyek ini hanya ilustrasi.</mark> Lingkup, harga, dan jadwal final ditentukan setelah konsultasi.</div>
+</article><aside class="ui-doc__note ui-panel is-on" aria-live="polite"><div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Tahap</span></div><div class="ui-doc__msg" data-doc-msg>Dikerjakan per tahap, dievaluasi dan disetujui di tiap tahap.</div><div class="ui-doc__where" data-doc-where>Ringkasan proyek, Pendekatan Proyek</div></aside></div></div></div>
 </div>
 </div>
 </div>
