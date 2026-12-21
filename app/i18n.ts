@@ -4,7 +4,7 @@ export type Lang = "id" | "en";
 
 export const OTHER_LANG: Record<Lang, Lang> = { id: "en", en: "id" };
 
-const EN_PAGES = ["/", "/produk", "/portofolio", "/session"];
+const EN_PAGES = ["/", "/produk", "/portofolio", "/session", "/visi"];
 
 export function hasEnglish(path: string): boolean {
   return EN_PAGES.includes(path.split("#")[0]);
