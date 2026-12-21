@@ -522,4 +522,23 @@ img.testi__av { object-fit: cover; background: none; width: 56px; height: 56px; 
   .steps > li:not(:last-child)::before { left: 25.5px; top: 60px; }
   .steps__ic { width: 52px; }
 }
-@media (min-width: 1024px) { #mulai .steps__doc { align-self: center; flex: none; height: 540px; min-height: 0; } }
+.steps__h { margin-top: var(--s-4); color: var(--u-ink); font-weight: 600; }
+.steps__meta { margin-top: -4px; }
+.steps__meta b { font-weight: 500; color: var(--u-muted); margin-right: 6px; }
+.steps__ul { margin: 4px 0 0; padding-left: 16px; font-size: 13px; line-height: 21px; color: color-mix(in oklab, var(--u-ink) 82%, var(--u-bg)); }
+.steps__fine { margin-top: var(--s-4); color: var(--u-muted); }
+#mulai .frame--fill { height: auto; align-self: start; }
+#mulai .frame--fill > .stage { position: relative; inset: auto; height: auto; display: block; padding: 40px 0 40px 40px; }
+#mulai .frame--fill .at-corner { position: static; transform: none; }
+#mulai .ui-doc { width: 100%; max-width: 640px; padding-right: 216px; }
+#mulai .ui-doc__page { border-bottom: 1px solid var(--u-border); border-radius: var(--u-r2); }
+#mulai .ui-doc__mark { white-space: normal; }
+.steps__ul { list-style: disc; }
+.steps__ul li { display: list-item; list-style: disc; padding-left: 2px; }
+@media (max-width: 1023px) { #mulai .ui-doc { padding-right: 32px; } }
+#mulai .frame--fill { flex: none; overflow: hidden; }
+@media (max-width: 1023px) {
+  #mulai .frame--fill > .stage { padding: 24px 16px; }
+  #mulai .ui-doc { max-width: 100%; padding-right: 0; display: flex; flex-direction: column; gap: 12px; }
+  #mulai .ui-doc__note { position: static; width: auto; opacity: 1; transform: none; }
+}
