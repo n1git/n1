@@ -84,20 +84,11 @@ export const scaleOptions = [
 ];
 
 export const startSteps = [
-  { title: "Booking", body: "Isi form booking. Belum ada pembayaran." },
-  {
-    title: "Konsultasi gratis",
-    body: "Ceritakan kebutuhan bisnis Anda. Kami bantu menentukan sistem yang tepat dan mengirim penawaran tertulis dengan harga tetap per tahap.",
-  },
-  {
-    title: "DP setelah setuju",
-    body: "DP dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
-  },
-  {
-    title: "Develop & Integrate",
-    body: "Sistem dikembangkan per tahap sesuai kebutuhan Anda dan dihubungkan ke proses bisnis yang berjalan.",
-  },
-  { title: "Automate", body: "Proses rutin diotomatisasi agar pekerjaan Anda lebih ringan." },
+  { title: "Konsultasi", body: "Klik tombol Konsultasi di pojok kanan atas website dan isi formulir untuk memulai diskusi mengenai kebutuhan bisnis Anda." },
+  { title: "Analisis & Penawaran", body: "Kami menganalisis kebutuhan Anda dan menyusun solusi beserta penawaran harga tertulis per tahap." },
+  { title: "Persetujuan & Pengembangan", body: "Setelah penawaran disetujui dan DP dibayarkan, pengembangan sistem dimulai sesuai kesepakatan." },
+  { title: "Evaluasi & Penyempurnaan", body: "Anda dapat meninjau hasil setiap tahap dan memberikan masukan sebelum sistem dilanjutkan ke tahap berikutnya." },
+  { title: "Implementasi & Maintenance", body: "Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan layanan dan biaya yang disepakati bersama." },
 ];
 
 export const startOptions = ["Secepatnya", "1–3 bulan ke depan", "Belum pasti"];

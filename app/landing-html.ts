@@ -172,16 +172,16 @@ export const LANDING_HTML = `
 <div class="wrap">
 <div class="grid grid--top fill">
 <div class="span-5">
-<h2 id="mulai-h">Lima langkah dari booking sampai berjalan</h2>
-<ol class="rows" style="margin-top: var(--s-7)">
-<li><span class="rows__name">1. Booking</span><p>Isi form. Belum ada pembayaran.</p></li>
-<li><span class="rows__name">2. Konsultasi gratis</span><p>Anda menerima penawaran tertulis dengan harga tetap per tahap.</p></li>
-<li><span class="rows__name">3. DP setelah setuju</span><p>DP menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.</p></li>
-<li><span class="rows__name">4. Develop dan integrate</span><p>Sistem dibangun per tahap dan dihubungkan ke proses yang berjalan.</p></li>
-<li><span class="rows__name">5. Automate</span><p>Proses rutin diotomatisasi.</p></li>
+<h2 id="mulai-h">Lima langkah dari konsultasi sampai selesai</h2>
+<ol class="steps" style="margin-top: var(--s-7)">
+<li><img class="steps__ic" src="__BASE__/steps/step1.png" alt="" width="76" height="72" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di pojok kanan atas website dan isi formulir untuk memulai diskusi mengenai kebutuhan bisnis Anda.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step2.png" alt="" width="76" height="72" loading="lazy"><div><span class="steps__no">02</span><span class="steps__name">Analisis &amp; Penawaran</span><p>Kami menganalisis kebutuhan Anda dan menyusun solusi beserta penawaran harga tertulis per tahap.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step3.png" alt="" width="76" height="72" loading="lazy"><div><span class="steps__no">03</span><span class="steps__name">Persetujuan &amp; Pengembangan</span><p>Setelah penawaran disetujui dan DP dibayarkan, pengembangan sistem dimulai sesuai kesepakatan.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step4.png" alt="" width="76" height="72" loading="lazy"><div><span class="steps__no">04</span><span class="steps__name">Evaluasi &amp; Penyempurnaan</span><p>Anda dapat meninjau hasil setiap tahap dan memberikan masukan sebelum sistem dilanjutkan ke tahap berikutnya.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step5.png" alt="" width="76" height="72" loading="lazy"><div><span class="steps__no">05</span><span class="steps__name">Implementasi &amp; Maintenance</span><p>Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan layanan dan biaya yang disepakati bersama untuk menjaga sistem tetap optimal.</p></div></li>
 </ol>
 </div>
-<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Penawaran tertulis tahap 1 dengan harga tetap per tahap, dan DP sebagai bagian dari tahap pertama">
+<div class="frame frame--split frame--fill steps__doc span-6 start-7" role="img" aria-label="Penawaran tertulis tahap 1 dengan harga tetap per tahap, dan DP sebagai bagian dari tahap pertama">
 <div class="stage stage--fade-b"><div class="at-corner to-edge" style="--ax:40px;--ay:40px" aria-hidden="true"><div class="ui ui-doc" data-ui="doc"><article class="ui-doc__page">
 <div class="ui-doc__label">Penawaran tertulis, tahap 1</div>
 <div class="ui-doc__title">Sistem order untuk usaha Anda</div>

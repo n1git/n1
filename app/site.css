@@ -508,3 +508,18 @@ img.testi__av { object-fit: cover; background: none; width: 56px; height: 56px; 
 @media (max-width: 375px) {
   .nav__logo .nav__logo-img { height: 14px; }
 }
+
+.steps { list-style: none; margin: 0; padding: 0; display: grid; }
+.steps > li { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: var(--s-5); position: relative; padding-bottom: var(--s-6); }
+.steps > li:last-child { padding-bottom: 0; }
+.steps > li:not(:last-child)::before { content: ""; position: absolute; left: 31.5px; top: 72px; bottom: 8px; width: 1px; background: var(--line); }
+.steps__ic { width: 64px; height: auto; aspect-ratio: 76 / 72; display: block; }
+.steps__no { display: block; font-family: var(--font-mono); font-size: var(--t-small); letter-spacing: 0.06em; color: #c2070c; }
+.steps__name { display: block; margin-top: var(--s-2); font-size: var(--t-lead); font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+.steps p { margin: var(--s-2) 0 0; color: var(--muted); max-width: 52ch; }
+@media (max-width: 639px) {
+  .steps > li { grid-template-columns: 52px minmax(0, 1fr); column-gap: var(--s-4); }
+  .steps > li:not(:last-child)::before { left: 25.5px; top: 60px; }
+  .steps__ic { width: 52px; }
+}
+@media (min-width: 1024px) { #mulai .steps__doc { align-self: center; flex: none; height: 540px; min-height: 0; } }
