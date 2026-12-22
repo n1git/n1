@@ -5,7 +5,7 @@ import ProdukView from "../../views/ProdukView";
 
 export const metadata: Metadata = pageMetadata({
   title: tr("en", "Produk | N⁻¹ Labs (N-1 Labs)"),
-  description: tr("en", "Produk N⁻¹ Labs (N-1 Labs): Getruzz (Produk App) dan Systemma (Produk Sistem)."),
+  description: tr("en", "Produk N⁻¹ Labs (N-1 Labs): Ruzz (Produk App) dan Systemma (Produk Sistem)."),
   path: "/produk",
   lang: "en",
 });

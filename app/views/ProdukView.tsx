@@ -7,7 +7,7 @@ import { productCategories } from "../content";
 import { localePath, tr, translateHtml, type Lang } from "../i18n";
 
 const VISUALS: Record<string, { html: string; dark: boolean }> = {
-  Getruzz: { html: GETRUZZ_VISUAL, dark: false },
+  Ruzz: { html: GETRUZZ_VISUAL, dark: false },
   Systemma: { html: SYSTEMMA_VISUAL, dark: true },
 };
 

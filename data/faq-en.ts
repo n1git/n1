@@ -89,10 +89,10 @@ const ENGLISH: Record<string, { keywords: string[]; question: string; answer: st
     keywords: ["why you", "why choose", "why should i", "difference", "different", "compared", "compare", "versus", "off the shelf", "ready made", "freelancer", "freelance", "other vendor", "advantage", "better", "competitor"],
     question: "How is this different from an off-the-shelf app or a freelancer?",
     answer:
-      "An off-the-shelf app asks you to work its way. We build the system around how your business works, starting with just one.\n\nWe are a new company (founded in 2026). What you can open today: getruzz.com, our own product, and aurorahijab.com, a website we built for a client.",
+      "An off-the-shelf app asks you to work its way. We build the system around how your business works, starting with just one.\n\nWe are a new company (founded in 2026). What you can open today: Ruzz at getruzz.com, our own product, plus aurorahijab.com and shop.aurorahijab.com, which we built for a client.",
   },
   products: {
-    keywords: ["product", "products", "getruzz", "systemma", "proof", "client", "clients", "reference", "references", "example", "examples", "demo", "live", "track record", "experience", "testimonial"],
+    keywords: ["product", "products", "getruzz", "ruzz", "systemma", "proof", "client", "clients", "reference", "references", "example", "examples", "demo", "live", "track record", "experience", "testimonial"],
     question: "Which products are already running?",
     answer: `N⁻¹ Labs was founded in 2026. Two products are already running:\n\n${productsSummary}\n\nA testimonial from our client Aurora Hijab is on the home page.`,
   },

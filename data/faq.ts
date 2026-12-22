@@ -504,7 +504,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apa bedanya dengan aplikasi siap pakai atau freelancer?",
     answer:
-      "Aplikasi siap pakai meminta Anda mengikuti caranya. Kami membangun sistem sesuai cara kerja usaha Anda, mulai dari satu sistem dulu.\n\nKami perusahaan baru (berdiri 2026). Yang bisa Anda buka hari ini: getruzz.com, produk kami sendiri, dan aurorahijab.com, website yang kami bangun untuk klien.",
+      "Aplikasi siap pakai meminta Anda mengikuti caranya. Kami membangun sistem sesuai cara kerja usaha Anda, mulai dari satu sistem dulu.\n\nKami perusahaan baru (berdiri 2026). Yang bisa Anda buka hari ini: Ruzz di getruzz.com, produk kami sendiri, serta aurorahijab.com dan shop.aurorahijab.com, yang kami bangun untuk klien.",
     quickReplies: [
       { label: "Produk kami", targetId: "products" },
       { label: "Apakah aman?", targetId: "safety" },
@@ -520,6 +520,7 @@ export const faqEntries: FaqEntry[] = [
       "produk kalian",
       "produk kami",
       "getruzz",
+      "ruzz",
       "systemma",
       "bukti",
       "klien",

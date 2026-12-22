@@ -221,7 +221,7 @@ export const productCategories: ProductCategory[] = [
     name: "Produk App",
     products: [
       {
-        name: "Getruzz",
+        name: "Ruzz",
         tagline: "Platform klub olahraga",
         description:
           "Satu akun untuk dua sisi: personal gratis (log latihan, sosial, grup) dan bisnis berbayar (manajemen klub).",
