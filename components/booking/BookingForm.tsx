@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { withBasePath } from "@/app/base-path";
 import { localePath, tr, type Lang } from "@/app/i18n";
 import {
@@ -54,6 +54,11 @@ export default function BookingForm({ lang = "id" }: { lang?: Lang }) {
   const [honeypot, setHoneypot] = useState("");
   const [errors, setErrors] = useState<Errors>({});
   const [submitted, setSubmitted] = useState<BookingPayload | null>(null);
+  const doneRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (submitted) doneRef.current?.scrollIntoView({ block: "start" });
+  }, [submitted]);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -112,12 +117,15 @@ export default function BookingForm({ lang = "id" }: { lang?: Lang }) {
 
   if (submitted) {
     return (
-      <div className="book-done" role="status">
+      <div className="book-done" role="status" ref={doneRef} style={{ scrollMarginTop: "calc(var(--nav) + var(--s-4))" }}>
         <h2>{t(BOOKING_BACKEND_ENABLED ? "Konsultasi diterima" : "Satu langkah lagi: kirim lewat WhatsApp")}</h2>
         <p className="book-code">{submitted.bookingId}</p>
         {!BOOKING_BACKEND_ENABLED && (
           <p>{t("Permintaan Anda belum terkirim. Tekan tombol di bawah, lalu kirim pesan yang sudah terisi di WhatsApp.")}</p>
         )}
+        <a className="btn btn--primary" style={{ marginBlock: "var(--s-5)" }} href={buildWhatsAppUrl(submitted, lang)} target="_blank" rel="noopener noreferrer">
+          {BOOKING_BACKEND_ENABLED ? "Chat via WhatsApp" : t("Kirim lewat WhatsApp")}
+        </a>
         <p>{t("Belum ada pembayaran yang perlu Anda lakukan sekarang. Langkah berikutnya:")}</p>
         <ol>
           <li>{t("Kami menghubungi Anda lewat WhatsApp dalam satu hari kerja untuk konsultasi awal gratis.")}</li>
@@ -126,9 +134,6 @@ export default function BookingForm({ lang = "id" }: { lang?: Lang }) {
             {t("DP dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.")}
           </li>
         </ol>
-        <a className="btn btn--primary" href={buildWhatsAppUrl(submitted, lang)} target="_blank" rel="noopener noreferrer">
-          {BOOKING_BACKEND_ENABLED ? "Chat via WhatsApp" : t("Kirim lewat WhatsApp")}
-        </a>
       </div>
     );
   }
