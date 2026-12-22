@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import Script from "next/script";
 import "../public/kit/system.css";
 import "../public/kit/ui/cards.css";
 import "../public/kit/motion/motion.css";
-import "../public/kit/backgrounds/backgrounds.css";
 import "../public/kit/layout/layout.css";
 import "../public/kit/icons/icon.css";
 import "../public/kit/ui/base.css";
@@ -19,6 +19,23 @@ import "./site.css";
 import "./sub.css";
 import { BASE_PATH, withBasePath } from "./base-path";
 import { SITE_URL, pageMetadata } from "./seo";
+
+const sans = localFont({
+  src: "./fonts/instrument-sans.woff2",
+  weight: "400 700",
+  variable: "--f-sans",
+  declarations: [{ prop: "font-stretch", value: "75% 100%" }],
+});
+
+const mono = localFont({
+  src: [
+    { path: "./fonts/dm-mono-400.woff2", weight: "400" },
+    { path: "./fonts/dm-mono-500.woff2", weight: "500" },
+  ],
+  variable: "--f-mono",
+  preload: false,
+  adjustFontFallback: false,
+});
 
 const TITLE = "Sistem Order WhatsApp untuk Usaha dan Agen | N⁻¹ Labs (N-1 Labs)";
 const DESCRIPTION =
@@ -46,6 +63,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="id"
+      className={`${sans.variable} ${mono.variable}`}
       data-type="software"
       data-radius="soft"
       data-ground="sky"
@@ -54,14 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&display=swap"
-          rel="stylesheet"
-        />
         <script dangerouslySetInnerHTML={{ __html: HEAD_INIT + LANG_INIT }} />
-        <script src={withBasePath("/kit/backgrounds/backgrounds.js")} />
       </head>
       <body>
         {children}

@@ -386,7 +386,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Berapa harga dan bagaimana DP-nya?",
     answer:
-      "Booking dan konsultasi awal gratis. Setelah itu Anda menerima penawaran tertulis dengan harga tetap per tahap, jadi nominalnya bergantung pada sistem dan kebutuhan Anda.\n\nDP baru dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
+      "Konsultasi awal gratis. Setelah itu Anda menerima penawaran tertulis dengan harga tetap per tahap, jadi nominalnya bergantung pada sistem dan kebutuhan Anda.\n\nDP baru dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
     quickReplies: [
       { label: "Apakah aman?", targetId: "safety" },
       { label: "Konsultasi gratis", targetId: "consultation" },
@@ -433,7 +433,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apakah aman membayar DP?",
     answer:
-      "Anda tidak membayar apa pun saat booking. DP dibayar setelah Anda menyetujui penawaran tertulis dan menjadi bagian dari tahap pertama.\n\nSistem dikembangkan per tahap. Tahap berikutnya baru dimulai dan dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
+      "Anda tidak membayar apa pun saat konsultasi. DP dibayar setelah Anda menyetujui penawaran tertulis dan menjadi bagian dari tahap pertama.\n\nSistem dikembangkan per tahap. Tahap berikutnya baru dimulai dan dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
     quickReplies: [
       { label: "Produk yang sudah berjalan", targetId: "products" },
       { label: "Harga dan DP", targetId: "pricing" },
@@ -468,7 +468,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Berapa lama pengerjaannya?",
     answer:
-      "Lama pengerjaan bergantung pada sistem dan skala proyek, jadi paling akurat dibahas di konsultasi awal. Di form booking Anda memilih skala proyek (sederhana, menengah, atau kompleks) dan target mulai: Secepatnya, 1–3 bulan ke depan, atau Belum pasti.\n\nSistem dikembangkan per tahap, jadi Anda sudah bisa memeriksa hasil tahap awal sebelum lanjut.",
+      "Lama pengerjaan bergantung pada sistem dan skala proyek, jadi paling akurat dibahas di konsultasi awal. Di formulir konsultasi Anda memilih skala proyek (sederhana, menengah, atau kompleks) dan target mulai: Secepatnya, 1–3 bulan ke depan, atau Belum pasti.\n\nSistem dikembangkan per tahap, jadi Anda sudah bisa memeriksa hasil tahap awal sebelum lanjut.",
     quickReplies: [
       { label: "Konsultasi gratis", targetId: "consultation" },
       { label: "Cara booking", targetId: "booking-how" },
@@ -504,7 +504,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apa bedanya dengan aplikasi siap pakai atau freelancer?",
     answer:
-      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026), jadi yang bisa Anda periksa hari ini adalah dua produk yang sudah berjalan, Getruzz dan Systemma, serta testimoni klien di halaman utama.",
+      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026), jadi yang bisa Anda periksa hari ini adalah dua produk yang sudah berjalan, Getruzz dan Systemma, serta testimoni klien di situs ini.",
     quickReplies: [
       { label: "Produk kami", targetId: "products" },
       { label: "Apakah aman?", targetId: "safety" },

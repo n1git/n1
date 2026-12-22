@@ -1,4 +1,5 @@
 import { testimonials } from "./content";
+import { ORDER_HTML, PROBLEM_HTML, STORY_HTML } from "./story-html";
 
 const escapeHtml = (value: string) =>
   value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -31,7 +32,7 @@ export const LANDING_HTML = `
 <div class="hero__text span-5">
 <h1 id="hero-h">Pesanan di chat gampang terlewat.</h1>
 <p class="hero__lead">Kami bangun sistem yang mencatat semuanya dalam satu daftar.</p>
-<div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Ceritakan masalah Anda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+<div class="btn-row"><a class="btn btn--primary" href="#ceritakan">Ceritakan masalah Anda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
 <p class="hero__proof"><a class="hero__ref" href="#testimoni">Baca cerita Aurora Hijab</a></p>
 </div>
 <div class="hero__art span-6 start-7" role="img" aria-label="Daftar pesanan dari WhatsApp, pelanggan, dan agen dalam satu jendela, dengan pesanan nomor 1042 yang sedang diproses">
@@ -58,71 +59,9 @@ export const LANDING_HTML = `
 </div></div>
 </section>
 
-<section class="section" id="cerita" aria-labelledby="cerita-h">
-<div class="wrap">
-<div class="day">
-<div class="day__head">
-<h2 id="cerita-h">Satu hari merekap pesanan dari chat</h2>
-<p class="day__note">Ilustrasi keseharian pemilik usaha yang menerima pesanan lewat WhatsApp.</p>
-</div>
-<ol class="day__list">
-<li><time>09.12</time><div><q>Kak, yang hitam ukuran L masih ada?</q><p>Anda cek rak, membalas, lalu lanjut membungkus.</p></div></li>
-<li><time>11.40</time><div><p>Tiga agen mengirim pesanan hampir bersamaan. Satu lewat pesan suara, satu lewat foto catatan.</p></div></li>
-<li><time>15.05</time><div><p>Pembeli yang tadi pagi sudah transfer. Chat-nya tenggelam di bawah puluhan chat baru.</p></div></li>
-<li><time>21.30</time><div><p>Toko tutup. Anda menggulir chat satu per satu dan menyalin pesanan ke buku.</p></div></li>
-<li class="is-hit"><time>21.47</time><div><q>Kak, pesanan saya tadi pagi sudah dikirim?</q><p>Pesanan itu belum pernah tercatat.</p></div></li>
-</ol>
-<p class="day__end">Di sistem order, pesanan jam 09.12 sudah masuk daftar sejak pagi. <a class="link" href="#order">Lihat daftarnya</a></p>
-</div>
-</div>
-</section>
+${STORY_HTML}
 
-<section class="section" id="order" aria-labelledby="order-h">
-<div class="wrap">
-<div class="grid grid--top">
-<h2 class="span-5" id="order-h">Sistem order menampung semua pesanan dalam satu jendela</h2>
-<p class="span-6 start-7">Pesanan dari WhatsApp, pelanggan, atau agen masuk ke satu daftar. Buka satu pesanan untuk melihat percakapan, stok, dan statusnya, dari masuk sampai selesai. <a class="link" href="#mulai">Lihat cara memulai</a></p>
-</div>
-<div class="ui app fill" role="img" aria-label="Jendela sistem order: daftar pesanan di kiri, percakapan pesanan nomor 1042 di kanan" data-ui-pause-host>
-<div class="app__pane app__pane--list"><div class="ui ui-panel ui-win" data-ui="window" data-open="Baru" data-work="Diproses" data-done="Dikirim">
-<div class="ui-win__bar"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-win__crumb">Pesanan <i>/</i> <b>Baru</b></span><span class="ui-spacer"></span><span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Cari</span><span class="ui-kbd">/</span></span></div>
-<div class="ui-win__body">
-<nav class="ui-win__side" aria-hidden="true">
-<span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9h3l1 1.5h3l1-1.5h3"/><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Baru<em>4</em></span>
-<span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Diproses<em>7</em></span>
-<span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 4.5h11v8h-11z"/><path d="m2.5 5 5.5 4 5.5-4"/></svg>Dikirim<em>12</em></span>
-<span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Selesai</span>
-<span class="ui-win__label">Sumber</span>
-<span class="ui-win__nav"><span class="ui-win__hash">#</span>WhatsApp</span>
-<span class="ui-win__nav"><span class="ui-win__hash">#</span>Agen</span>
-</nav>
-<div class="ui-win__main">
-<div class="ui-win__cols" aria-hidden="true"><span>Pemesan</span><span>Pesanan</span><span>Status</span><span>Masuk</span></div>
-<ul class="ui-win__rows"><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">DP</span><span class="ui-win__who">Dewi Pramesti</span><span class="ui-win__sub">3 kaos polos hitam · WhatsApp</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">2m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">BS</span><span class="ui-win__who">Budi Santoso</span><span class="ui-win__sub">12 dus teh celup · agen</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">6m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">SW</span><span class="ui-win__who">Sari Wulandari</span><span class="ui-win__sub">2 hampers lebaran · WhatsApp</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">11m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">AS</span><span class="ui-win__who">Agus Setiawan</span><span class="ui-win__sub">40 nasi kotak · pelanggan</span><span class="ui-win__st is-you" data-st>Perlu Anda</span><span class="ui-win__age">18m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">RK</span><span class="ui-win__who">Rina Kartika</span><span class="ui-win__sub">5 kg kopi robusta · agen</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">24m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">YP</span><span class="ui-win__who">Yoga Pratama</span><span class="ui-win__sub">1 set seragam · WhatsApp</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">31m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">WA</span><span class="ui-win__who">Wening Astuti</span><span class="ui-win__sub">6 toples kue kering · pelanggan</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">47m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">HW</span><span class="ui-win__who">Hendra Wijaya</span><span class="ui-win__sub">20 sak pupuk · agen</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">1j</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">PL</span><span class="ui-win__who">Putri Lestari</span><span class="ui-win__sub">3 buket bunga · WhatsApp</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">2j</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">FN</span><span class="ui-win__who">Fajar Nugroho</span><span class="ui-win__sub">8 dus air mineral · agen</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">3j</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">IK</span><span class="ui-win__who">Indah Kusuma</span><span class="ui-win__sub">2 kemeja batik · pelanggan</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">4j</span></li></ul>
-</div>
-</div>
-</div></div>
-<div class="app__pane app__pane--open" data-ui-loop><div class="ui ui-panel ui-chat" data-ui="chat">
-<div class="ui-head"><span class="ui-avatar" data-tone="1" aria-hidden="true">DP</span><div class="ui-title">Dewi Pramesti · Pesanan #1042</div><span class="ui-chat__online">WhatsApp</span><span class="ui-spacer"></span></div>
-<div class="ui-chat__body">
-<div class="ui-chat__day">Hari ini, 09.41</div>
-<div class="ui-msg ui-msg--me"><span class="ui-msg__text">Kak, pesan 3 kaos polos hitam ukuran L ya.</span></div>
-<div class="ui-msg ui-msg--bot"><span class="ui-agent ui-msg__av" aria-hidden="true"></span><span class="ui-msg__col"><span class="ui-chat__answer">Stok ada 14 lembar. Dikirim ke alamat mana, Kak?</span></span></div>
-<div class="ui-msg ui-msg--me" data-chat-q><span class="ui-msg__text">Kirim ke Banyumanik, Semarang. Bayar transfer.</span></div>
-<div class="ui-msg ui-msg--bot" data-chat-a><span class="ui-agent ui-msg__av" aria-hidden="true"></span><span class="ui-msg__col">
-<span class="ui-chat__typing" aria-hidden="true"><i></i><i></i><i></i></span>
-<span class="ui-chat__answer">Pesanan #1042 sudah dicatat: <b>3 kaos polos hitam L</b>. Dikirim besok ke Banyumanik.</span>
-<span class="ui-chat__srcs"><span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M4 2.5h5l3 3v8H4z"/><path d="M9 2.5v3h3"/></svg>Pesanan #1042</span><span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Stok: 11 tersisa</span></span>
-</span></div>
-<div class="ui-msg ui-msg--me"><span class="ui-msg__text">Sudah saya transfer ya, Kak.</span></div>
-<div class="ui-msg ui-msg--bot"><span class="ui-agent ui-msg__av" aria-hidden="true"></span><span class="ui-msg__col"><span class="ui-chat__answer">Pembayaran diterima. Status pesanan berubah ke <b>Diproses</b>.</span></span></div>
-<div class="ui-msg ui-msg--me"><span class="ui-msg__text">Terima kasih, ditunggu kirimannya.</span></div>
-</div>
-<div class="ui-chat__input"><span class="ui-chat__ph">Tulis pesan</span><span class="ui-chat__send" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-</div></div>
-</div>
-</div>
-</section>
+${ORDER_HTML}
 
 <section class="section ground-inverse" id="mulai" style="--hm: 2" aria-labelledby="mulai-h">
 <div class="wrap">
@@ -165,7 +104,7 @@ export const LANDING_HTML = `
 </div>
 </section>
 ${TESTIMONIALS_HTML}
-<section class="section" id="produk" style="--hm: 2" aria-labelledby="produk-h">
+<section class="section" id="produk" aria-labelledby="produk-h">
 <div class="wrap">
 <div class="grid grid--top fill">
 <div class="span-5">
@@ -244,4 +183,8 @@ ${TESTIMONIALS_HTML}
 </div>
 </div>
 </section>
+
+__FAQ__
+
+${PROBLEM_HTML}
 `;

@@ -89,7 +89,7 @@ const ENGLISH: Record<string, { keywords: string[]; question: string; answer: st
     keywords: ["why you", "why choose", "why should i", "difference", "different", "compared", "compare", "versus", "off the shelf", "ready made", "freelancer", "freelance", "other vendor", "advantage", "better", "competitor"],
     question: "How is this different from an off-the-shelf app or a freelancer?",
     answer:
-      "We build the system around how your business works, so you do not have to adapt to a generic app. You start with one system at a fixed price per stage, and pay the down payment only after approving a written quote.\n\nWe are a new company (founded in 2026). What you can check today: two running products, Getruzz and Systemma, and a client testimonial on the home page.",
+      "We build the system around how your business works, so you do not have to adapt to a generic app. You start with one system at a fixed price per stage, and pay the down payment only after approving a written quote.\n\nWe are a new company (founded in 2026). What you can check today: two running products, Getruzz and Systemma, and a client testimonial on this site.",
   },
   products: {
     keywords: ["product", "products", "getruzz", "systemma", "proof", "client", "clients", "reference", "references", "example", "examples", "demo", "live", "track record", "experience", "testimonial"],

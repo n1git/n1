@@ -33,7 +33,7 @@ export function translateHtml(html: string, lang: Lang): string {
       return out ? match.replace(key, () => out) : match;
     })
     .replace(
-      /(aria-label|alt|data-open|data-work|data-done|data-kind|data-msg|data-where)="([^"]*)"/g,
+      /(aria-label|alt|data-open|data-work|data-done|data-kind|data-msg|data-where|data-text|data-new|data-check|data-to|data-noqty|data-nodest|data-now|placeholder)="([^"]*)"/g,
       (_match, attr: string, value: string) => `${attr}="${swap(value)}"`,
     )
     .replace(/"(label|sub|meta|alt)": "([^"]*)"/g, (_match, key: string, value: string) => `"${key}": "${swap(value)}"`);
