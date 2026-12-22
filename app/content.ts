@@ -101,7 +101,7 @@ export const startSteps = [
   { title: "Analisis & Penawaran", body: "Kami pelajari kebutuhan Anda, lalu mengirim rancangan sistem dan penawaran harga tertulis per tahap." },
   { title: "Persetujuan & Pengembangan", body: "Setelah Anda menyetujui penawaran dan membayar DP, kami mulai membangun." },
   { title: "Evaluasi & Penyempurnaan", body: "Anda memeriksa hasil tiap tahap dan memberi masukan sebelum kami lanjut ke tahap berikutnya." },
-  { title: "Implementasi & Maintenance", body: "Kami menyerahkan sistem yang siap dipakai. Maintenance bersifat opsional, dengan cakupan dan biaya yang disepakati bersama." },
+  { title: "Implementasi & Maintenance", body: "Kami menyerahkan sistem yang siap dipakai. Kalau Anda butuh maintenance, cakupan dan biayanya kita sepakati bersama." },
 ];
 
 export const startOptions = ["Secepatnya", "1–3 bulan ke depan", "Belum pasti"];

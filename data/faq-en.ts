@@ -89,7 +89,7 @@ const ENGLISH: Record<string, { keywords: string[]; question: string; answer: st
     keywords: ["why you", "why choose", "why should i", "difference", "different", "compared", "compare", "versus", "off the shelf", "ready made", "freelancer", "freelance", "other vendor", "advantage", "better", "competitor"],
     question: "How is this different from an off-the-shelf app or a freelancer?",
     answer:
-      "We build the system around how your business works, so you do not have to adapt to a generic app. You start with one system at a fixed price per stage, and pay the down payment only after approving a written quote.\n\nWe are a new company (founded in 2026). What you can open today: getruzz.com, our own product, and aurorahijab.com, a website we built for a client.",
+      "An off-the-shelf app asks you to work its way. We build the system around how your business works, starting with just one.\n\nWe are a new company (founded in 2026). What you can open today: getruzz.com, our own product, and aurorahijab.com, a website we built for a client.",
   },
   products: {
     keywords: ["product", "products", "getruzz", "systemma", "proof", "client", "clients", "reference", "references", "example", "examples", "demo", "live", "track record", "experience", "testimonial"],
@@ -125,7 +125,7 @@ const ENGLISH: Record<string, { keywords: string[]; question: string; answer: st
   location: {
     keywords: ["location", "located", "address", "where are you", "where", "office", "city", "semarang", "central java", "maps", "visit", "meet in person", "remote"],
     question: "Where is N⁻¹ Labs located?",
-    answer: `We are based in ${identityValue("Lokasi")}. Consultation and development can be done remotely over WhatsApp, so businesses in other cities can work with us too.`,
+    answer: `We are based in ${identityValue("Lokasi")}. We can consult and build remotely over WhatsApp, so we also work with businesses in other cities.`,
   },
   "response-time": {
     keywords: ["reply", "respond", "response", "response time", "when will you contact", "working hours", "business hours", "opening hours", "business day", "holiday"],

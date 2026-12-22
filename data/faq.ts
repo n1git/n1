@@ -504,7 +504,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apa bedanya dengan aplikasi siap pakai atau freelancer?",
     answer:
-      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026). Yang bisa Anda buka hari ini: getruzz.com, produk kami sendiri, dan aurorahijab.com, website yang kami bangun untuk klien.",
+      "Aplikasi siap pakai meminta Anda mengikuti caranya. Kami membangun sistem sesuai cara kerja usaha Anda, mulai dari satu sistem dulu.\n\nKami perusahaan baru (berdiri 2026). Yang bisa Anda buka hari ini: getruzz.com, produk kami sendiri, dan aurorahijab.com, website yang kami bangun untuk klien.",
     quickReplies: [
       { label: "Produk kami", targetId: "products" },
       { label: "Apakah aman?", targetId: "safety" },
@@ -719,7 +719,7 @@ export const faqEntries: FaqEntry[] = [
       "seluruh indonesia",
     ],
     question: "Di mana lokasi N⁻¹ Labs?",
-    answer: `Kami berbasis di ${identityValue("Lokasi")}. Konsultasi dan pengerjaan bisa dilakukan jarak jauh lewat WhatsApp, jadi usaha di kota lain tetap bisa dilayani.`,
+    answer: `Kami berbasis di ${identityValue("Lokasi")}. Konsultasi dan pengerjaan bisa jarak jauh lewat WhatsApp, jadi kami juga melayani usaha di kota lain.`,
     quickReplies: [{ label: "Hubungi tim", targetId: "contact" }],
   },
   {

@@ -72,7 +72,7 @@ ${TESTIMONIALS_HTML}
 <div class="method">
 <div class="method__head">
 <h2 id="mulai-h">Metode N⁻¹: Anda periksa tiap tahap sebelum lanjut</h2>
-<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Di tiap tahap, langkah itu milik Anda: memeriksa hasilnya sebelum kami lanjut.</p>
+<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Satu langkah itu pemeriksaan Anda. Tahap berikutnya baru dimulai setelah Anda setuju.</p>
 <p class="method__time"><b>1 sampai 2 minggu</b><span>untuk tahap pertama</span></p>
 </div>
 <div class="method__steps">
@@ -81,7 +81,7 @@ ${TESTIMONIALS_HTML}
 <details class="fold fold--step" name="langkah"><summary><img src="__BASE__/steps/step2.svg" alt="" width="44" height="44" loading="lazy"><span>Analisis &amp; Penawaran</span></summary><div class="fold__body"><p>Kami pelajari kebutuhan Anda, lalu mengirim rancangan sistem dan penawaran harga tertulis per tahap.</p></div></details>
 <details class="fold fold--step" name="langkah"><summary><img src="__BASE__/steps/step3.svg" alt="" width="44" height="44" loading="lazy"><span>Persetujuan &amp; Pengembangan</span></summary><div class="fold__body"><p>Setelah Anda menyetujui penawaran dan membayar DP, kami mulai membangun.</p></div></details>
 <details class="fold fold--step" name="langkah"><summary><img src="__BASE__/steps/step4.svg" alt="" width="44" height="44" loading="lazy"><span>Evaluasi &amp; Penyempurnaan</span></summary><div class="fold__body"><p>Anda memeriksa hasil tiap tahap dan memberi masukan sebelum kami lanjut ke tahap berikutnya.</p></div></details>
-<details class="fold fold--step" name="langkah"><summary><img src="__BASE__/steps/step5.svg" alt="" width="44" height="44" loading="lazy"><span>Implementasi &amp; Maintenance</span></summary><div class="fold__body"><p>Kami menyerahkan sistem yang siap dipakai. Maintenance bersifat opsional, dengan cakupan dan biaya yang disepakati bersama.</p></div></details>
+<details class="fold fold--step" name="langkah"><summary><img src="__BASE__/steps/step5.svg" alt="" width="44" height="44" loading="lazy"><span>Implementasi &amp; Maintenance</span></summary><div class="fold__body"><p>Kami menyerahkan sistem yang siap dipakai. Kalau Anda butuh maintenance, cakupan dan biayanya kita sepakati bersama.</p></div></details>
 <details class="fold fold--brief"><summary>Lihat contoh ringkasan proyek</summary><div class="fold__body">
 <div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Contoh ringkasan proyek sistem order terintegrasi: ruang lingkup, pendekatan per tahap, hasil akhir, dan maintenance">
 <div class="stage "><div class="at-corner to-edge" style="--ax:40px;--ay:40px" aria-hidden="true"><div class="ui ui-doc" data-ui="doc"><article class="ui-doc__page">
@@ -124,7 +124,7 @@ ${TESTIMONIALS_HTML}
 <li><div class="proof__shot"><img src="__BASE__/produk/retail-2.webp" alt="Checkout: pilihan kurir JNE dan SiCepat dengan ongkos kirim dan total bayar" width="780" height="890" loading="lazy"></div><span>Pilih kurir</span></li>
 <li><div class="proof__shot"><img src="__BASE__/produk/retail-3.webp" alt="Status pesanan: sudah dibayar, dengan rincian barang dan ongkos kirim" width="780" height="890" loading="lazy"></div><span>Dibayar</span></li>
 </ol>
-<figcaption><h3>Toko online: Systemma Retail</h3><p>Untuk pembeli langsung. Stok, keranjang, ongkos kirim, pembayaran, dan status pesanan ada di satu alur, lengkap dengan chat ke admin.</p><small>Tampilan asli, data contoh.</small></figcaption>
+<figcaption><h3>Toko online: Systemma Retail</h3><p>Untuk pembeli langsung. Stok, keranjang, ongkos kirim, pembayaran, dan status pesanan ada di satu alur. Pembeli juga bisa chat ke admin.</p><small>Tampilan asli, data contoh.</small></figcaption>
 </figure>
 <figure class="proof__item">
 <div class="proof__shot"><img src="__BASE__/produk/getruzz.webp" alt="Papan peringkat latihan mingguan di Getruzz" width="1130" height="1022" loading="lazy"></div>
