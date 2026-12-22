@@ -26,9 +26,9 @@ export const testimonials: Testimonial[] = [
   {
     quote: [
       "Awalnya kami membutuhkan sistem yang bisa membantu mengelola bisnis Aurora secara lebih terstruktur, terutama karena kebutuhan penjualan kami cukup beragam, mulai dari agen dan reseller hingga pelanggan retail.",
-      "Bersama N-1 Labs, kami berhasil membangun ekosistem digital yang mengakomodasi kebutuhan tersebut dalam platform yang berbeda. Mulai dari website utama untuk memperkenalkan brand Aurora, sistem manajemen dan katalog khusus agen untuk mengelola produk serta pemesanan, hingga online store untuk pelanggan retail.",
-      "Yang kami apresiasi adalah bagaimana sistemnya dibangun dengan memahami alur bisnis kami, bukan sekadar membuat website dengan tampilan yang bagus. Setiap platform memiliki fungsi dan target pengguna yang jelas, sehingga proses bisnis menjadi lebih terstruktur.",
-      "Bagi kami, N-1 Labs bukan hanya partner dalam pengembangan teknologi, tetapi juga partner yang membantu menerjemahkan kebutuhan bisnis menjadi solusi digital yang benar-benar bisa digunakan.",
+      "Bersama N-1 Labs, kami berhasil membangun platform yang berbeda untuk tiap kebutuhan itu. Mulai dari website utama untuk memperkenalkan brand Aurora, sistem manajemen dan katalog khusus agen untuk mengelola produk serta pemesanan, hingga online store untuk pelanggan retail.",
+      "Yang kami apresiasi adalah bagaimana sistemnya dibangun dengan memahami alur bisnis kami. Setiap platform memiliki fungsi dan target pengguna yang jelas, sehingga proses bisnis menjadi lebih terstruktur.",
+      "Bagi kami, N-1 Labs membantu menerjemahkan kebutuhan bisnis kami menjadi sistem yang benar-benar bisa digunakan.",
     ],
     name: "Yoan",
     role: "Owner · Aurora Hijab",
