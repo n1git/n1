@@ -6,7 +6,7 @@ Satu video untuk satu tingkat kesadaran. Tautan bio: n-1labs.com
 
 | Layar | Suara |
 |---|---|
-| 09.12. Chat: "Kak, yang hitam ukuran L masih ada?" | Jam sembilan pagi, chat pertama masuk. |
+| 09.12. Chat: "Kak, pesan 1 kaos hitam L ya" | Jam sembilan pagi, pesanan pertama masuk. |
 | 11.40. Pesan suara dan foto catatan masuk bersamaan | Jam sebelas, tiga agen pesan hampir bersamaan. |
 | 15.05. Chat pagi tergeser ke bawah | Jam tiga, pembeli pagi sudah transfer. Chat-nya sudah tenggelam. |
 | 21.30. Tangan menyalin chat ke buku | Setengah sepuluh malam, baru sempat merekap. |
@@ -37,4 +37,4 @@ Teks unggahan: Berapa dari tiga ini yang Anda alami?
 | Tahap kedua menyala | Tahap berikutnya baru dimulai setelah Anda setuju. |
 | Teks: "Metode N⁻¹" | Itu arti nama kami: selalu satu langkah sebelum selesai. |
 
-Teks unggahan: Harga tetap tertulis per tahap. DP dibayar setelah Anda menyetujui penawaran. Konsultasi awal gratis, tautan di bio.
+Teks unggahan: Tahap pertama 1 sampai 2 minggu, harga tetap tertulis per tahap. DP dibayar setelah Anda menyetujui penawaran. Konsultasi awal gratis, tautan di bio.
