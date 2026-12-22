@@ -7,20 +7,19 @@ const TESTIMONIALS_HTML = testimonials.length
   ? `
 <section class="section" id="testimoni" aria-labelledby="testimoni-h">
 <div class="wrap">
-<div class="grid grid--top">
-<h2 class="span-5" id="testimoni-h">Testimoni</h2>
-</div>
-<ul class="${testimonials.length === 1 ? "testi testi--one" : "testi"}">
+<h2 id="testimoni-h">Testimoni</h2>
 ${testimonials
   .map(
-    (item) => `<li class="testi__item">
+    (item) => `<figure class="testi">
+<figcaption class="testi__side">
+<div class="testi__who">${item.logo ? `<img class="testi__av" src="__BASE__${item.logo.src}" alt="${escapeHtml(item.logo.alt)}" width="64" height="64" loading="lazy">` : ""}<div><b>${escapeHtml(item.name)}</b><span>${escapeHtml(item.role)}</span></div></div>
+<ul class="testi__links">${item.links.map((link) => `<li><a href="${escapeHtml(link.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)}</a></li>`).join("")}</ul>
+<dl class="testi__sys">${item.platforms.map((platform) => `<div><dt>${escapeHtml(platform.name)}</dt><dd>${escapeHtml(platform.use)}</dd></div>`).join("")}</dl>
+</figcaption>
 <blockquote class="testi__quote">${item.quote.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}</blockquote>
-<div class="testi__who">${item.logo ? `<img class="testi__av" src="__BASE__${item.logo.src}" alt="${escapeHtml(item.logo.alt)}" width="56" height="56">` : `<span class="testi__av" aria-hidden="true">${escapeHtml(item.name.charAt(0))}</span>`}<div><b>${escapeHtml(item.name)}</b><span>${escapeHtml(item.role)}</span></div></div>
-<span class="testi__sys">${escapeHtml(item.system)}</span>
-</li>`,
+</figure>`,
   )
   .join("\n")}
-</ul>
 </div>
 </section>
 `
