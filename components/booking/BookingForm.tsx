@@ -10,6 +10,7 @@ import {
   startOptions,
 } from "@/app/content";
 import {
+  BOOKING_BACKEND_ENABLED,
   generateBookingId,
   normalizePhone,
   sendBooking,
@@ -25,6 +26,8 @@ function buildWhatsAppUrl(data: BookingPayload, lang: Lang): string {
     t("Halo N⁻¹ Labs, saya sudah mengisi form konsultasi."),
     `${t("Kode:")} ${data.bookingId}`,
     `${t("Nama:")} ${data.name}`,
+    ...(data.business ? [`${t("Usaha:")} ${data.business}`] : []),
+    `Email: ${data.email}`,
     `${t("Layanan:")} ${t(data.service)}`,
     `${t("Skala:")} ${t(data.scale)}`,
     `${t("Target mulai:")} ${t(data.start)}`,
@@ -110,8 +113,11 @@ export default function BookingForm({ lang = "id" }: { lang?: Lang }) {
   if (submitted) {
     return (
       <div className="book-done" role="status">
-        <h2>{t("Konsultasi diterima")}</h2>
+        <h2>{t(BOOKING_BACKEND_ENABLED ? "Konsultasi diterima" : "Satu langkah lagi: kirim lewat WhatsApp")}</h2>
         <p className="book-code">{submitted.bookingId}</p>
+        {!BOOKING_BACKEND_ENABLED && (
+          <p>{t("Permintaan Anda belum terkirim. Tekan tombol di bawah, lalu kirim pesan yang sudah terisi di WhatsApp.")}</p>
+        )}
         <p>{t("Belum ada pembayaran yang perlu Anda lakukan sekarang. Langkah berikutnya:")}</p>
         <ol>
           <li>{t("Kami menghubungi Anda lewat WhatsApp dalam satu hari kerja untuk konsultasi awal gratis.")}</li>
@@ -121,7 +127,7 @@ export default function BookingForm({ lang = "id" }: { lang?: Lang }) {
           </li>
         </ol>
         <a className="btn btn--primary" href={buildWhatsAppUrl(submitted, lang)} target="_blank" rel="noopener noreferrer">
-          Chat via WhatsApp
+          {BOOKING_BACKEND_ENABLED ? "Chat via WhatsApp" : t("Kirim lewat WhatsApp")}
         </a>
       </div>
     );

@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import { tr, type Lang } from "@/app/i18n";
 import { CHAT_BACKEND_ENABLED } from "@/lib/support-chat/api";
 import type { ChatMessage, FaqQuickReply } from "@/lib/support-chat/types";
 
 type ChatPanelProps = {
+  lang: Lang;
   ticketId: string;
   messages: ChatMessage[];
   isTyping: boolean;
@@ -15,6 +17,7 @@ type ChatPanelProps = {
 };
 
 export default function ChatPanel({
+  lang,
   ticketId,
   messages,
   isTyping,
@@ -23,6 +26,7 @@ export default function ChatPanel({
   onSend,
   onQuickReply,
 }: ChatPanelProps) {
+  const t = (text: string) => tr(lang, text);
   const [draft, setDraft] = useState("");
   const listRef = useRef<HTMLDivElement>(null);
 
@@ -45,7 +49,7 @@ export default function ChatPanel({
 
   return (
     <div className="support-chat-panel-body">
-      {CHAT_BACKEND_ENABLED && <p className="support-chat-ticket">Tiket: {ticketId}</p>}
+      {CHAT_BACKEND_ENABLED && <p className="support-chat-ticket">{t("Tiket:")} {ticketId}</p>}
       <div className="support-chat-messages" ref={listRef} aria-live="polite">
         {messages.map((message) => {
           const isRevealing = message.id === revealingMessageId;
@@ -94,8 +98,8 @@ export default function ChatPanel({
           type="text"
           value={draft}
           onChange={(event) => setDraft(event.target.value)}
-          placeholder="Ketik pesan..."
-          aria-label="Ketik pesan"
+          placeholder={t("Ketik pesan...")}
+          aria-label={t("Ketik pesan")}
           maxLength={500}
           disabled={isTyping}
         />
@@ -104,7 +108,7 @@ export default function ChatPanel({
           className="btn btn--primary support-chat-send"
           disabled={!draft.trim() || isTyping}
         >
-          Kirim
+          {t("Kirim")}
         </button>
       </form>
     </div>

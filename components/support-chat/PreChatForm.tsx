@@ -2,15 +2,18 @@
 
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
+import { tr, type Lang } from "@/app/i18n";
 import type { Visitor } from "@/lib/support-chat/types";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 type PreChatFormProps = {
+  lang: Lang;
   onSubmit: (visitor: Visitor, honeypot: string) => void;
 };
 
-export default function PreChatForm({ onSubmit }: PreChatFormProps) {
+export default function PreChatForm({ lang, onSubmit }: PreChatFormProps) {
+  const t = (text: string) => tr(lang, text);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -24,11 +27,11 @@ export default function PreChatForm({ onSubmit }: PreChatFormProps) {
     const trimmedPhone = phone.trim();
 
     if (!trimmedName || !trimmedEmail || !trimmedPhone) {
-      setError("Nama, email, dan nomor telepon wajib diisi.");
+      setError(t("Nama, email, dan nomor telepon wajib diisi."));
       return;
     }
     if (!EMAIL_PATTERN.test(trimmedEmail)) {
-      setError("Format email tidak valid.");
+      setError(t("Format email tidak valid."));
       return;
     }
 
@@ -39,10 +42,10 @@ export default function PreChatForm({ onSubmit }: PreChatFormProps) {
   return (
     <form className="support-chat-form" onSubmit={handleSubmit} noValidate>
       <p className="support-chat-form-intro">
-        Isi data berikut agar tim kami bisa menindaklanjuti percakapan Anda.
+        {t("Isi data berikut agar tim kami bisa menindaklanjuti percakapan Anda.")}
       </p>
       <label className="support-chat-field">
-        Nama
+        {t("Nama")}
         <input
           type="text"
           value={name}
@@ -64,7 +67,7 @@ export default function PreChatForm({ onSubmit }: PreChatFormProps) {
         />
       </label>
       <label className="support-chat-field">
-        Nomor telepon
+        {t("Nomor telepon")}
         <input
           type="tel"
           value={phone}
@@ -88,8 +91,8 @@ export default function PreChatForm({ onSubmit }: PreChatFormProps) {
         </label>
       </div>
       <p className="support-chat-form-intro">
-        Data dipakai hanya untuk menindaklanjuti percakapan ini.{" "}
-        <Link href="/privacy">Kebijakan privasi</Link>
+        {t("Data dipakai hanya untuk menindaklanjuti percakapan ini.")}{" "}
+        <Link href="/privacy">{t("Kebijakan privasi")}</Link>
       </p>
       {error && (
         <p className="support-chat-form-error" role="alert">
@@ -97,7 +100,7 @@ export default function PreChatForm({ onSubmit }: PreChatFormProps) {
         </p>
       )}
       <button type="submit" className="btn btn--primary support-chat-form-submit">
-        Mulai percakapan
+        {t("Mulai percakapan")}
       </button>
     </form>
   );

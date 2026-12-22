@@ -1,4 +1,5 @@
 const ENDPOINT = process.env.NEXT_PUBLIC_SUPPORT_CHAT_ENDPOINT ?? "";
+export const BOOKING_BACKEND_ENABLED = ENDPOINT !== "";
 const ID_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
 export type BookingPayload = {

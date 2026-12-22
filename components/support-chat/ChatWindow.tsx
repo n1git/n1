@@ -18,6 +18,7 @@ import {
   closeTicket,
 } from "@/lib/support-chat/api";
 import type { ChatMessage, ChatSession, FaqQuickReply, Visitor } from "@/lib/support-chat/types";
+import { tr, type Lang } from "@/app/i18n";
 import PreChatForm from "./PreChatForm";
 import ChatPanel from "./ChatPanel";
 
@@ -104,10 +105,12 @@ function EndIcon() {
 }
 
 type ChatWindowProps = {
+  lang: Lang;
   onClose: () => void;
 };
 
-export default function ChatWindow({ onClose }: ChatWindowProps) {
+export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
+  const t = (text: string) => tr(lang, text);
   const [session, setSession] = useState<ChatSession | null>(() =>
     typeof window === "undefined" ? null : (loadSession() ?? nextSession()),
   );
@@ -288,16 +291,16 @@ export default function ChatWindow({ onClose }: ChatWindowProps) {
   }
 
   return (
-    <div className="support-chat-window" id="support-chat-window" role="dialog" aria-label="Chat bantuan">
+    <div className="support-chat-window" id="support-chat-window" role="dialog" aria-label={t("Chat bantuan")}>
       <div className="support-chat-header">
-        <span>Bantuan N⁻¹ Labs</span>
+        <span>{t("Bantuan N⁻¹ Labs")}</span>
         <div className="support-chat-header-actions">
           {session && (
             <button
               type="button"
               className="icon-btn support-chat-icon-btn"
               onClick={handleEndConversation}
-              aria-label="Akhiri percakapan"
+              aria-label={t("Akhiri percakapan")}
             >
               <EndIcon />
             </button>
@@ -306,7 +309,7 @@ export default function ChatWindow({ onClose }: ChatWindowProps) {
             type="button"
             className="icon-btn support-chat-icon-btn"
             onClick={onClose}
-            aria-label="Tutup chat"
+            aria-label={t("Tutup chat")}
           >
             <CloseIcon />
           </button>
@@ -314,6 +317,7 @@ export default function ChatWindow({ onClose }: ChatWindowProps) {
       </div>
       {session ? (
         <ChatPanel
+          lang={lang}
           ticketId={session.ticketId}
           messages={session.messages}
           isTyping={isTyping}
@@ -323,7 +327,7 @@ export default function ChatWindow({ onClose }: ChatWindowProps) {
           onQuickReply={handleQuickReply}
         />
       ) : (
-        <PreChatForm onSubmit={handleStart} />
+        <PreChatForm lang={lang} onSubmit={handleStart} />
       )}
     </div>
   );

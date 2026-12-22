@@ -88,7 +88,7 @@ export default function Footer({ lang = "id" }: { lang?: Lang }) {
         <WhatsAppIcon size={28} />
       </a>
 
-      <ChatWidget />
+      <ChatWidget lang={lang} />
     </>
   );
 }

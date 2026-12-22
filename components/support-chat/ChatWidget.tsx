@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
+import { tr, type Lang } from "@/app/i18n";
 
 const ChatWindow = dynamic(() => import("./ChatWindow"), {
   ssr: false,
   loading: () => (
     <div className="support-chat-window support-chat-loading" role="status">
-      Memuat chat...
+      ...
     </div>
   ),
 });
@@ -20,7 +21,8 @@ function ChatIcon() {
   );
 }
 
-export default function ChatWidget() {
+export default function ChatWidget({ lang = "id" }: { lang?: Lang }) {
+  const t = (text: string) => tr(lang, text);
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
@@ -40,11 +42,11 @@ export default function ChatWidget() {
         onClick={() => setIsOpen((prev) => !prev)}
         aria-expanded={isOpen}
         aria-controls="support-chat-window"
-        aria-label={isOpen ? "Tutup chat bantuan" : "Buka chat bantuan"}
+        aria-label={t(isOpen ? "Tutup chat bantuan" : "Buka chat bantuan")}
       >
         <ChatIcon />
       </button>
-      {isOpen && <ChatWindow onClose={() => setIsOpen(false)} />}
+      {isOpen && <ChatWindow lang={lang} onClose={() => setIsOpen(false)} />}
     </>
   );
 }
