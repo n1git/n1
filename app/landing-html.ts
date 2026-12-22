@@ -112,11 +112,19 @@ ${TESTIMONIALS_HTML}
 </section>
 <section class="section" id="produk" aria-labelledby="produk-h">
 <div class="wrap">
-<h2 id="produk-h">Dua sistem kami sudah berjalan</h2>
+<h2 id="produk-h">Sistem kami yang sudah berjalan</h2>
 <div class="proof">
 <figure class="proof__item">
 <div class="proof__shot"><picture><source media="(max-width: 639px)" srcset="__BASE__/produk/systemma-m.webp" width="780" height="900"><img src="__BASE__/produk/systemma.webp" alt="Layar pesanan Systemma: nomor pesanan, agen, status pembayaran, dan nilai pesanan" width="1600" height="1000" loading="lazy"></picture></div>
 <figcaption><h3>Systemma</h3><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman.</p><small>Tampilan asli, data contoh.</small></figcaption>
+</figure>
+<figure class="proof__item proof__item--shop" id="toko">
+<ol class="proof__flow" tabindex="0" aria-label="Alur belanja di Systemma Retail">
+<li><div class="proof__shot"><img src="__BASE__/produk/retail-1.webp" alt="Halaman produk: warna, ukuran, sisa stok, dan tombol tambah ke keranjang" width="780" height="890" loading="lazy"></div><span>Pilih produk</span></li>
+<li><div class="proof__shot"><img src="__BASE__/produk/retail-2.webp" alt="Checkout: pilihan kurir JNE dan SiCepat dengan ongkos kirim dan total bayar" width="780" height="890" loading="lazy"></div><span>Pilih kurir</span></li>
+<li><div class="proof__shot"><img src="__BASE__/produk/retail-3.webp" alt="Status pesanan: sudah dibayar, dengan rincian barang dan ongkos kirim" width="780" height="890" loading="lazy"></div><span>Dibayar</span></li>
+</ol>
+<figcaption><h3>Toko online: Systemma Retail</h3><p>Untuk pembeli langsung. Stok, keranjang, ongkos kirim, pembayaran, dan status pesanan ada di satu alur, lengkap dengan chat ke admin.</p><small>Tampilan asli, data contoh.</small></figcaption>
 </figure>
 <figure class="proof__item">
 <div class="proof__shot"><img src="__BASE__/produk/getruzz.webp" alt="Papan peringkat latihan mingguan di Getruzz" width="1130" height="1022" loading="lazy"></div>
@@ -161,7 +169,7 @@ ${TESTIMONIALS_HTML}
 <details class="fold fold--sys" name="sistem"><summary><span>Sistem kasir</span></summary><div class="fold__body"><p>Cari barang, tambah ke struk, dan transaksi tercatat saat itu juga.</p>
 <div class="panel"><div class="stage stage--fade-b"><div class="at-rise fit to-edge" style="--fit-max:380px;--ay:40px"><div class="ui ui-panel ui-search" data-ui="search"><div class="ui-search__field"><svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-search__q"><span data-search-q>kopi robusta</span><i class="ui-search__caret"></i></span><kbd class="ui-search__kbd">F2</kbd></div><div class="ui-search__group">Barang</div><ul class="ui-search__list" data-search-list><li class="ui-search__row is-sel"><span class="ui-search__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg></span><span class="ui-search__t"><b>Kopi robusta</b> 1 kg</span><span class="ui-search__m">Rp85.000</span></li><li class="ui-search__row"><span class="ui-search__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg></span><span class="ui-search__t"><b>Kopi robusta</b> 250 g</span><span class="ui-search__m">Rp24.000</span></li><li class="ui-search__row"><span class="ui-search__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg></span><span class="ui-search__t"><b>Kopi robusta</b> sachet</span><span class="ui-search__m">Rp3.500</span></li></ul><div class="ui-search__foot"><span><kbd>Enter</kbd> tambah ke struk</span></div></div></div></div></div>
 </div></details>
-<details class="fold fold--sys" name="sistem"><summary><span>Toko online</span></summary><div class="fold__body"><p>Katalog, keranjang, dan pesanan toko online masuk ke alur yang sama.</p>
+<details class="fold fold--sys" name="sistem"><summary><span>Toko online</span></summary><div class="fold__body"><p>Katalog, keranjang, dan pesanan toko online masuk ke alur yang sama. <a class="link" href="#toko">Lihat contoh yang sudah berjalan</a></p>
 <div class="panel"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:380px;--ax:32px;--ay:calc(100% - 180px);--ay-sm:calc(100% - 180px)"><div class="ui ui-notify" data-ui="notify"><ul class="ui-notify__list" data-notify-list>
 <li class="ui-note"><span class="ui-avatar ui-note__av" data-tone="4">SW</span><span class="ui-note__text"><span class="ui-note__title">Pesanan toko online baru<time>baru</time></span><span class="ui-note__body">Sari Wulandari, 2 hampers lebaran</span></span><span class="ui-btn ui-btn--sm ui-note__btn">Buka</span></li>
 <li class="ui-note"><span class="ui-note__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg></span><span class="ui-note__text"><span class="ui-note__title">Pembayaran diterima<time>4m</time></span><span class="ui-note__body">Pesanan #1039, transfer bank</span></span></li>

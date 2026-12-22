@@ -711,7 +711,20 @@ main > #cerita { overflow: visible; }
   .method__head, .others > h2 { grid-column: 1 / span 5; }
   .method__steps, .others > div { grid-column: 7 / -1; }
   .proof__item:first-child { grid-column: 1 / span 7; }
-  .proof__item:last-child { grid-column: 8 / -1; }
+  .proof__item:last-child { grid-column: 8 / -1; grid-row: 1; }
+  .proof__item--shop { grid-column: 1 / -1; grid-template-columns: subgrid; }
+  .proof__item--shop figcaption { grid-column: 1 / span 4; grid-row: 1; align-self: center; }
+  .proof__flow { grid-column: 5 / -1; }
   .proof__item:first-child .proof__shot, .proof__item:last-child .proof__shot { height: 440px; }
   .proof__shot img { height: 100%; object-fit: cover; object-position: left top; }
 }
+.proof__flow { display: grid; grid-auto-flow: column; grid-auto-columns: 78%; gap: var(--s-4); margin: 0; padding: 0; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.proof__flow::-webkit-scrollbar { display: none; }
+.proof__flow li { scroll-snap-align: start; }
+.proof__flow li > span { display: block; margin-top: var(--s-3); font: 500 16px/1.4 var(--font-text); color: var(--p-ink); }
+.proof__flow:focus-visible { outline: 2px solid var(--p-ink); outline-offset: 4px; }
+@media (min-width: 640px) { .proof__flow { grid-auto-columns: minmax(0, 1fr); overflow: visible; } }
+.proof__item--shop { padding-top: var(--s-7); border-top: 1px solid var(--line); scroll-margin-top: var(--nav); }
+.proof__item--shop h3 { font-size: clamp(24px, 2.5vw, 34px); line-height: 1.15; letter-spacing: -0.02em; }
+@media (max-width: 899px) { .proof__item--shop figcaption { order: -1; } }
+@media (max-width: 639px) { .proof__flow { margin-right: -24px; padding-right: 24px; } }
