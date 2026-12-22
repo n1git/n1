@@ -384,7 +384,7 @@ export const faqEntries: FaqEntry[] = [
       "gratis atau berbayar",
       "paket",
     ],
-    question: "Berapa harga dan bagaimana DP-nya?",
+    question: "Berapa harganya, dan kapan DP dibayar?",
     answer:
       "Konsultasi awal gratis. Setelah itu Anda menerima penawaran tertulis dengan harga tetap per tahap, jadi nominalnya bergantung pada sistem dan kebutuhan Anda.\n\nDP baru dibayar setelah Anda menyetujui penawaran dan menjadi bagian dari tahap pertama. Tahap berikutnya dibayar setelah tahap sebelumnya Anda periksa dan sepakati.",
     quickReplies: [
@@ -468,7 +468,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Berapa lama pengerjaannya?",
     answer:
-      "Bergantung pada sistem dan skalanya, jadi kami baru bisa menyebut waktunya setelah konsultasi awal.\n\nKarena dikerjakan per tahap, Anda sudah bisa memeriksa hasil tahap pertama sebelum seluruh sistem selesai.",
+      "Tahap pertama selesai dalam 1 sampai 2 minggu. Lama keseluruhan bergantung pada jumlah tahapnya, dan itu dibahas di konsultasi awal.\n\nKarena dikerjakan per tahap, Anda sudah bisa memeriksa hasil tahap pertama sebelum seluruh sistem selesai.",
     quickReplies: [
       { label: "Konsultasi gratis", targetId: "consultation" },
       { label: "Cara booking", targetId: "booking-how" },

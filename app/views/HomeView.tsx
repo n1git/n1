@@ -17,7 +17,7 @@ function faqFor(lang: Lang) {
 
 function faqHtml(lang: Lang): string {
   const items = faqFor(lang).map(
-    (entry) => `<div class="ask__item"><h3>${entry.question}</h3>${entry.answer.split("\n\n").map((text) => `<p>${text}</p>`).join("")}</div>`,
+    (entry) => `<details class="fold"><summary>${entry.question}</summary><div class="fold__body">${entry.answer.split("\n\n").map((text) => `<p>${text}</p>`).join("")}</div></details>`,
   );
   const title = lang === "en" ? "Before you decide" : "Sebelum Anda memutuskan";
   return `<section class="section" id="tanya" aria-labelledby="tanya-h"><div class="wrap"><h2 id="tanya-h">${title}</h2><div class="ask">${items.join("")}</div></div></section>`;

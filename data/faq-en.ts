@@ -83,7 +83,7 @@ const ENGLISH: Record<string, { keywords: string[]; question: string; answer: st
     keywords: ["how long", "how long does it take", "duration", "timeline", "when will it be done", "estimate", "deadline", "fast", "urgent", "as soon as possible", "weeks", "months", "project scale"],
     question: "How long does it take?",
     answer:
-      "It depends on the system and its scale, so we can only name a time after the initial consultation.\n\nBecause we build in stages, you can check the first stage before the whole system is finished.",
+      "The first stage takes 1 to 2 weeks. The total depends on how many stages you need, which we go through in the initial consultation.\n\nBecause we build in stages, you can check the first stage before the whole system is finished.",
   },
   "why-us": {
     keywords: ["why you", "why choose", "why should i", "difference", "different", "compared", "compare", "versus", "off the shelf", "ready made", "freelancer", "freelance", "other vendor", "advantage", "better", "competitor"],
