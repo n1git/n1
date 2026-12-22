@@ -88,7 +88,7 @@ export default function Header({ lang = "id", path }: { lang?: Lang; path?: stri
               {other.toUpperCase()}
             </a>
           )}
-          <a className="btn btn--primary" href={l("/session")}>
+          <a className="btn btn--primary" href={path === "/" ? "#ceritakan" : l("/session")}>
             {t("Konsultasi")}
           </a>
         </div>

@@ -46,9 +46,8 @@ function startDemo(signal: AbortSignal) {
   const form = demo?.querySelector("form");
   const input = demo?.querySelector("textarea");
   const list = demo?.querySelector("[data-try-rows]");
-  const count = demo?.querySelector("[data-try-count]");
   const text = demo?.querySelector<HTMLElement>("[data-try-text]")?.dataset;
-  if (!demo || !form || !input || !list || !count || !text) return;
+  if (!demo || !form || !input || !list || !text) return;
   let number = 1041;
 
   demo.querySelectorAll<HTMLButtonElement>(".chip").forEach((chip) =>
@@ -70,8 +69,9 @@ function startDemo(signal: AbortSignal) {
         input.focus();
         return;
       }
-      const { items, destination } = parseOrder(input.value);
-      const missing = [items.some((item) => item.qty === null) && text.noqty, !destination && text.nodest].filter(Boolean);
+      const { items, destination, unclear } = parseOrder(input.value);
+      const noQuantity = items.some((item) => item.qty === null);
+      const missing = [noQuantity ? text.noqty : unclear && text.unclear, !destination && text.nodest].filter(Boolean);
       const row = document.createElement("li");
       row.className = "is-new";
       const id = document.createElement("span");
@@ -84,7 +84,7 @@ function startDemo(signal: AbortSignal) {
         body.append(line);
       });
       const detail = document.createElement("span");
-      detail.textContent = [destination ? `${text.to} ${destination}` : "", ...missing].filter(Boolean).join(" · ") || text.now || "";
+      detail.textContent = [destination ? `${text.to} ${destination}` : "", ...missing].filter(Boolean).join(" · ");
       body.append(detail);
       const status = document.createElement("span");
       status.className = `try__st${missing.length ? " is-check" : ""}`;
@@ -93,7 +93,6 @@ function startDemo(signal: AbortSignal) {
       list.prepend(row);
       row.scrollIntoView({ block: "nearest" });
       while (list.children.length > 5) list.lastElementChild?.remove();
-      count.textContent = String(number - 1039);
     },
     { signal },
   );
@@ -116,8 +115,10 @@ function startTell(signal: AbortSignal) {
     chip.addEventListener(
       "click",
       () => {
+        const text = chip.dataset.text ?? "";
+        const own = chips.reduce((rest, other) => rest.replace(other.dataset.text ?? "", ""), input.value).trim();
         chips.forEach((other) => other.setAttribute("aria-pressed", String(other === chip)));
-        input.value = chip.dataset.text ?? "";
+        input.value = own ? `${text}\n\n${own}` : text;
         clearError();
         input.focus();
       },
@@ -138,10 +139,26 @@ function startTell(signal: AbortSignal) {
         return;
       }
       const message = `${submit.dataset.text}\n\n${story}`;
-      window.open(`https://wa.me/${form.dataset.wa}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+      window.open(`${form.action}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
     },
     { signal },
   );
+}
+
+function startFloats(signal: AbortSignal) {
+  const busy = new Set<Element>();
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => (entry.isIntersecting ? busy.add(entry.target) : busy.delete(entry.target)));
+      document.documentElement.toggleAttribute("data-quiet", busy.size > 0);
+    },
+    { rootMargin: "-20% 0px -20% 0px" },
+  );
+  document.querySelectorAll("[data-story], [data-try], [data-tell]").forEach((element) => observer.observe(element));
+  signal.addEventListener("abort", () => {
+    observer.disconnect();
+    document.documentElement.removeAttribute("data-quiet");
+  });
 }
 
 export default function LandingInteractions() {
@@ -150,6 +167,7 @@ export default function LandingInteractions() {
     startStory(controller.signal);
     startDemo(controller.signal);
     startTell(controller.signal);
+    startFloats(controller.signal);
     return () => controller.abort();
   }, []);
   return null;

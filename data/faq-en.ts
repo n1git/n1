@@ -83,13 +83,13 @@ const ENGLISH: Record<string, { keywords: string[]; question: string; answer: st
     keywords: ["how long", "how long does it take", "duration", "timeline", "when will it be done", "estimate", "deadline", "fast", "urgent", "as soon as possible", "weeks", "months", "project scale"],
     question: "How long does it take?",
     answer:
-      "It depends on the system and the project scale, so the initial consultation gives the most accurate answer. In the form you choose a project scale and a target start.\n\nThe system is built in stages, so you can check the first stage before going further.",
+      "It depends on the system and its scale, so we can only name a time after the initial consultation.\n\nBecause we build in stages, you can check the first stage before the whole system is finished.",
   },
   "why-us": {
     keywords: ["why you", "why choose", "why should i", "difference", "different", "compared", "compare", "versus", "off the shelf", "ready made", "freelancer", "freelance", "other vendor", "advantage", "better", "competitor"],
     question: "How is this different from an off-the-shelf app or a freelancer?",
     answer:
-      "We build the system around how your business works, so you do not have to adapt to a generic app. You start with one system at a fixed price per stage, and pay the down payment only after approving a written quote.\n\nWe are a new company (founded in 2026). What you can check today: two running products, Getruzz and Systemma, and a client testimonial on this site.",
+      "We build the system around how your business works, so you do not have to adapt to a generic app. You start with one system at a fixed price per stage, and pay the down payment only after approving a written quote.\n\nWe are a new company (founded in 2026). What you can open today: getruzz.com, our own product, and aurorahijab.com, a website we built for a client.",
   },
   products: {
     keywords: ["product", "products", "getruzz", "systemma", "proof", "client", "clients", "reference", "references", "example", "examples", "demo", "live", "track record", "experience", "testimonial"],

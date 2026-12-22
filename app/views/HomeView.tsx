@@ -8,7 +8,7 @@ import { translateHtml, type Lang } from "../i18n";
 import { faqEntries } from "@/data/faq";
 import { faqEntriesEn } from "@/data/faq-en";
 
-const FAQ_IDS = ["pricing", "safety", "timeline", "why-us"];
+const FAQ_IDS = ["pricing", "timeline", "why-us", "location"];
 
 function faqFor(lang: Lang) {
   const entries = lang === "en" ? faqEntriesEn : faqEntries;
@@ -48,7 +48,7 @@ export default function HomeView({ lang }: { lang: Lang }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(lang) }} />
       <Header lang={lang} path="/" />
       <main id="top" dangerouslySetInnerHTML={{ __html: PAGE_HTML[lang] }} />
-      <Footer lang={lang} />
+      <Footer lang={lang} cta={false} />
       <LandingInteractions />
     </>
   );

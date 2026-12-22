@@ -31,11 +31,12 @@ export const LANDING_HTML = `
 <div class="wrap"><div class="hero-text grid hero__grid">
 <div class="hero__text span-5">
 <h1 id="hero-h">Pesanan di chat gampang terlewat.</h1>
-<p class="hero__lead">Kami bangun sistem yang mencatat semuanya dalam satu daftar.</p>
+<p class="hero__lead">Kami bangun sistem yang mengumpulkannya dalam satu daftar.</p>
 <div class="btn-row"><a class="btn btn--primary" href="#ceritakan">Ceritakan masalah Anda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
 <p class="hero__proof"><a class="hero__ref" href="#testimoni">Baca cerita Aurora Hijab</a></p>
 </div>
 <div class="hero__art span-6 start-7" role="img" aria-label="Daftar pesanan dari WhatsApp, pelanggan, dan agen dalam satu jendela, dengan pesanan nomor 1042 yang sedang diproses">
+<span class="hero__tag">Contoh tampilan</span>
 <div class="ly-piece ly-piece--main" aria-hidden="true"><div class="ui ui-panel ui-win" data-ui="window" data-open="Baru" data-work="Diproses" data-done="Dikirim">
 <div class="ui-win__bar"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-win__crumb">Pesanan <i>/</i> <b>Baru</b></span><span class="ui-spacer"></span><span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Cari</span><span class="ui-kbd">/</span></span></div>
 <div class="ui-win__body">
@@ -50,7 +51,7 @@ export const LANDING_HTML = `
 </nav>
 <div class="ui-win__main">
 <div class="ui-win__cols" aria-hidden="true"><span>Pemesan</span><span>Pesanan</span><span>Status</span><span>Masuk</span></div>
-<ul class="ui-win__rows"><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">DP</span><span class="ui-win__who">Dewi Pramesti</span><span class="ui-win__sub">3 kaos polos hitam · WhatsApp</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">2m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">BS</span><span class="ui-win__who">Budi Santoso</span><span class="ui-win__sub">12 dus teh celup · agen</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">6m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">SW</span><span class="ui-win__who">Sari Wulandari</span><span class="ui-win__sub">2 hampers lebaran · WhatsApp</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">11m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">AS</span><span class="ui-win__who">Agus Setiawan</span><span class="ui-win__sub">40 nasi kotak · pelanggan</span><span class="ui-win__st is-you" data-st>Perlu Anda</span><span class="ui-win__age">18m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">RK</span><span class="ui-win__who">Rina Kartika</span><span class="ui-win__sub">5 kg kopi robusta · agen</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">24m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">YP</span><span class="ui-win__who">Yoga Pratama</span><span class="ui-win__sub">1 set seragam · WhatsApp</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">31m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">WA</span><span class="ui-win__who">Wening Astuti</span><span class="ui-win__sub">6 toples kue kering · pelanggan</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">47m</span></li></ul>
+<ul class="ui-win__rows"><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">DP</span><span class="ui-win__who">Dewi Pramesti</span><span class="ui-win__sub">3 kaos polos hitam · WhatsApp</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">2m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">BS</span><span class="ui-win__who">Budi Santoso</span><span class="ui-win__sub">12 dus teh celup · agen</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">6m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">SW</span><span class="ui-win__who">Sari Wulandari</span><span class="ui-win__sub">2 hampers lebaran · WhatsApp</span><span class="ui-win__st" data-st>Baru</span><span class="ui-win__age">11m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">AS</span><span class="ui-win__who">Agus Setiawan</span><span class="ui-win__sub">40 nasi kotak · pelanggan</span><span class="ui-win__st is-you" data-st>Perlu dicek</span><span class="ui-win__age">18m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">RK</span><span class="ui-win__who">Rina Kartika</span><span class="ui-win__sub">5 kg kopi robusta · agen</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">24m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">YP</span><span class="ui-win__who">Yoga Pratama</span><span class="ui-win__sub">1 set seragam · WhatsApp</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">31m</span></li><li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">WA</span><span class="ui-win__who">Wening Astuti</span><span class="ui-win__sub">6 toples kue kering · pelanggan</span><span class="ui-win__st is-done" data-st>Dikirim</span><span class="ui-win__age">47m</span></li></ul>
 </div>
 </div>
 </div></div>
@@ -63,15 +64,17 @@ ${STORY_HTML}
 
 ${ORDER_HTML}
 
+${TESTIMONIALS_HTML}
+
 <section class="section ground-inverse" id="mulai" style="--hm: 2" aria-labelledby="mulai-h">
 <div class="wrap">
 <div class="grid grid--top fill">
 <div class="span-5">
 <h2 id="mulai-h">Metode N⁻¹: Anda periksa tiap tahap sebelum lanjut</h2>
-<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Kami membangun sistem per tahap, dan tahap berikutnya baru dimulai setelah Anda setuju.</p>
+<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Di tiap tahap, langkah itu milik Anda: memeriksa hasilnya sebelum kami lanjut.</p>
 <h3 class="steps__h3">Lima langkah dari konsultasi sampai selesai</h3>
 <ol class="steps">
-<li><img class="steps__ic" src="__BASE__/steps/step1.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di kanan atas, lalu isi formulir tentang kebutuhan bisnis Anda.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step1.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di kanan atas, lalu ceritakan kebutuhan bisnis Anda.</p></div></li>
 <li><img class="steps__ic" src="__BASE__/steps/step2.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">02</span><span class="steps__name">Analisis &amp; Penawaran</span><p>Kami pelajari kebutuhan Anda, lalu mengirim rancangan sistem dan penawaran harga tertulis per tahap.</p></div></li>
 <li><img class="steps__ic" src="__BASE__/steps/step3.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">03</span><span class="steps__name">Persetujuan &amp; Pengembangan</span><p>Setelah Anda menyetujui penawaran dan membayar DP, kami mulai membangun.</p></div></li>
 <li><img class="steps__ic" src="__BASE__/steps/step4.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">04</span><span class="steps__name">Evaluasi &amp; Penyempurnaan</span><p>Anda memeriksa hasil tiap tahap dan memberi masukan sebelum kami lanjut ke tahap berikutnya.</p></div></li>
@@ -103,7 +106,6 @@ ${ORDER_HTML}
 </div>
 </div>
 </section>
-${TESTIMONIALS_HTML}
 <section class="section" id="produk" aria-labelledby="produk-h">
 <div class="wrap">
 <div class="grid grid--top fill">
@@ -112,7 +114,7 @@ ${TESTIMONIALS_HTML}
 <p class="t-lead" style="margin-top: var(--s-5)">Getruzz adalah produk kami sendiri. Systemma kami bangun khusus untuk satu usaha.</p>
 <ul class="rows" style="margin-top: var(--s-6)">
 <li><span class="rows__name">Systemma</span><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman.</p></li>
-<li><span class="rows__name">Getruzz</span><p>Platform klub olahraga, sudah live.</p></li>
+<li><span class="rows__name">Getruzz</span><p>Platform klub olahraga kami, sudah bisa dipakai. <a class="link" href="https://getruzz.com" target="_blank" rel="noopener noreferrer">Buka Getruzz</a></p></li>
 </ul>
 </div>
 <div class="frame frame--split frame--fill span-6 start-7">
@@ -128,9 +130,9 @@ ${TESTIMONIALS_HTML}
 <div class="section-head"><h2 id="layanan-h">Lima sistem lain <span class="muted">ditambahkan satu per satu setelah sistem order berjalan.</span></h2></div>
 <div class="grid">
 <article class="card card--row card--open span-6 m-nolift">
-<h3>Sistem gudang memantau stok</h3>
+<h3>Sistem gudang</h3>
 <p>Barang masuk dan keluar tercatat per rak, jadi stok yang menipis terlihat sebelum habis.</p>
-<div class="panel"><div class="stage stage--fade-br"><div class="at-corner" style="--ax:40px;--ay:48px"><div class="ui ui-panel ui-win" data-ui="window" data-open="Habis" data-work="Dipesan" data-done="Aman">
+<div class="panel"><div class="stage stage--fade-br"><div class="at-corner" style="--ax:40px;--ay:48px"><div class="ui ui-panel ui-win" data-ui="window" data-open="Habis" data-work="Dicek" data-done="Dipesan">
 <div class="ui-win__bar"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-win__crumb">Gudang <i>/</i> <b>Stok</b></span><span class="ui-spacer"></span><span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Cari barang</span><span class="ui-kbd">/</span></span></div>
 <div class="ui-win__body">
 <nav class="ui-win__side" aria-hidden="true">
@@ -149,11 +151,11 @@ ${TESTIMONIALS_HTML}
 </div></div></div></div>
 </article>
 <article class="card card--row card--open span-6 m-nolift">
-<h3>Sistem keuangan mencatat arus kas</h3>
+<h3>Sistem keuangan</h3>
 <p>Pemasukan dan pengeluaran masuk ke laporan tanpa rekap manual.</p>
 <div class="panel"><div class="stage stage--fade-br"><div class="at-corner" style="--ax:24px;--ay:40px"><div class="ui ui-panel ui-stat" data-ui="stat" data-from="38" data-to="46" data-suffix=" jt">
 <div class="ui-stat__head"><div class="ui-stat__top"><span class="ui-stat__label">Pemasukan bulan ini</span><span class="ui-stat__range">30 hari<svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.5 3.5 3.5 3.5-3.5"/></svg></span></div>
-<div class="ui-stat__line"><span class="ui-stat__num" data-stat-num>46 jt</span><span class="ui-stat__sub">Rp, setelah pengeluaran</span></div></div>
+<div class="ui-stat__line"><span class="ui-stat__num" data-stat-num>46 jt</span><span class="ui-stat__sub">Rp, dari semua penjualan</span></div></div>
 <div class="ui-stat__chart"><svg class="ui-stat__svg" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path class="ui-stat__grid" d="M0 30.5H400M0 60.5H400M0 90.5H400"/><path class="ui-stat__cover" fill-rule="evenodd" d=""/><g class="ui-stat__bars"><rect rx="3" x="0.00" y="49.04" width="21.14" height="70.96"/><rect rx="3" x="29.14" y="40.86" width="21.14" height="79.14"/><rect rx="3" x="58.29" y="44.95" width="21.14" height="75.05"/><rect rx="3" x="87.43" y="36.76" width="21.14" height="83.24"/><rect rx="3" x="116.57" y="42.22" width="21.14" height="77.78"/><rect rx="3" x="145.71" y="34.04" width="21.14" height="85.96"/><rect rx="3" x="174.86" y="38.13" width="21.14" height="81.87"/><rect rx="3" x="204.00" y="29.94" width="21.14" height="90.06"/><rect rx="3" x="233.14" y="35.40" width="21.14" height="84.60"/><rect rx="3" x="262.29" y="25.85" width="21.14" height="94.15"/><rect rx="3" x="291.43" y="31.31" width="21.14" height="88.69"/><rect rx="3" x="320.57" y="23.12" width="21.14" height="96.88"/><rect rx="3" x="349.71" y="27.21" width="21.14" height="92.79"/><rect rx="3" x="378.86" y="16.30" width="21.14" height="103.70"/></g></svg>
 <div class="ui-stat__axis" aria-hidden="true"><span>Minggu 1</span><span>Minggu 3</span><span>Hari ini</span></div></div>
 </div></div></div></div>
@@ -162,12 +164,12 @@ ${TESTIMONIALS_HTML}
 </div>
 <div class="grid">
 <article class="card card--row card--open span-4 m-nolift">
-<h3>Sistem kasir melayani transaksi toko</h3>
+<h3>Sistem kasir</h3>
 <p>Cari barang, tambah ke struk, dan transaksi tercatat saat itu juga.</p>
 <div class="panel"><div class="stage stage--fade-b"><div class="at-rise fit to-edge" style="--fit-max:380px;--ay:40px"><div class="ui ui-panel ui-search" data-ui="search"><div class="ui-search__field"><svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-search__q"><span data-search-q>kopi robusta</span><i class="ui-search__caret"></i></span><kbd class="ui-search__kbd">F2</kbd></div><div class="ui-search__group">Barang</div><ul class="ui-search__list" data-search-list><li class="ui-search__row is-sel"><span class="ui-search__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg></span><span class="ui-search__t"><b>Kopi robusta</b> 1 kg</span><span class="ui-search__m">Rp85.000</span></li><li class="ui-search__row"><span class="ui-search__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg></span><span class="ui-search__t"><b>Kopi robusta</b> 250 g</span><span class="ui-search__m">Rp24.000</span></li><li class="ui-search__row"><span class="ui-search__ico"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg></span><span class="ui-search__t"><b>Kopi robusta</b> sachet</span><span class="ui-search__m">Rp3.500</span></li></ul><div class="ui-search__foot"><span><kbd>Enter</kbd> tambah ke struk</span></div></div></div></div></div>
 </article>
 <article class="card card--row card--open span-4 m-nolift">
-<h3>Sistem toko online menerima pesanan</h3>
+<h3>Toko online</h3>
 <p>Katalog, keranjang, dan pesanan toko online masuk ke alur yang sama.</p>
 <div class="panel"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:380px;--ax:32px;--ay:calc(100% - 180px);--ay-sm:calc(100% - 180px)"><div class="ui ui-notify" data-ui="notify"><ul class="ui-notify__list" data-notify-list>
 <li class="ui-note"><span class="ui-avatar ui-note__av" data-tone="4">SW</span><span class="ui-note__text"><span class="ui-note__title">Pesanan toko online baru<time>baru</time></span><span class="ui-note__body">Sari Wulandari, 2 hampers lebaran</span></span><span class="ui-btn ui-btn--sm ui-note__btn">Buka</span></li>
@@ -176,7 +178,7 @@ ${TESTIMONIALS_HTML}
 </ul></div></div></div></div>
 </article>
 <article class="card card--row card--open span-4 m-nolift">
-<h3>Sistem website membuat profil usaha</h3>
+<h3>Website profil usaha</h3>
 <p>Halaman profil dan layanan usaha Anda, dibuat agar terbaca di ponsel.</p>
 <div class="panel"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ay:40px"><div class="ui ui-panel ui-checks" data-ui="checklist"><div class="ui-checks__head"><div class="ui-title">Website profil usaha</div><span class="ui-spacer"></span><div class="ui-meta" data-checks-count>3 dari 5</div></div><div class="ui-checks__bar"><i data-checks-bar style="--k:0.6"></i></div><ul class="ui-checks__list"><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Halaman profil dan layanan</span></li><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Tampilan ponsel diperiksa</span></li><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Tombol WhatsApp terpasang</span></li><li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Halaman kontak</span></li><li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Terbit di domain usaha</span></li></ul></div></div></div></div>
 </article>

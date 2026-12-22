@@ -468,7 +468,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Berapa lama pengerjaannya?",
     answer:
-      "Lama pengerjaan bergantung pada sistem dan skala proyek, jadi paling akurat dibahas di konsultasi awal. Di formulir konsultasi Anda memilih skala proyek (sederhana, menengah, atau kompleks) dan target mulai: Secepatnya, 1–3 bulan ke depan, atau Belum pasti.\n\nSistem dikembangkan per tahap, jadi Anda sudah bisa memeriksa hasil tahap awal sebelum lanjut.",
+      "Bergantung pada sistem dan skalanya, jadi kami baru bisa menyebut waktunya setelah konsultasi awal.\n\nKarena dikerjakan per tahap, Anda sudah bisa memeriksa hasil tahap pertama sebelum seluruh sistem selesai.",
     quickReplies: [
       { label: "Konsultasi gratis", targetId: "consultation" },
       { label: "Cara booking", targetId: "booking-how" },
@@ -504,7 +504,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apa bedanya dengan aplikasi siap pakai atau freelancer?",
     answer:
-      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026), jadi yang bisa Anda periksa hari ini adalah dua produk yang sudah berjalan, Getruzz dan Systemma, serta testimoni klien di situs ini.",
+      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026). Yang bisa Anda buka hari ini: getruzz.com, produk kami sendiri, dan aurorahijab.com, website yang kami bangun untuk klien.",
     quickReplies: [
       { label: "Produk kami", targetId: "products" },
       { label: "Apakah aman?", targetId: "safety" },

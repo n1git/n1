@@ -97,7 +97,7 @@ export const scaleOptions = [
 ];
 
 export const startSteps = [
-  { title: "Konsultasi", body: "Klik tombol Konsultasi di kanan atas, lalu isi formulir tentang kebutuhan bisnis Anda." },
+  { title: "Konsultasi", body: "Klik tombol Konsultasi di kanan atas, lalu ceritakan kebutuhan bisnis Anda." },
   { title: "Analisis & Penawaran", body: "Kami pelajari kebutuhan Anda, lalu mengirim rancangan sistem dan penawaran harga tertulis per tahap." },
   { title: "Persetujuan & Pengembangan", body: "Setelah Anda menyetujui penawaran dan membayar DP, kami mulai membangun." },
   { title: "Evaluasi & Penyempurnaan", body: "Anda memeriksa hasil tiap tahap dan memberi masukan sebelum kami lanjut ke tahap berikutnya." },

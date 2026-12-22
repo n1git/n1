@@ -15,27 +15,29 @@ function WhatsAppIcon({ size = 20 }: { size?: number }) {
   );
 }
 
-export default function Footer({ lang = "id" }: { lang?: Lang }) {
+export default function Footer({ lang = "id", cta = true }: { lang?: Lang; cta?: boolean }) {
   const t = (text: string) => tr(lang, text);
   const l = (target: string) => withBasePath(localePath(lang, target));
   return (
     <>
-      <footer className="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+      <footer className="footer closing footer--statement" id="contact" aria-label={t("Kontak")}>
         <div className="wrap">
           <div className="closing__cta close--word">
-            <div className="section-head--split">
-              <div>
-                <h2 id="close-h">{t("Konsultasi sistem gratis")}</h2>
-                <p className="t-lead">{t("DP baru dibayar setelah Anda menyetujui penawaran tertulis. Kami membalas lewat WhatsApp.")}</p>
+            {cta && (
+              <div className="section-head--split">
+                <div>
+                  <h2 id="close-h">{t("Konsultasi sistem gratis")}</h2>
+                  <p className="t-lead">{t("DP baru dibayar setelah Anda menyetujui penawaran tertulis. Kami membalas lewat WhatsApp.")}</p>
+                </div>
+                <a className="btn btn--primary" href={l("/session")}>
+                  {t("Konsultasi")}
+                  <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
+                    <path className="m-arrow__stem" d="M1 6h8" />
+                    <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
+                  </svg>
+                </a>
               </div>
-              <a className="btn btn--primary" href={l("/session")}>
-                {t("Konsultasi")}
-                <svg className="m-arrow" viewBox="0 0 12 12" aria-hidden="true">
-                  <path className="m-arrow__stem" d="M1 6h8" />
-                  <path className="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5" />
-                </svg>
-              </a>
-            </div>
+            )}
             <div className="close__word" aria-hidden="true">
               <Image src={withBasePath("/logo-full-light.svg")} alt="" width={1292} height={171} />
             </div>

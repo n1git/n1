@@ -12,7 +12,7 @@ type InboxRow = {
 
 const ROWS: InboxRow[] = [
   {
-    initials: "DW", tone: 1, name: "Dewi", message: "Kak, yang hitam ukuran L masih ada?", late: "Kak, pesanan saya tadi pagi sudah dikirim?",
+    initials: "DW", tone: 1, name: "Dewi", message: "Kak, pesan 1 kaos hitam L ya", late: "Kak, pesanan saya tadi pagi sudah dikirim?",
     order: { text: "1 kaos hitam L", status: "Baru" }, positions: [0, 3, 8, 9, 0, 0],
   },
   {
@@ -63,7 +63,7 @@ export const STORY_HTML = `<section class="section" id="cerita" aria-labelledby=
 <div class="day__side">
 <h2 id="cerita-h">Satu hari merekap pesanan dari chat</h2>
 <div class="inbox ui" data-inbox data-state="0" aria-hidden="true">
-<div class="inbox__bar"><b class="inbox__chat">WhatsApp usaha</b><b class="inbox__list">Daftar pesanan</b><span>Ilustrasi</span></div>
+<div class="inbox__bar"><b class="inbox__chat">WhatsApp usaha</b><b class="inbox__list">Daftar pesanan</b><span>Contoh</span></div>
 <ul class="inbox__rows">
 ${ROWS.map(inboxRow).join("\n")}
 </ul>
@@ -71,7 +71,7 @@ ${ROWS.map(inboxRow).join("\n")}
 </div>
 </div>
 <ol class="day__list">
-<li><time>09.12</time><q>Kak, yang hitam ukuran L masih ada?</q><p>Anda cek rak, membalas, lalu lanjut membungkus.</p></li>
+<li><time>09.12</time><q>Kak, pesan 1 kaos hitam L ya</q><p>Anda balas "siap", lalu lanjut membungkus.</p></li>
 <li><time>11.40</time><p>Tiga agen mengirim pesanan hampir bersamaan. Satu lewat pesan suara, satu lewat foto catatan.</p></li>
 <li><time>15.05</time><p>Dewi, pembeli yang tadi pagi, sudah transfer. Chat-nya tenggelam di bawah puluhan chat baru.</p></li>
 <li><time>21.30</time><p>Toko tutup. Anda menggulir chat satu per satu dan menyalin pesanan ke buku.</p></li>
@@ -92,10 +92,10 @@ export const ORDER_HTML = `<section class="section" id="order" aria-labelledby="
 <div class="wrap">
 <div class="grid grid--top">
 <h2 class="span-5" id="order-h">Tulis pesanan seperti di chat, lihat hasilnya di daftar</h2>
-<p class="span-6 start-7">Sistem order menampung pesanan dari WhatsApp, pelanggan, dan agen di satu tempat. Ini demo sederhana. Yang Anda tulis tidak dikirim ke mana pun.</p>
+<p class="span-6 start-7">Sistem order menampung pesanan dari WhatsApp, pelanggan, dan agen di satu tempat. Ini demo sederhana: kalau pesannya kurang jelas, statusnya "Perlu dicek". Tulisan Anda tidak dikirim ke mana pun.</p>
 </div>
 <div class="try" data-try>
-<form class="try__chat">
+<form class="try__chat" action="#order">
 <label for="try-in">Pesan dari pelanggan</label>
 <textarea id="try-in" rows="4" maxlength="240">${SAMPLES[0][1]}</textarea>
 <div class="try__samples" role="group" aria-label="Contoh pesan">
@@ -104,12 +104,12 @@ ${SAMPLES.map(([label, text]) => `<button type="button" class="chip" data-text="
 <button class="btn btn--primary" type="submit">Catat pesanan</button>
 </form>
 <div class="try__list">
-<div class="try__head"><h3>Daftar pesanan</h3><span><b data-try-count>2</b> pesanan</span></div>
+<div class="try__head"><h3>Daftar pesanan</h3></div>
 <ul data-try-rows aria-live="polite">
 <li><span class="try__no">#1041</span><div><b>1 kaos hitam L</b><span>Dewi</span></div><span class="try__st">Baru</span></li>
 <li><span class="try__no">#1040</span><div><b>20 kaos putih M</b><span>Lina, agen</span></div><span class="try__st">Baru</span></li>
 </ul>
-<template data-try-text data-new="Baru" data-check="Perlu dicek" data-to="Kirim ke" data-noqty="Jumlah belum disebut" data-nodest="Alamat belum disebut" data-now="Baru saja"></template>
+<template data-try-text data-new="Baru" data-check="Perlu dicek" data-to="Kirim ke" data-noqty="Jumlah belum disebut" data-nodest="Alamat belum disebut" data-unclear="Isi pesan perlu dibaca lagi"></template>
 </div>
 </div>
 </div>
@@ -124,7 +124,7 @@ const PROBLEMS = [
 
 export const PROBLEM_HTML = `<section class="section" id="ceritakan" aria-labelledby="ceritakan-h">
 <div class="wrap">
-<form class="tell" data-tell data-wa="${contact.whatsapp}">
+<form class="tell" data-tell action="https://wa.me/${contact.whatsapp}" target="_blank">
 <div class="tell__head">
 <h2 id="ceritakan-h">Apa yang paling merepotkan di usaha Anda?</h2>
 <p>Pilih yang paling mirip atau tulis sendiri. Kalau bukan bidang kami, kami akan bilang.</p>
@@ -134,7 +134,7 @@ export const PROBLEM_HTML = `<section class="section" id="ceritakan" aria-labell
 ${PROBLEMS.map(([label, text]) => `<button type="button" class="chip" aria-pressed="false" data-text="${text}">${label}</button>`).join("\n")}
 </div>
 <label for="tell-in">Cerita Anda</label>
-<textarea id="tell-in" rows="5" maxlength="1000" placeholder="Contoh: pesanan masuk dari 12 agen lewat chat, dan saya merekapnya tiap malam."></textarea>
+<textarea id="tell-in" name="text" rows="5" maxlength="1000" placeholder="Contoh: pesanan masuk dari 12 agen lewat chat, dan saya merekapnya tiap malam."></textarea>
 <p class="tell__err" role="alert" data-text="Tulis masalahnya dulu, satu kalimat cukup." hidden></p>
 <div class="tell__go"><button class="btn btn--primary" type="submit" data-text="Halo N⁻¹ Labs, saya mau cerita masalah di usaha saya.">Kirim lewat WhatsApp</button><p>WhatsApp terbuka dengan cerita Anda. Anda yang menekan kirim.</p></div>
 </div>
