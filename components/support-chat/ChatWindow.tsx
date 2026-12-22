@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { faqEntries, FALLBACK_MESSAGE, WELCOME_ENTRY_ID } from "@/data/faq";
+import { faqEntriesEn } from "@/data/faq-en";
 import { matchFaq, findFaqById } from "@/lib/support-chat/matcher";
 import {
   generateTicketId,
@@ -62,13 +63,17 @@ function createMessage(
   return { id: newId(), sender, text, timestamp: Date.now(), quickReplies };
 }
 
-function createLocalSession(): ChatSession {
-  const welcome = findFaqById(faqEntries, WELCOME_ENTRY_ID);
+function entriesFor(lang: Lang) {
+  return lang === "en" ? faqEntriesEn : faqEntries;
+}
+
+function createLocalSession(lang: Lang): ChatSession {
+  const welcome = findFaqById(entriesFor(lang), WELCOME_ENTRY_ID);
   const session = touchSession({
     ticketId: generateTicketId(),
     visitor: { name: "", email: "", phone: "" },
     messages: [
-      createMessage("bot", welcome?.answer ?? "Halo! Ada yang bisa kami bantu?", welcome?.quickReplies),
+      createMessage("bot", welcome?.answer ?? "", welcome?.quickReplies),
     ],
     lastActivityAt: Date.now(),
   });
@@ -76,8 +81,14 @@ function createLocalSession(): ChatSession {
   return session;
 }
 
-function nextSession(): ChatSession | null {
-  return CHAT_BACKEND_ENABLED ? null : createLocalSession();
+function nextSession(lang: Lang): ChatSession | null {
+  return CHAT_BACKEND_ENABLED ? null : createLocalSession(lang);
+}
+
+function initialSession(lang: Lang): ChatSession | null {
+  const saved = loadSession();
+  const untouched = !CHAT_BACKEND_ENABLED && (saved?.messages.length ?? 0) < 2;
+  return saved && !untouched ? saved : nextSession(lang);
 }
 
 function tokenizeForReveal(text: string): string[] {
@@ -111,8 +122,9 @@ type ChatWindowProps = {
 
 export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
   const t = (text: string) => tr(lang, text);
+  const entries = entriesFor(lang);
   const [session, setSession] = useState<ChatSession | null>(() =>
-    typeof window === "undefined" ? null : (loadSession() ?? nextSession()),
+    typeof window === "undefined" ? null : initialSession(lang),
   );
   const [isTyping, setIsTyping] = useState(false);
   const [revealingMessageId, setRevealingMessageId] = useState<string | null>(null);
@@ -140,11 +152,11 @@ export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
         clearPendingReply();
         closeTicket(current.ticketId, "expired");
         clearSession();
-        setSession(nextSession());
+        setSession(nextSession(lang));
       }
     }, EXPIRY_CHECK_INTERVAL_MS);
     return () => window.clearInterval(interval);
-  }, []);
+  }, [lang]);
 
   const ticketId = session?.ticketId;
   useEffect(() => {
@@ -244,10 +256,10 @@ export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
     setSession(newSession);
     createTicket(newTicketId, visitor.name, visitor.email, visitor.phone, honeypot);
 
-    const welcomeEntry = findFaqById(faqEntries, WELCOME_ENTRY_ID);
+    const welcomeEntry = findFaqById(entries, WELCOME_ENTRY_ID);
     const welcomeMessage = createMessage(
       "bot",
-      welcomeEntry?.answer ?? "Halo! Ada yang bisa kami bantu?",
+      welcomeEntry?.answer ?? "",
       welcomeEntry?.quickReplies,
     );
     scheduleBotReply(newTicketId, welcomeMessage);
@@ -260,10 +272,10 @@ export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
     addMessage(current.ticketId, "visitor", text);
     appendMessages(visitorMessage);
 
-    const match = matchFaq(text, faqEntries);
+    const match = matchFaq(text, entries);
     const botMessage = match
       ? createMessage("bot", match.entry.answer, match.entry.quickReplies)
-      : createMessage("bot", FALLBACK_MESSAGE, findFaqById(faqEntries, WELCOME_ENTRY_ID)?.quickReplies);
+      : createMessage("bot", t(FALLBACK_MESSAGE), findFaqById(entries, WELCOME_ENTRY_ID)?.quickReplies);
     scheduleBotReply(current.ticketId, botMessage);
   }
 
@@ -274,10 +286,10 @@ export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
     addMessage(current.ticketId, "visitor", reply.label);
     appendMessages(visitorMessage);
 
-    const entry = findFaqById(faqEntries, reply.targetId);
+    const entry = findFaqById(entries, reply.targetId);
     const botMessage = entry
       ? createMessage("bot", entry.answer, entry.quickReplies)
-      : createMessage("bot", FALLBACK_MESSAGE);
+      : createMessage("bot", t(FALLBACK_MESSAGE));
     scheduleBotReply(current.ticketId, botMessage);
   }
 
@@ -287,7 +299,7 @@ export default function ChatWindow({ lang, onClose }: ChatWindowProps) {
     clearPendingReply();
     closeTicket(current.ticketId, "visitor_closed");
     clearSession();
-    setSession(nextSession());
+    setSession(nextSession(lang));
   }
 
   return (

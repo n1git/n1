@@ -31,7 +31,7 @@ export const LANDING_HTML = `
 <div class="wrap"><div class="hero-text grid hero__grid">
 <div class="hero__text span-5">
 <h1 id="hero-h">Bawa visi Anda, dan kami rekayasa sistem yang menggerakkannya.</h1>
-<p class="hero__lead">Kami membangun sistem digital custom yang disesuaikan dengan alur kerja Anda. Mulai dari satu modul, dengan harga tetap yang transparan per tahap dan konsultasi awal gratis.</p>
+<p class="hero__lead">Kami membangun sistem digital custom yang disesuaikan dengan alur kerja Anda. Mulai dari satu modul, dengan harga tetap tertulis per tahap dan konsultasi awal gratis.</p>
 <div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Konsultasi<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#layanan">Lihat layanan</a></div>
 <p class="hero__proof">Berdiri 2 September 2026 di Semarang, Jawa Tengah.</p>
 </div>

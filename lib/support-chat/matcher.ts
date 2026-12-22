@@ -2,6 +2,7 @@ import { normalizeText, tokenize } from "./normalize";
 import type { FaqEntry } from "./types";
 
 const MATCH_THRESHOLD = 1;
+const COMPANY_NAME = /\bn ?1? ?labs\b/g;
 const MIN_SUBSTRING_KEYWORD_LENGTH = 4;
 
 function scoreEntry(normalizedInput: string, inputTokens: Set<string>, entry: FaqEntry): number {
@@ -31,6 +32,11 @@ export type FaqMatch = {
 };
 
 export function matchFaq(input: string, entries: FaqEntry[]): FaqMatch | null {
+  const withoutName = normalizeText(input).replace(COMPANY_NAME, " ");
+  return bestMatch(withoutName, entries) ?? bestMatch(input, entries);
+}
+
+function bestMatch(input: string, entries: FaqEntry[]): FaqMatch | null {
   const normalizedInput = normalizeText(input);
   if (!normalizedInput) return null;
   const inputTokens = new Set(tokenize(input));

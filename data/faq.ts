@@ -194,6 +194,8 @@ export const faqEntries: FaqEntry[] = [
     id: "other-systems",
     intent: "sistem-lainnya",
     keywords: [
+      "sistem apa lagi",
+      "sistem lain",
       "sistem keuangan",
       "keuangan",
       "arus kas",
@@ -302,7 +304,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Bagaimana cara booking?",
     answer:
-      "Buka halaman Konsultasi di situs ini, lalu isi nama, kontak, layanan, skala proyek, target mulai, dan kebutuhan Anda (minimal 30 karakter). Anda mendapat kode booking dan bisa melanjutkan lewat WhatsApp.\n\nBelum ada pembayaran saat booking.",
+      "Buka halaman Konsultasi di situs ini, lalu isi nama, kontak, layanan, skala proyek, target mulai, dan kebutuhan Anda. Anda mendapat kode booking dan bisa melanjutkan lewat WhatsApp.\n\nBelum ada pembayaran saat booking.",
     quickReplies: [
       { label: "Harga dan DP", targetId: "pricing" },
       { label: "Konsultasi gratis", targetId: "consultation" },
@@ -340,7 +342,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Bagaimana konsultasi awalnya?",
     answer:
-      "Konsultasi awal gratis. Anda ceritakan kebutuhan bisnis, kami bantu menentukan sistem yang tepat, lalu mengirim penawaran tertulis dengan harga tetap per tahap.\n\nBelum tahu sistem mana yang dibutuhkan? Pilih \"Belum tahu, perlu konsultasi\" di form booking.",
+      "Konsultasi awal gratis. Anda ceritakan kebutuhan bisnis, kami bantu menentukan sistem yang tepat, lalu mengirim penawaran tertulis dengan harga tetap per tahap.\n\nBelum tahu sistem mana yang dibutuhkan? Pilih \"Belum tahu, perlu konsultasi\" pada skala proyek di form konsultasi.",
     quickReplies: [
       { label: "Cara booking", targetId: "booking-how" },
       { label: "Harga dan DP", targetId: "pricing" },
@@ -502,7 +504,7 @@ export const faqEntries: FaqEntry[] = [
     ],
     question: "Apa bedanya dengan aplikasi siap pakai atau freelancer?",
     answer:
-      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026), jadi bukti yang bisa Anda periksa hari ini adalah dua produk buatan kami sendiri: Getruzz dan Systemma.",
+      "Kami membangun sistem sesuai cara kerja usaha Anda, bukan aplikasi umum yang harus Anda sesuaikan. Mulai dari satu sistem, dengan harga tetap per tahap, dan Anda baru membayar DP setelah menyetujui penawaran tertulis.\n\nKami perusahaan baru (berdiri 2026), jadi yang bisa Anda periksa hari ini adalah dua produk yang sudah berjalan, Getruzz dan Systemma, serta testimoni klien di halaman utama.",
     quickReplies: [
       { label: "Produk kami", targetId: "products" },
       { label: "Apakah aman?", targetId: "safety" },
@@ -537,7 +539,7 @@ export const faqEntries: FaqEntry[] = [
       "hasil kerja",
     ],
     question: "Apa produk yang sudah berjalan?",
-    answer: `N⁻¹ Labs berdiri tahun 2026 dan belum punya klien proyek custom. Yang bisa Anda periksa hari ini adalah dua produk buatan kami sendiri:\n\n${productsSummary}`,
+    answer: `N⁻¹ Labs berdiri tahun 2026. Dua produk yang sudah berjalan:\n\n${productsSummary}\n\nTestimoni klien kami, Aurora Hijab, ada di halaman utama.`,
     quickReplies: [
       { label: "Portofolio", targetId: "portfolio" },
       { label: "Layanan kami", targetId: "services" },
@@ -822,6 +824,7 @@ export const faqEntries: FaqEntry[] = [
       "kamu bot",
       "kamu ai",
       "chat ini apa",
+      "chat ai",
       "chat ini",
       "bagaimana chat ini bekerja",
       "robot",
