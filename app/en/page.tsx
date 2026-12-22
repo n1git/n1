@@ -3,9 +3,9 @@ import { pageMetadata } from "../seo";
 import HomeView from "../views/HomeView";
 
 export const metadata: Metadata = pageMetadata({
-  title: "N⁻¹ Labs (N-1 Labs) | Custom business systems from Semarang",
+  title: "WhatsApp Order Systems for Shops and Agents | N⁻¹ Labs (N-1 Labs)",
   description:
-    "N⁻¹ Labs (N-1 Labs) is a custom business systems studio in Semarang, Indonesia. We build order, finance, warehouse, and cashier systems, e-commerce, and websites around how your business works.",
+    "Orders from WhatsApp, customers, and agents in one list. Custom order systems by N⁻¹ Labs (N-1 Labs), Semarang, Indonesia. A fixed written price per stage and a free first consultation.",
   path: "/",
   lang: "en",
 });

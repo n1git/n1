@@ -15,15 +15,14 @@ import "../public/kit/ui/search/fragment.css";
 import "../public/kit/ui/notify/fragment.css";
 import "../public/kit/ui/doc/fragment.css";
 import "../public/kit/diagrams/diagram.css";
-import "../public/kit/moments/word-highlight/moment.css";
 import "./site.css";
 import "./sub.css";
 import { BASE_PATH, withBasePath } from "./base-path";
 import { SITE_URL, pageMetadata } from "./seo";
 
-const TITLE = "N⁻¹ Labs (N-1 Labs) — Building Indonesia's Own AI Technology Capability";
+const TITLE = "Sistem Order WhatsApp untuk Usaha dan Agen | N⁻¹ Labs (N-1 Labs)";
 const DESCRIPTION =
-  "N⁻¹ Labs (N-1 Labs) adalah perusahaan teknologi AI asal Semarang, Indonesia yang membangun AI Agent, software systems, automation, dan digital products — dengan filosofi N⁻¹: selalu satu langkah sebelum selesai.";
+  "Pesanan dari WhatsApp, pelanggan, dan agen dalam satu daftar. Sistem order custom dari N⁻¹ Labs (N-1 Labs), Semarang. Harga tetap tertulis per tahap, konsultasi awal gratis.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -29,10 +29,10 @@ export const LANDING_HTML = `
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
 <div class="wrap"><div class="hero-text grid hero__grid">
 <div class="hero__text span-5">
-<h1 id="hero-h">Bawa visi Anda, dan kami rekayasa sistem yang menggerakkannya.</h1>
-<p class="hero__lead">Kami membangun sistem digital custom yang disesuaikan dengan alur kerja Anda. Mulai dari satu modul, dengan harga tetap tertulis per tahap dan konsultasi awal gratis.</p>
-<div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Konsultasi<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#layanan">Lihat layanan</a></div>
-<p class="hero__proof">Berdiri 2 September 2026 di Semarang, Jawa Tengah.</p>
+<h1 id="hero-h">Pesanan masuk lewat chat. Yang terlewat baru ketahuan saat pelanggan bertanya.</h1>
+<p class="hero__lead">Kami membangun sistem yang mengumpulkan pesanan dari WhatsApp, pelanggan, dan agen dalam satu daftar. Disesuaikan dengan alur kerja Anda, dengan harga tetap tertulis per tahap.</p>
+<div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Konsultasi<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#order">Lihat sistem order</a></div>
+<p class="hero__proof">Konsultasi awal gratis. <a class="hero__ref" href="#testimoni">Baca cerita Aurora Hijab</a></p>
 </div>
 <div class="hero__art span-6 start-7" role="img" aria-label="Daftar pesanan dari WhatsApp, pelanggan, dan agen dalam satu jendela, dengan pesanan nomor 1042 yang sedang diproses">
 <div class="ly-piece ly-piece--main" aria-hidden="true"><div class="ui ui-panel ui-win" data-ui="window" data-open="Baru" data-work="Diproses" data-done="Dikirim">
@@ -56,6 +56,25 @@ export const LANDING_HTML = `
 <div class="ly-piece ly-piece--note" aria-hidden="true"><div class="ui ui-panel ui-checks" data-ui="checklist"><div class="ui-checks__head"><div class="ui-title">Pesanan #1042</div><span class="ui-spacer"></span><div class="ui-meta" data-checks-count>3 dari 4</div></div><div class="ui-checks__bar"><i data-checks-bar style="--k:0.75"></i></div><ul class="ui-checks__list"><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Dicatat dari WhatsApp</span></li><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Stok dipotong</span></li><li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Pembayaran diterima</span></li><li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label">Dikirim ke Banyumanik</span></li></ul></div></div>
 </div>
 </div></div>
+</section>
+
+<section class="section" id="cerita" aria-labelledby="cerita-h">
+<div class="wrap">
+<div class="day">
+<div class="day__head">
+<h2 id="cerita-h">Satu hari merekap pesanan dari chat</h2>
+<p class="day__note">Ilustrasi keseharian pemilik usaha yang menerima pesanan lewat WhatsApp.</p>
+</div>
+<ol class="day__list">
+<li><time>09.12</time><div><q>Kak, yang hitam ukuran L masih ada?</q><p>Anda cek rak, membalas, lalu lanjut membungkus.</p></div></li>
+<li><time>11.40</time><div><p>Tiga agen mengirim pesanan hampir bersamaan. Satu lewat pesan suara, satu lewat foto catatan.</p></div></li>
+<li><time>15.05</time><div><p>Pembeli yang tadi pagi sudah transfer. Chat-nya tenggelam di bawah puluhan chat baru.</p></div></li>
+<li><time>21.30</time><div><p>Toko tutup. Anda menggulir chat satu per satu dan menyalin pesanan ke buku.</p></div></li>
+<li class="is-hit"><time>21.47</time><div><q>Kak, pesanan saya tadi pagi sudah dikirim?</q><p>Pesanan itu belum pernah tercatat.</p></div></li>
+</ol>
+<p class="day__end">Chat cocok untuk mengobrol. Pesanan butuh daftar. <a class="link" href="#order">Lihat daftarnya</a></p>
+</div>
+</div>
 </section>
 
 <section class="section" id="order" aria-labelledby="order-h">
@@ -101,6 +120,65 @@ export const LANDING_HTML = `
 </div>
 <div class="ui-chat__input"><span class="ui-chat__ph">Tulis pesan</span><span class="ui-chat__send" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
 </div></div>
+</div>
+</div>
+</section>
+
+<section class="section ground-inverse" id="mulai" style="--hm: 2" aria-labelledby="mulai-h">
+<div class="wrap">
+<div class="grid grid--top fill">
+<div class="span-5">
+<h2 id="mulai-h">Metode N⁻¹: satu tahap, Anda periksa, baru lanjut</h2>
+<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Sistem Anda dibangun satu tahap demi satu tahap, dan tahap berikutnya baru dimulai setelah Anda setuju.</p>
+<h3 class="steps__h3">Lima langkah dari konsultasi sampai selesai</h3>
+<ol class="steps">
+<li><img class="steps__ic" src="__BASE__/steps/step1.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di pojok kanan atas website dan isi formulir untuk memulai diskusi mengenai kebutuhan bisnis Anda.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step2.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">02</span><span class="steps__name">Analisis &amp; Penawaran</span><p>Kami menganalisis kebutuhan Anda dan menyusun solusi beserta penawaran harga tertulis per tahap.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step3.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">03</span><span class="steps__name">Persetujuan &amp; Pengembangan</span><p>Setelah penawaran disetujui dan DP dibayarkan, pengembangan sistem dimulai sesuai kesepakatan.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step4.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">04</span><span class="steps__name">Evaluasi &amp; Penyempurnaan</span><p>Anda dapat meninjau hasil setiap tahap dan memberikan masukan sebelum sistem dilanjutkan ke tahap berikutnya.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step5.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">05</span><span class="steps__name">Implementasi &amp; Maintenance</span><p>Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan dan biaya yang disepakati bersama.</p></div></li>
+</ol>
+</div>
+<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Contoh ringkasan proyek sistem order terintegrasi: ruang lingkup, pendekatan per tahap, hasil akhir, dan maintenance">
+<div class="stage "><div class="at-corner to-edge" style="--ax:40px;--ay:40px" aria-hidden="true"><div class="ui ui-doc" data-ui="doc"><article class="ui-doc__page">
+<div class="ui-doc__label">Ringkasan Proyek</div>
+<div class="ui-doc__title">Sistem Manajemen Pesanan Terintegrasi</div>
+<div class="ui-doc__text steps__meta"><b>Industri Klien</b> Distribusi &amp; Retail</div>
+<div class="ui-doc__label steps__h">Gambaran Proyek</div>
+<div class="ui-doc__text">Sistem pesanan terpusat untuk merapikan pencatatan pesanan dan mengurangi kerja administrasi manual.</div>
+<div class="ui-doc__label steps__h">Tantangan Bisnis</div>
+<ul class="steps__ul"><li>Pesanan yang masuk dari banyak saluran sulit dikelola.</li><li>Pencatatan manual meningkatkan risiko kesalahan dan pesanan ganda.</li><li>Status pesanan dan data pelanggan belum tertata di satu tempat.</li></ul>
+<div class="ui-doc__label steps__h">Solusi yang Diusulkan</div>
+<div class="ui-doc__text">Satu sistem yang mengumpulkan pesanan dari WhatsApp, pelanggan, dan agen penjualan dalam satu alur kerja.</div>
+<div class="ui-doc__label steps__h">Ruang Lingkup Proyek</div>
+<ul class="steps__ul"><li>Pencatatan dan pengelolaan pesanan terpusat.</li><li>Pelacakan pesanan dari pelanggan dan agen penjualan.</li><li>Pemantauan status pesanan dan dasbor pengelolaan.</li><li>Data pesanan yang rapi untuk pelaporan operasional.</li></ul>
+<div class="ui-doc__label steps__h">Pendekatan Proyek</div>
+<div class="ui-doc__text"><mark class="ui-doc__mark is-on">Pengembangan bertahap sesuai milestone yang disepakati</mark>, dengan evaluasi dan persetujuan di setiap tahap.</div>
+<div class="ui-doc__label steps__h">Hasil Akhir</div>
+<div class="ui-doc__text">Sistem pesanan yang disesuaikan dengan alur kerja operasional klien, siap dipakai setelah proyek selesai.</div>
+<div class="ui-doc__label steps__h">Maintenance &amp; Dukungan</div>
+<div class="ui-doc__text"><mark class="ui-doc__mark" data-kind="Maintenance" data-msg="Maintenance dan dukungan teknis dikerjakan lewat perjanjian layanan terpisah." data-where="Ringkasan proyek, Maintenance &amp; Dukungan">Maintenance dan dukungan teknis setelah implementasi tersedia melalui perjanjian layanan terpisah.</mark> Fitur tambahan dan pengembangan sistem dihitung dan ditawarkan terpisah.</div>
+<div class="ui-doc__text steps__fine"><mark class="ui-doc__mark" data-kind="Harga" data-msg="Tetap per tahap, tertulis sebelum Anda membayar." data-where="Ringkasan proyek, catatan akhir">Ringkasan proyek ini hanya ilustrasi.</mark> Lingkup, harga, dan jadwal final ditentukan setelah konsultasi.</div>
+</article><aside class="ui-doc__note ui-panel is-on" aria-live="polite"><div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Tahap</span></div><div class="ui-doc__msg" data-doc-msg>Dikerjakan per tahap, dievaluasi dan disetujui di tiap tahap.</div><div class="ui-doc__where" data-doc-where>Ringkasan proyek, Pendekatan Proyek</div></aside></div></div></div>
+</div>
+</div>
+</div>
+</section>
+${TESTIMONIALS_HTML}
+<section class="section" id="produk" style="--hm: 2" aria-labelledby="produk-h">
+<div class="wrap">
+<div class="grid grid--top fill">
+<div class="span-5">
+<h2 id="produk-h">Dua sistem kami sudah berjalan</h2>
+<p class="t-lead" style="margin-top: var(--s-5)">Getruzz adalah produk buatan kami sendiri. Systemma adalah sistem custom yang kami bangun untuk satu usaha. Keduanya sudah berjalan.</p>
+<ul class="rows" style="margin-top: var(--s-6)">
+<li><span class="rows__name">Systemma</span><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman. Berjalan di produksi.</p></li>
+<li><span class="rows__name">Getruzz</span><p>Platform klub olahraga, sudah live.</p></li>
+</ul>
+</div>
+<div class="frame frame--split frame--fill span-6 start-7">
+<div class="dg" data-diagram><script type="application/json">{"layout": "fanin", "alt": "Pre-order dari banyak agen masuk ke satu sistem Systemma dan satu rekap.", "sources": [{"label": "Agen 1", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 2", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 3", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 4", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 5", "icon": "ui:user", "sub": "Pre-order"}], "target": {"label": "Systemma", "icon": "ui:database"}, "then": {"label": "Rekap", "icon": "ui:chart-column", "meta": "produksi"}}</script></div>
+</div>
 </div>
 </div>
 </section>
@@ -166,68 +244,4 @@ export const LANDING_HTML = `
 </div>
 </div>
 </section>
-
-<section class="section ground-inverse" id="mulai" style="--hm: 2" aria-labelledby="mulai-h">
-<div class="wrap">
-<div class="grid grid--top fill">
-<div class="span-5">
-<h2 id="mulai-h">Lima langkah dari konsultasi sampai selesai</h2>
-<ol class="steps" style="margin-top: var(--s-7)">
-<li><img class="steps__ic" src="__BASE__/steps/step1.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di pojok kanan atas website dan isi formulir untuk memulai diskusi mengenai kebutuhan bisnis Anda.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step2.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">02</span><span class="steps__name">Analisis &amp; Penawaran</span><p>Kami menganalisis kebutuhan Anda dan menyusun solusi beserta penawaran harga tertulis per tahap.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step3.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">03</span><span class="steps__name">Persetujuan &amp; Pengembangan</span><p>Setelah penawaran disetujui dan DP dibayarkan, pengembangan sistem dimulai sesuai kesepakatan.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step4.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">04</span><span class="steps__name">Evaluasi &amp; Penyempurnaan</span><p>Anda dapat meninjau hasil setiap tahap dan memberikan masukan sebelum sistem dilanjutkan ke tahap berikutnya.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step5.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">05</span><span class="steps__name">Implementasi &amp; Maintenance</span><p>Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan dan biaya yang disepakati bersama.</p></div></li>
-</ol>
-</div>
-<div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Contoh ringkasan proyek sistem order terintegrasi: ruang lingkup, pendekatan per tahap, hasil akhir, dan maintenance">
-<div class="stage "><div class="at-corner to-edge" style="--ax:40px;--ay:40px" aria-hidden="true"><div class="ui ui-doc" data-ui="doc"><article class="ui-doc__page">
-<div class="ui-doc__label">Ringkasan Proyek</div>
-<div class="ui-doc__title">Sistem Manajemen Pesanan Terintegrasi</div>
-<div class="ui-doc__text steps__meta"><b>Industri Klien</b> Distribusi &amp; Retail</div>
-<div class="ui-doc__label steps__h">Gambaran Proyek</div>
-<div class="ui-doc__text">Sistem pesanan terpusat untuk merapikan pencatatan pesanan dan mengurangi kerja administrasi manual.</div>
-<div class="ui-doc__label steps__h">Tantangan Bisnis</div>
-<ul class="steps__ul"><li>Pesanan yang masuk dari banyak saluran sulit dikelola.</li><li>Pencatatan manual meningkatkan risiko kesalahan dan pesanan ganda.</li><li>Status pesanan dan data pelanggan belum tertata di satu tempat.</li></ul>
-<div class="ui-doc__label steps__h">Solusi yang Diusulkan</div>
-<div class="ui-doc__text">Satu sistem yang mengumpulkan pesanan dari WhatsApp, pelanggan, dan agen penjualan dalam satu alur kerja.</div>
-<div class="ui-doc__label steps__h">Ruang Lingkup Proyek</div>
-<ul class="steps__ul"><li>Pencatatan dan pengelolaan pesanan terpusat.</li><li>Pelacakan pesanan dari pelanggan dan agen penjualan.</li><li>Pemantauan status pesanan dan dasbor pengelolaan.</li><li>Data pesanan yang rapi untuk pelaporan operasional.</li></ul>
-<div class="ui-doc__label steps__h">Pendekatan Proyek</div>
-<div class="ui-doc__text"><mark class="ui-doc__mark is-on">Pengembangan bertahap sesuai milestone yang disepakati</mark>, dengan evaluasi dan persetujuan di setiap tahap.</div>
-<div class="ui-doc__label steps__h">Hasil Akhir</div>
-<div class="ui-doc__text">Sistem pesanan yang disesuaikan dengan alur kerja operasional klien, siap dipakai setelah proyek selesai.</div>
-<div class="ui-doc__label steps__h">Maintenance &amp; Dukungan</div>
-<div class="ui-doc__text"><mark class="ui-doc__mark" data-kind="Maintenance" data-msg="Maintenance dan dukungan teknis dikerjakan lewat perjanjian layanan terpisah." data-where="Ringkasan proyek, Maintenance &amp; Dukungan">Maintenance dan dukungan teknis setelah implementasi tersedia melalui perjanjian layanan terpisah.</mark> Fitur tambahan dan pengembangan sistem dihitung dan ditawarkan terpisah.</div>
-<div class="ui-doc__text steps__fine"><mark class="ui-doc__mark" data-kind="Harga" data-msg="Tetap per tahap, tertulis sebelum Anda membayar." data-where="Ringkasan proyek, catatan akhir">Ringkasan proyek ini hanya ilustrasi.</mark> Lingkup, harga, dan jadwal final ditentukan setelah konsultasi.</div>
-</article><aside class="ui-doc__note ui-panel is-on" aria-live="polite"><div class="ui-doc__kind"><span class="ui-doc__dot"></span><span data-doc-kind>Tahap</span></div><div class="ui-doc__msg" data-doc-msg>Dikerjakan per tahap, dievaluasi dan disetujui di tiap tahap.</div><div class="ui-doc__where" data-doc-where>Ringkasan proyek, Pendekatan Proyek</div></aside></div></div></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section statement" id="nama" data-moment="word-highlight" aria-label="Arti nama N⁻¹">
-<div class="wrap">
-<p class="t-label">Arti nama</p>
-<p class="mo-wh__text">N⁻¹ berarti selalu satu langkah sebelum selesai. Sistem Anda dibangun per tahap, tiap tahap Anda periksa sendiri, dan tahap berikutnya baru dimulai setelah Anda <strong>setuju</strong>.</p>
-</div>
-</section>
-
-<section class="section" id="produk" style="--hm: 2" aria-labelledby="produk-h">
-<div class="wrap">
-<div class="grid grid--top fill">
-<div class="span-5">
-<h2 id="produk-h">Dua sistem kami sudah berjalan</h2>
-<p class="t-lead" style="margin-top: var(--s-5)">Getruzz adalah produk buatan kami sendiri. Systemma adalah sistem custom yang kami bangun untuk satu usaha. Keduanya sudah berjalan.</p>
-<ul class="rows" style="margin-top: var(--s-6)">
-<li><span class="rows__name">Systemma</span><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman. Berjalan di produksi.</p></li>
-<li><span class="rows__name">Getruzz</span><p>Platform klub olahraga, sudah live.</p></li>
-</ul>
-</div>
-<div class="frame frame--split frame--fill span-6 start-7">
-<div class="dg" data-diagram><script type="application/json">{"layout": "fanin", "alt": "Pre-order dari banyak agen masuk ke satu sistem Systemma dan satu rekap.", "sources": [{"label": "Agen 1", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 2", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 3", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 4", "icon": "ui:user", "sub": "Pre-order"}, {"label": "Agen 5", "icon": "ui:user", "sub": "Pre-order"}], "target": {"label": "Systemma", "icon": "ui:database"}, "then": {"label": "Rekap", "icon": "ui:chart-column", "meta": "produksi"}}</script></div>
-</div>
-</div>
-</div>
-</section>
-` + TESTIMONIALS_HTML;
+`;

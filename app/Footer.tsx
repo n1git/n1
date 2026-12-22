@@ -26,7 +26,7 @@ export default function Footer({ lang = "id" }: { lang?: Lang }) {
             <div className="section-head--split">
               <div>
                 <h2 id="close-h">{t("Konsultasi sistem gratis")}</h2>
-                <p className="t-lead">{t("Konsultasi tidak dipungut biaya. Kami membalas lewat WhatsApp.")}</p>
+                <p className="t-lead">{t("DP baru dibayar setelah Anda menyetujui penawaran tertulis. Kami membalas lewat WhatsApp.")}</p>
               </div>
               <a className="btn btn--primary" href={l("/session")}>
                 {t("Konsultasi")}

@@ -7,12 +7,17 @@ export const SITE_URL = "https://n-1labs.com";
 export const SITE_NAME = "N⁻¹ Labs";
 export const SITE_ALTERNATE_NAME = "N-1 Labs";
 
-const OG_IMAGE = {
-  url: withBasePath("/logo.png"),
-  width: 985,
-  height: 985,
-  alt: `${SITE_NAME} (${SITE_ALTERNATE_NAME})`,
-};
+function ogImage(lang: Lang) {
+  return {
+    url: withBasePath(`/og/${lang}.png`),
+    width: 1200,
+    height: 630,
+    alt:
+      lang === "en"
+        ? "Orders come in by chat. The missed ones surface when a customer asks. N-1 Labs"
+        : "Pesanan masuk lewat chat. Yang terlewat baru ketahuan saat pelanggan bertanya. N-1 Labs",
+  };
+}
 
 type PageSeo = {
   title: string;
@@ -43,11 +48,11 @@ export function pageMetadata({ title, description, path, lang = "id" }: PageSeo)
       description,
       url,
       siteName: SITE_NAME,
-      images: [OG_IMAGE],
+      images: [ogImage(lang)],
       locale: lang === "en" ? "en_US" : "id_ID",
       type: "website",
     },
-    twitter: { card: "summary", title, description, images: [OG_IMAGE.url] },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage(lang).url] },
   };
 }
 
