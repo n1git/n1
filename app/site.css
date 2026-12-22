@@ -501,7 +501,11 @@ main > #testimoni > .wrap { height: auto; }
   .testi__quote { order: 1; }
   .testi__sys { order: 2; }
 }
-.hero #hero-h { font-size: clamp(30px, 2.8vw + 16px, 56px); line-height: 1.12; letter-spacing: -0.02em; }
+.hero #hero-h { font-size: clamp(38px, 4.2vw, 62px); line-height: 1.06; letter-spacing: -0.025em; }
+@media (min-width: 1024px) {
+  .hero .hero__art { height: clamp(440px, calc(100svh - 270px), 640px); }
+  .hero .hero__text { align-self: center; }
+}
 .nav__lang { min-width: 44px; padding-inline: var(--s-3, 12px); justify-content: center; letter-spacing: 0.04em; font-weight: 600; }
 @media (max-width: 1023px) {
   .nav:not(.is-open) .nav__actions > .nav__lang { display: inline-flex; min-width: 0; padding-inline: var(--s-3); }

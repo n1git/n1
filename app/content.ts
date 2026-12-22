@@ -97,11 +97,11 @@ export const scaleOptions = [
 ];
 
 export const startSteps = [
-  { title: "Konsultasi", body: "Klik tombol Konsultasi di pojok kanan atas website dan isi formulir untuk memulai diskusi mengenai kebutuhan bisnis Anda." },
-  { title: "Analisis & Penawaran", body: "Kami menganalisis kebutuhan Anda dan menyusun solusi beserta penawaran harga tertulis per tahap." },
-  { title: "Persetujuan & Pengembangan", body: "Setelah penawaran disetujui dan DP dibayarkan, pengembangan sistem dimulai sesuai kesepakatan." },
-  { title: "Evaluasi & Penyempurnaan", body: "Anda dapat meninjau hasil setiap tahap dan memberikan masukan sebelum sistem dilanjutkan ke tahap berikutnya." },
-  { title: "Implementasi & Maintenance", body: "Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan dan biaya yang disepakati bersama." },
+  { title: "Konsultasi", body: "Klik tombol Konsultasi di kanan atas, lalu isi formulir tentang kebutuhan bisnis Anda." },
+  { title: "Analisis & Penawaran", body: "Kami pelajari kebutuhan Anda, lalu mengirim rancangan sistem dan penawaran harga tertulis per tahap." },
+  { title: "Persetujuan & Pengembangan", body: "Setelah Anda menyetujui penawaran dan membayar DP, kami mulai membangun." },
+  { title: "Evaluasi & Penyempurnaan", body: "Anda memeriksa hasil tiap tahap dan memberi masukan sebelum kami lanjut ke tahap berikutnya." },
+  { title: "Implementasi & Maintenance", body: "Kami menyerahkan sistem yang siap dipakai. Maintenance bersifat opsional, dengan cakupan dan biaya yang disepakati bersama." },
 ];
 
 export const startOptions = ["Secepatnya", "1–3 bulan ke depan", "Belum pasti"];

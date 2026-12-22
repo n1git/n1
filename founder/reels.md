@@ -23,7 +23,7 @@ Teks unggahan: Pernah kejadian? Ceritakan di komentar. (Ilustrasi)
 | Menggulir chat mencari satu nama | Satu. Anda mencari pesanan dengan menggulir chat. |
 | Dua orang membalas pelanggan yang sama | Dua. Dua orang membalas pelanggan yang sama. |
 | Buku catatan, lalu stok kosong | Tiga. Stok habis baru ketahuan setelah pesanan diterima. |
-| Daftar pesanan di landing | Chat cocok untuk mengobrol. Pesanan butuh daftar. |
+| Daftar pesanan di landing | Di sistem order, semuanya masuk satu daftar. |
 
 Teks unggahan: Berapa dari tiga ini yang Anda alami?
 

@@ -29,10 +29,10 @@ export const LANDING_HTML = `
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
 <div class="wrap"><div class="hero-text grid hero__grid">
 <div class="hero__text span-5">
-<h1 id="hero-h">Pesanan masuk lewat chat. Yang terlewat baru ketahuan saat pelanggan bertanya.</h1>
-<p class="hero__lead">Kami membangun sistem yang mengumpulkan pesanan dari WhatsApp, pelanggan, dan agen dalam satu daftar. Disesuaikan dengan alur kerja Anda, dengan harga tetap tertulis per tahap.</p>
-<div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Konsultasi<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#order">Lihat sistem order</a></div>
-<p class="hero__proof">Konsultasi awal gratis. <a class="hero__ref" href="#testimoni">Baca cerita Aurora Hijab</a></p>
+<h1 id="hero-h">Pesanan di chat gampang terlewat.</h1>
+<p class="hero__lead">Kami bangun sistem yang mencatat semuanya dalam satu daftar.</p>
+<div class="btn-row"><a class="btn btn--primary" href="__BASE__/session">Ceritakan masalah Anda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+<p class="hero__proof"><a class="hero__ref" href="#testimoni">Baca cerita Aurora Hijab</a></p>
 </div>
 <div class="hero__art span-6 start-7" role="img" aria-label="Daftar pesanan dari WhatsApp, pelanggan, dan agen dalam satu jendela, dengan pesanan nomor 1042 yang sedang diproses">
 <div class="ly-piece ly-piece--main" aria-hidden="true"><div class="ui ui-panel ui-win" data-ui="window" data-open="Baru" data-work="Diproses" data-done="Dikirim">
@@ -72,7 +72,7 @@ export const LANDING_HTML = `
 <li><time>21.30</time><div><p>Toko tutup. Anda menggulir chat satu per satu dan menyalin pesanan ke buku.</p></div></li>
 <li class="is-hit"><time>21.47</time><div><q>Kak, pesanan saya tadi pagi sudah dikirim?</q><p>Pesanan itu belum pernah tercatat.</p></div></li>
 </ol>
-<p class="day__end">Chat cocok untuk mengobrol. Pesanan butuh daftar. <a class="link" href="#order">Lihat daftarnya</a></p>
+<p class="day__end">Di sistem order, pesanan jam 09.12 sudah masuk daftar sejak pagi. <a class="link" href="#order">Lihat daftarnya</a></p>
 </div>
 </div>
 </section>
@@ -128,15 +128,15 @@ export const LANDING_HTML = `
 <div class="wrap">
 <div class="grid grid--top fill">
 <div class="span-5">
-<h2 id="mulai-h">Metode N⁻¹: satu tahap, Anda periksa, baru lanjut</h2>
-<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Sistem Anda dibangun satu tahap demi satu tahap, dan tahap berikutnya baru dimulai setelah Anda setuju.</p>
+<h2 id="mulai-h">Metode N⁻¹: Anda periksa tiap tahap sebelum lanjut</h2>
+<p class="t-lead steps__lead">N⁻¹ berarti selalu satu langkah sebelum selesai. Kami membangun sistem per tahap, dan tahap berikutnya baru dimulai setelah Anda setuju.</p>
 <h3 class="steps__h3">Lima langkah dari konsultasi sampai selesai</h3>
 <ol class="steps">
-<li><img class="steps__ic" src="__BASE__/steps/step1.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di pojok kanan atas website dan isi formulir untuk memulai diskusi mengenai kebutuhan bisnis Anda.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step2.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">02</span><span class="steps__name">Analisis &amp; Penawaran</span><p>Kami menganalisis kebutuhan Anda dan menyusun solusi beserta penawaran harga tertulis per tahap.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step3.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">03</span><span class="steps__name">Persetujuan &amp; Pengembangan</span><p>Setelah penawaran disetujui dan DP dibayarkan, pengembangan sistem dimulai sesuai kesepakatan.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step4.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">04</span><span class="steps__name">Evaluasi &amp; Penyempurnaan</span><p>Anda dapat meninjau hasil setiap tahap dan memberikan masukan sebelum sistem dilanjutkan ke tahap berikutnya.</p></div></li>
-<li><img class="steps__ic" src="__BASE__/steps/step5.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">05</span><span class="steps__name">Implementasi &amp; Maintenance</span><p>Sistem diserahkan dan siap digunakan dalam operasional bisnis Anda. Kami juga menyediakan opsi maintenance dengan cakupan dan biaya yang disepakati bersama.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step1.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">01</span><span class="steps__name">Konsultasi</span><p>Klik tombol Konsultasi di kanan atas, lalu isi formulir tentang kebutuhan bisnis Anda.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step2.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">02</span><span class="steps__name">Analisis &amp; Penawaran</span><p>Kami pelajari kebutuhan Anda, lalu mengirim rancangan sistem dan penawaran harga tertulis per tahap.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step3.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">03</span><span class="steps__name">Persetujuan &amp; Pengembangan</span><p>Setelah Anda menyetujui penawaran dan membayar DP, kami mulai membangun.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step4.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">04</span><span class="steps__name">Evaluasi &amp; Penyempurnaan</span><p>Anda memeriksa hasil tiap tahap dan memberi masukan sebelum kami lanjut ke tahap berikutnya.</p></div></li>
+<li><img class="steps__ic" src="__BASE__/steps/step5.svg" alt="" width="76" height="76" loading="lazy"><div><span class="steps__no">05</span><span class="steps__name">Implementasi &amp; Maintenance</span><p>Kami menyerahkan sistem yang siap dipakai. Maintenance bersifat opsional, dengan cakupan dan biaya yang disepakati bersama.</p></div></li>
 </ol>
 </div>
 <div class="frame frame--split frame--fill span-6 start-7" role="img" aria-label="Contoh ringkasan proyek sistem order terintegrasi: ruang lingkup, pendekatan per tahap, hasil akhir, dan maintenance">
@@ -170,9 +170,9 @@ ${TESTIMONIALS_HTML}
 <div class="grid grid--top fill">
 <div class="span-5">
 <h2 id="produk-h">Dua sistem kami sudah berjalan</h2>
-<p class="t-lead" style="margin-top: var(--s-5)">Getruzz adalah produk buatan kami sendiri. Systemma adalah sistem custom yang kami bangun untuk satu usaha. Keduanya sudah berjalan.</p>
+<p class="t-lead" style="margin-top: var(--s-5)">Getruzz adalah produk kami sendiri. Systemma kami bangun khusus untuk satu usaha.</p>
 <ul class="rows" style="margin-top: var(--s-6)">
-<li><span class="rows__name">Systemma</span><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman. Berjalan di produksi.</p></li>
+<li><span class="rows__name">Systemma</span><p>Sistem pre-order custom untuk satu usaha dengan puluhan agen. Agen memesan per batch dan membayar DP; admin memeriksa pembayaran dan mengatur produksi serta pengiriman.</p></li>
 <li><span class="rows__name">Getruzz</span><p>Platform klub olahraga, sudah live.</p></li>
 </ul>
 </div>

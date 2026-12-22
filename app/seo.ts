@@ -14,8 +14,8 @@ function ogImage(lang: Lang) {
     height: 630,
     alt:
       lang === "en"
-        ? "Orders come in by chat. The missed ones surface when a customer asks. N-1 Labs"
-        : "Pesanan masuk lewat chat. Yang terlewat baru ketahuan saat pelanggan bertanya. N-1 Labs",
+        ? "Orders in chat are easy to miss. N-1 Labs"
+        : "Pesanan di chat gampang terlewat. N-1 Labs",
   };
 }
 
