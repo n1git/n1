@@ -1,0 +1,168 @@
+[
+ {
+  "id": "n1",
+  "speaker": "narrator",
+  "text": "Jualan lewat chat? Pesanan ini sebentar lagi hilang.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "Pesanan",
+   "hilang"
+  ],
+  "spoken": "If you sell through chat, this order is about to disappear."
+ },
+ {
+  "id": "n2",
+  "speaker": "narrator",
+  "text": "Jam sembilan pagi, Zes pesan satu kaos hitam.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "satu",
+   "kaos",
+   "hitam"
+  ],
+  "spoken": "Nine in the morning. Zes orders one black shirt."
+ },
+ {
+  "id": "n3",
+  "speaker": "narrator",
+  "text": "Jam sebelas, tiga agen pesan hampir bersamaan.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "tiga",
+   "agen"
+  ],
+  "spoken": "By eleven, three agents order at the same time."
+ },
+ {
+  "id": "n4",
+  "speaker": "narrator",
+  "text": "Jam tiga, Zes sudah transfer. Chat-nya sudah tenggelam.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "transfer",
+   "tenggelam"
+  ],
+  "spoken": "At three, Zes has already paid. His chat is buried."
+ },
+ {
+  "id": "h1",
+  "speaker": "narrator",
+  "text": "HUSS HUSS HUSS",
+  "delivery": "shout",
+  "at": 0,
+  "slot": 36,
+  "highlight": [
+   "HUSS"
+  ],
+  "chant": true
+ },
+ {
+  "id": "n5",
+  "speaker": "narrator",
+  "text": "Setengah sepuluh malam, Gus baru merekap pakai tangan.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "pakai",
+   "tangan"
+  ],
+  "spoken": "At nine thirty, Gus starts copying every chat by hand."
+ },
+ {
+  "id": "h2",
+  "speaker": "narrator",
+  "text": "HUSS HUSS HUSS",
+  "delivery": "shout",
+  "at": 0,
+  "slot": 36,
+  "highlight": [
+   "HUSS"
+  ],
+  "chant": true
+ },
+ {
+  "id": "n6",
+  "speaker": "narrator",
+  "text": "Lalu satu chat lagi masuk.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "satu",
+   "chat"
+  ],
+  "spoken": "Then one more message comes in."
+ },
+ {
+  "id": "n7",
+  "speaker": "narrator",
+  "text": "Pesanan itu belum pernah tercatat.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "belumpernah"
+  ],
+  "spoken": "That order was never written down."
+ },
+ {
+  "id": "n8",
+  "speaker": "narrator",
+  "text": "Sekarang semua pesanan masuk satu daftar.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "satu",
+   "daftar"
+  ],
+  "spoken": "Now put every order in one list."
+ },
+ {
+  "id": "n9",
+  "speaker": "narrator",
+  "text": "Pesanan pertama tetap di nomor satu.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "nomor",
+   "satu"
+  ],
+  "spoken": "The first order stays at number one."
+ },
+ {
+  "id": "n10",
+  "speaker": "narrator",
+  "text": "N-1 Labs membangunnya satu tahap dulu.",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "satu",
+   "tahap"
+  ],
+  "spoken": "N minus one Labs builds it with you, one step at a time."
+ },
+ {
+  "id": "n11",
+  "speaker": "narrator",
+  "text": "Kalau toko Anda?",
+  "delivery": "normal",
+  "at": 0,
+  "slot": 140,
+  "highlight": [
+   "Anda"
+  ],
+  "spoken": "And what about your own shop?"
+ }
+]
